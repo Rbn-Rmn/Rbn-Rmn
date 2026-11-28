@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Frame rate is the hidden variable in video face swaps](https://dev.to/faceswapai_ai/frame-rate-is-the-hidden-variable-in-video-face-swaps-lk2)
-- [Biweekly vs Semimonthly: 26 Paychecks vs 24, and Why the Numbers Differ](https://dev.to/mobeenahmedgondal/biweekly-vs-semimonthly-26-paychecks-vs-24-and-why-the-numbers-differ-4jpm)
-- [Why Rust will not let you change a list while you are still reading it](https://dev.to/mukherjeemahadev84tech/why-rust-will-not-let-you-change-a-list-while-you-are-still-reading-it-3fi4)
-- [OpenAI and Cisco Put AI Agents Inside the Linux Kernel](https://dev.to/kursatyz/openai-and-cisco-put-ai-agents-inside-the-linux-kernel-1hea)
-- [I Beat Datasets Built By Frontier Labs. Now Go Check My Math.](https://dev.to/sumama-jameel/i-beat-datasets-built-by-frontier-labs-now-go-check-my-math-5d36)
+- [Un chatbot sobre Cassandra: el modelo sabe SQL, tu base no](https://dev.to/sebacor13/un-chatbot-sobre-cassandra-el-modelo-sabe-sql-tu-base-no-1j0p)
+- [HERA-PVE: A Free, Read-Only Audit for Your Proxmox Lab](https://dev.to/theeromi/hera-pve-a-free-read-only-audit-for-your-proxmox-lab-46mh)
+- [Un chatbot sobre Couchbase: el campo que no existe no da error](https://dev.to/fernan101002/un-chatbot-sobre-couchbase-el-campo-que-no-existe-no-da-error-26lb)
+- [GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims](https://dev.to/technoblogger14o3/gguf-llm-models-with-hidden-malware-on-hugging-face-reached-2400-victims-5766)
+- [Shadow DNS: Finding the Devices That Bypass Your DNS Filtering](https://dev.to/alexwiz117/shadow-dns-finding-the-devices-that-bypass-your-dns-filtering-8l3)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
