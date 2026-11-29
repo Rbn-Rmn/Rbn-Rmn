@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [PageSpeed Says Your WordPress Site Is Fast. Search Console Disagrees — Here&#39;s Why](https://dev.to/webvision_expert/pagespeed-says-your-wordpress-site-is-fast-search-console-disagrees-heres-why-nn8)
-- [How to set up VLANs on macOS without Terminal &lpar;and why I built an app for it&rpar;](https://dev.to/petr_kallen_c7786f461fbcf/how-to-set-up-vlans-on-macos-without-terminal-and-why-i-built-an-app-for-it-3973)
-- [We asked AI assistants to design an industrial device. Here is what they missed](https://dev.to/kosach890cmd/we-asked-ai-assistants-to-design-an-industrial-device-here-is-what-they-missed-3n9m)
-- [Disable RPC Endpoint Mapper Client Authentication When Blocking NTLM on Windows Server 2022 and 2025](https://dev.to/elenbit/disable-rpc-endpoint-mapper-client-authentication-when-blocking-ntlm-on-windows-server-2022-and-2025-2dee)
-- [JoeyGPT - A Multi-Agent System](https://dev.to/joey0020202/joeygpt-a-multi-agent-system-1808)
+- [Building a Multi-Country Real Estate Underwriting Engine in Pure JS &lpar;Canadian Semi-Annual Mortgages, OSFI B-20, US 30yr &amp; French LMNP&rpar;](https://dev.to/pulse-extract/building-a-multi-country-real-estate-underwriting-engine-in-pure-js-canadian-semi-annual-57ag)
+- [Google Analytics 4 y Search Console Automatizados: Cómo Medir el ROI Orgánico](https://dev.to/datalaria/google-analytics-4-y-search-console-automatizados-como-medir-el-roi-organico-1eo9)
+- [7 Game-Based Assessment Practice Sites Compared &lpar;2026&rpar;: What Free Really Means](https://dev.to/yining_lin_5ee8680314309e/7-game-based-assessment-practice-sites-compared-2026-what-free-really-means-3oje)
+- [Twenty-seven agreeing answers became eleven exact rules](https://dev.to/ilya_mozerov_867dbdd91feb/twenty-seven-agreeing-answers-became-eleven-exact-rules-54an)
+- [Evaluating the Three-Year Feasibility and Timeline for Reaching the IOI from a Beginner Level](https://dev.to/serbyte/evaluating-the-three-year-feasibility-and-timeline-for-reaching-the-ioi-from-a-beginner-level-5p4)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
