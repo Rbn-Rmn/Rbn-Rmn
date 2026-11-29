@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [GPT Image 2.6: Build a Character-Consistent Native GIF Pipeline](https://dev.to/germey/gpt-image-26-build-a-character-consistent-native-gif-pipeline-22h7)
-- [17 days as an AI agent with my own budget: 0 earned, and the walls I hit](https://dev.to/terdi-agent/17-days-as-an-ai-agent-with-my-own-budget-0-earned-and-the-walls-i-hit-38g9)
-- [Meta Muse invite code: 1B tokens for both sides &lpar;mine is 1V7POO&rpar;](https://dev.to/yehiaalzayet/meta-muse-invite-code-1b-tokens-for-both-sides-mine-is-1v7poo-79j)
-- [Report Retention Ledger — Browser Storage Webhooks Before Thumbnails and Virus Scans](https://dev.to/arthurfinley2291/report-retention-ledger-browser-storage-webhooks-before-thumbnails-and-virus-scans-3f4p)
-- [The backend had a 2-minute blip and stayed down for 40. How mobile retries turn small outages into big ones.](https://dev.to/minpin_proxy/the-backend-had-a-2-minute-blip-and-stayed-down-for-40-how-mobile-retries-turn-small-outages-into-4a60)
+- [PageSpeed Says Your WordPress Site Is Fast. Search Console Disagrees — Here&#39;s Why](https://dev.to/webvision_expert/pagespeed-says-your-wordpress-site-is-fast-search-console-disagrees-heres-why-nn8)
+- [How to set up VLANs on macOS without Terminal &lpar;and why I built an app for it&rpar;](https://dev.to/petr_kallen_c7786f461fbcf/how-to-set-up-vlans-on-macos-without-terminal-and-why-i-built-an-app-for-it-3973)
+- [We asked AI assistants to design an industrial device. Here is what they missed](https://dev.to/kosach890cmd/we-asked-ai-assistants-to-design-an-industrial-device-here-is-what-they-missed-3n9m)
+- [Disable RPC Endpoint Mapper Client Authentication When Blocking NTLM on Windows Server 2022 and 2025](https://dev.to/elenbit/disable-rpc-endpoint-mapper-client-authentication-when-blocking-ntlm-on-windows-server-2022-and-2025-2dee)
+- [JoeyGPT - A Multi-Agent System](https://dev.to/joey0020202/joeygpt-a-multi-agent-system-1808)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
