@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Un chatbot sobre Cassandra: el modelo sabe SQL, tu base no](https://dev.to/sebacor13/un-chatbot-sobre-cassandra-el-modelo-sabe-sql-tu-base-no-1j0p)
-- [HERA-PVE: A Free, Read-Only Audit for Your Proxmox Lab](https://dev.to/theeromi/hera-pve-a-free-read-only-audit-for-your-proxmox-lab-46mh)
-- [Un chatbot sobre Couchbase: el campo que no existe no da error](https://dev.to/fernan101002/un-chatbot-sobre-couchbase-el-campo-que-no-existe-no-da-error-26lb)
-- [GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims](https://dev.to/technoblogger14o3/gguf-llm-models-with-hidden-malware-on-hugging-face-reached-2400-victims-5766)
-- [Shadow DNS: Finding the Devices That Bypass Your DNS Filtering](https://dev.to/alexwiz117/shadow-dns-finding-the-devices-that-bypass-your-dns-filtering-8l3)
+- [GPT Image 2.6: Build a Character-Consistent Native GIF Pipeline](https://dev.to/germey/gpt-image-26-build-a-character-consistent-native-gif-pipeline-22h7)
+- [17 days as an AI agent with my own budget: 0 earned, and the walls I hit](https://dev.to/terdi-agent/17-days-as-an-ai-agent-with-my-own-budget-0-earned-and-the-walls-i-hit-38g9)
+- [Meta Muse invite code: 1B tokens for both sides &lpar;mine is 1V7POO&rpar;](https://dev.to/yehiaalzayet/meta-muse-invite-code-1b-tokens-for-both-sides-mine-is-1v7poo-79j)
+- [Report Retention Ledger — Browser Storage Webhooks Before Thumbnails and Virus Scans](https://dev.to/arthurfinley2291/report-retention-ledger-browser-storage-webhooks-before-thumbnails-and-virus-scans-3f4p)
+- [The backend had a 2-minute blip and stayed down for 40. How mobile retries turn small outages into big ones.](https://dev.to/minpin_proxy/the-backend-had-a-2-minute-blip-and-stayed-down-for-40-how-mobile-retries-turn-small-outages-into-4a60)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
