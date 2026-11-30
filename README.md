@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Building a Multi-Country Real Estate Underwriting Engine in Pure JS &lpar;Canadian Semi-Annual Mortgages, OSFI B-20, US 30yr &amp; French LMNP&rpar;](https://dev.to/pulse-extract/building-a-multi-country-real-estate-underwriting-engine-in-pure-js-canadian-semi-annual-57ag)
-- [Google Analytics 4 y Search Console Automatizados: Cómo Medir el ROI Orgánico](https://dev.to/datalaria/google-analytics-4-y-search-console-automatizados-como-medir-el-roi-organico-1eo9)
-- [7 Game-Based Assessment Practice Sites Compared &lpar;2026&rpar;: What Free Really Means](https://dev.to/yining_lin_5ee8680314309e/7-game-based-assessment-practice-sites-compared-2026-what-free-really-means-3oje)
-- [Twenty-seven agreeing answers became eleven exact rules](https://dev.to/ilya_mozerov_867dbdd91feb/twenty-seven-agreeing-answers-became-eleven-exact-rules-54an)
-- [Evaluating the Three-Year Feasibility and Timeline for Reaching the IOI from a Beginner Level](https://dev.to/serbyte/evaluating-the-three-year-feasibility-and-timeline-for-reaching-the-ioi-from-a-beginner-level-5p4)
+- [ElevenLabs Credit Rollover, Simulated: Plan for Bursty Upload Months in 80 Lines of Stdlib Python](https://dev.to/jadenvo259/elevenlabs-credit-rollover-simulated-plan-for-bursty-upload-months-in-80-lines-of-stdlib-python-1e3j)
+- [Turning a Device Task into RTOS Hardware Requirements](https://dev.to/pmaosofficial/turning-a-device-task-into-rtos-hardware-requirements-2hf3)
+- [x402: Unlocking Per-Request Payments on HTTP](https://dev.to/j-chau32/x402-unlocks-per-request-payments-on-http-58e2)
+- [Whonix-Cloud | Daily, public, reproducible Whonix/Kicksecure builds for the paranoid, directly on Github.](https://dev.to/tabletseeker/whonix-cloud-daily-public-reproducible-whonixkicksecure-builds-for-the-paranoid-directly-on-3cm7)
+- [Building and Leading Cybersecurity Talent — Hacking the Young Korean Academy &lpar;YKA 3.0&rpar;](https://dev.to/00x777/building-and-leading-cybersecurity-talent-hacking-the-young-korean-academy-yka-30-5f7e)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
