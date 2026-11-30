@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [ElevenLabs Credit Rollover, Simulated: Plan for Bursty Upload Months in 80 Lines of Stdlib Python](https://dev.to/jadenvo259/elevenlabs-credit-rollover-simulated-plan-for-bursty-upload-months-in-80-lines-of-stdlib-python-1e3j)
-- [Turning a Device Task into RTOS Hardware Requirements](https://dev.to/pmaosofficial/turning-a-device-task-into-rtos-hardware-requirements-2hf3)
-- [x402: Unlocking Per-Request Payments on HTTP](https://dev.to/j-chau32/x402-unlocks-per-request-payments-on-http-58e2)
-- [Whonix-Cloud | Daily, public, reproducible Whonix/Kicksecure builds for the paranoid, directly on Github.](https://dev.to/tabletseeker/whonix-cloud-daily-public-reproducible-whonixkicksecure-builds-for-the-paranoid-directly-on-3cm7)
-- [Building and Leading Cybersecurity Talent — Hacking the Young Korean Academy &lpar;YKA 3.0&rpar;](https://dev.to/00x777/building-and-leading-cybersecurity-talent-hacking-the-young-korean-academy-yka-30-5f7e)
+- [Como instalar o Chatwoot com Docker e Caddy numa VPS](https://dev.to/nuvits/como-instalar-o-chatwoot-com-docker-e-caddy-numa-vps-2bjp)
+- [Why is my Google Play closed testing tester count not going up? &lpar;stuck at 0 or below 12&rpar;](https://dev.to/appcircleuk/why-is-my-google-play-closed-testing-tester-count-not-going-up-stuck-at-0-or-below-12-4o9)
+- [VPS nos EUA vs Alemanha para o Brasil: latência e quando escolher](https://dev.to/nuvits/vps-nos-eua-vs-alemanha-para-o-brasil-latencia-e-quando-escolher-57a)
+- [I scraped 404 cloud GPU prices across 5 providers. The same RTX 4090 varies 34x.](https://dev.to/bhole_krishna/i-scraped-404-cloud-gpu-prices-across-5-providers-the-same-rtx-4090-varies-34x-5eil)
+- [I can&#39;t debug without AI anymore 😭 &lpar;and it scares me a little&rpar;.](https://dev.to/web_dev-usman/i-cant-debug-without-ai-anymore-and-it-scares-me-a-little-95i)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
