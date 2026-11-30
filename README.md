@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Como instalar o Chatwoot com Docker e Caddy numa VPS](https://dev.to/nuvits/como-instalar-o-chatwoot-com-docker-e-caddy-numa-vps-2bjp)
-- [Why is my Google Play closed testing tester count not going up? &lpar;stuck at 0 or below 12&rpar;](https://dev.to/appcircleuk/why-is-my-google-play-closed-testing-tester-count-not-going-up-stuck-at-0-or-below-12-4o9)
-- [VPS nos EUA vs Alemanha para o Brasil: latência e quando escolher](https://dev.to/nuvits/vps-nos-eua-vs-alemanha-para-o-brasil-latencia-e-quando-escolher-57a)
-- [I scraped 404 cloud GPU prices across 5 providers. The same RTX 4090 varies 34x.](https://dev.to/bhole_krishna/i-scraped-404-cloud-gpu-prices-across-5-providers-the-same-rtx-4090-varies-34x-5eil)
-- [I can&#39;t debug without AI anymore 😭 &lpar;and it scares me a little&rpar;.](https://dev.to/web_dev-usman/i-cant-debug-without-ai-anymore-and-it-scares-me-a-little-95i)
+- [The writer never grades itself: how an Armenian learning site decides which AI-written lessons go live](https://dev.to/sargis_mesropyan_c9e3bc1e/the-writer-never-grades-itself-how-an-armenian-learning-site-decides-which-ai-written-lessons-go-2eba)
+- [Using Microsoft Copilot as a VBA Development Partner](https://dev.to/michaellarocca/using-microsoft-copilot-as-a-vba-development-partner-17gf)
+- [EACCES errno 13: which bit, which directory, and how to fix it](https://dev.to/techbobby/eacces-errno-13-which-bit-which-directory-and-how-to-fix-it-5363)
+- [One AGENTS.md for Claude Code, Codex and Cursor when every agent has its own machine](https://dev.to/sandscale/one-agentsmd-for-claude-code-codex-and-cursor-when-every-agent-has-its-own-machine-4h3b)
+- [Más seguro, más directo: cómo renovamos el login de Esus](https://dev.to/esushealth/mas-seguro-mas-directo-como-renovamos-el-login-de-esus-5f97)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
