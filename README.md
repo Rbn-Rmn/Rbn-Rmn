@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [The writer never grades itself: how an Armenian learning site decides which AI-written lessons go live](https://dev.to/sargis_mesropyan_c9e3bc1e/the-writer-never-grades-itself-how-an-armenian-learning-site-decides-which-ai-written-lessons-go-2eba)
-- [Using Microsoft Copilot as a VBA Development Partner](https://dev.to/michaellarocca/using-microsoft-copilot-as-a-vba-development-partner-17gf)
-- [EACCES errno 13: which bit, which directory, and how to fix it](https://dev.to/techbobby/eacces-errno-13-which-bit-which-directory-and-how-to-fix-it-5363)
-- [One AGENTS.md for Claude Code, Codex and Cursor when every agent has its own machine](https://dev.to/sandscale/one-agentsmd-for-claude-code-codex-and-cursor-when-every-agent-has-its-own-machine-4h3b)
-- [Más seguro, más directo: cómo renovamos el login de Esus](https://dev.to/esushealth/mas-seguro-mas-directo-como-renovamos-el-login-de-esus-5f97)
+- [Devlog: Horse Audio Pauses During Tutorials](https://dev.to/weirdcodesofficial/devlog-horse-audio-pauses-during-tutorials-4j1i)
+- [Provisioning servers across independent providers with Terraform, Ansible and MCP](https://dev.to/noderings/provisioning-servers-across-independent-providers-with-terraform-ansible-and-mcp-p39)
+- [Can an AI worker check an equipment list without a terminal?](https://dev.to/joinwell52/can-an-ai-worker-check-an-equipment-list-without-a-terminal-21cg)
+- [Post-quantum signatures for Bitcoin: why the hard part is bytes, not math](https://dev.to/hupexchange/post-quantum-signatures-for-bitcoin-why-the-hard-part-is-bytes-not-math-2m0k)
+- [Can You Make Videos With Claude Code? Yes. Here&#39;s What Actually Happens, Step by Step](https://dev.to/medevsmaker/can-you-make-videos-with-claude-code-yes-heres-what-actually-happens-step-by-step-2ook)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
