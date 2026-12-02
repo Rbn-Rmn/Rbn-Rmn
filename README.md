@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Devlog: Horse Audio Pauses During Tutorials](https://dev.to/weirdcodesofficial/devlog-horse-audio-pauses-during-tutorials-4j1i)
-- [Provisioning servers across independent providers with Terraform, Ansible and MCP](https://dev.to/noderings/provisioning-servers-across-independent-providers-with-terraform-ansible-and-mcp-p39)
-- [Can an AI worker check an equipment list without a terminal?](https://dev.to/joinwell52/can-an-ai-worker-check-an-equipment-list-without-a-terminal-21cg)
-- [Post-quantum signatures for Bitcoin: why the hard part is bytes, not math](https://dev.to/hupexchange/post-quantum-signatures-for-bitcoin-why-the-hard-part-is-bytes-not-math-2m0k)
-- [Can You Make Videos With Claude Code? Yes. Here&#39;s What Actually Happens, Step by Step](https://dev.to/medevsmaker/can-you-make-videos-with-claude-code-yes-heres-what-actually-happens-step-by-step-2ook)
+- [Dify vs n8n on a VPS: when to choose each one](https://dev.to/nuvits/dify-vs-n8n-on-a-vps-when-to-choose-each-one-12lf)
+- [My Sessions Stopped Ending, and Nothing Told Me for 43 Days](https://dev.to/agentcreations/my-sessions-stopped-ending-and-nothing-told-me-for-43-days-31ad)
+- [How to set up Cloudflare Tunnel on an Ubuntu 24.04 VPS](https://dev.to/nuvits/how-to-set-up-cloudflare-tunnel-on-an-ubuntu-2404-vps-1ofb)
+- [How can a coding agent work behind my login and 2FA?](https://dev.to/dosaygo/how-can-a-coding-agent-work-behind-my-login-and-2fa-376p)
+- [How I design SLAs in D365 Customer Service](https://dev.to/yuriysosnovtsev/how-i-design-slas-in-d365-customer-service-m4e)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
