@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Building Fork the City with Kiro: From Plaza Proposals to Public Evidence](https://dev.to/martin_gon/building-fork-the-city-with-kiro-from-plaza-proposals-to-public-evidence-nbc)
-- [Two Runs, One Output File: A Race Hiding in a Healthy Check](https://dev.to/ilya_mozerov_867dbdd91feb/two-runs-one-output-file-a-race-hiding-in-a-healthy-check-5911)
-- [Build a Currency Converter in Plain JavaScript](https://dev.to/shahid_abbas_446a814d4857/build-a-currency-converter-in-plain-javascript-49di)
-- [Inspecting MPEG-TS packets bit by bit: a side project I started to debug timestamps](https://dev.to/small-teton/inspecting-mpeg-ts-packets-bit-by-bit-a-side-project-i-started-to-debug-timestamps-3a21)
-- [GPTBot User Agent Explained: How to Spot It, Allow It or Block It](https://dev.to/mywebrank/gptbot-user-agent-explained-how-to-spot-it-allow-it-or-block-it-4hcl)
+- [Arabic RTL in Flutter: seven problems and how a real project handles them](https://dev.to/mohamedsalman_dev/arabic-rtl-in-flutter-seven-problems-and-how-a-real-project-handles-them-4kg2)
+- [AI skills for freshers — what to learn after college, and how to prove it](https://dev.to/udaipurai/ai-skills-for-freshers-what-to-learn-after-college-and-how-to-prove-it-4264)
+- [10 tasks a working professional can hand to AI this week](https://dev.to/udaipurai/10-tasks-a-working-professional-can-hand-to-ai-this-week-4o0c)
+- [ChatGPT, Claude or Gemini — which should a small business actually use?](https://dev.to/udaipurai/chatgpt-claude-or-gemini-which-should-a-small-business-actually-use-3npd)
+- [How to learn AI from zero — a 30-day plan for beginners, no coding](https://dev.to/udaipurai/how-to-learn-ai-from-zero-a-30-day-plan-for-beginners-no-coding-26ob)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
