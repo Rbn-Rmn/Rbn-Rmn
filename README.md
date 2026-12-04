@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Is your AI agent allowed to reword your refund policy?](https://dev.to/rick_leffke_6541e28129e2a/is-your-ai-agent-allowed-to-reword-your-refund-policy-27oe)
-- [Why Audio-to-Drum &amp; Bass Tab Tools Miss Ghost Notes &lpar;And Building Offline Review Workbenches in Rust&rpar;](https://dev.to/hannes_wan/why-audio-to-drum-bass-tab-tools-miss-ghost-notes-and-building-offline-review-workbenches-in-37pd)
-- [Editing an AI-assisted draft for class](https://dev.to/michaelwilsonn/editing-an-ai-assisted-draft-for-class-29il)
-- [DPoP in action with pac4j &lpar;2/2&rpar;: server support](https://dev.to/jleleu/dpop-in-action-with-pac4j-22-server-support-22pg)
-- [Why 400 Walls Wasn&#39;t Enough: Interactive AutoCAD .DXF Layer Filtering in Pure TypeScript](https://dev.to/truedraftcad/why-400-walls-wasnt-enough-interactive-autocad-dxf-layer-filtering-in-pure-typescript-4meo)
+- [Building Fork the City with Kiro: From Plaza Proposals to Public Evidence](https://dev.to/martin_gon/building-fork-the-city-with-kiro-from-plaza-proposals-to-public-evidence-nbc)
+- [Two Runs, One Output File: A Race Hiding in a Healthy Check](https://dev.to/ilya_mozerov_867dbdd91feb/two-runs-one-output-file-a-race-hiding-in-a-healthy-check-5911)
+- [Build a Currency Converter in Plain JavaScript](https://dev.to/shahid_abbas_446a814d4857/build-a-currency-converter-in-plain-javascript-49di)
+- [Inspecting MPEG-TS packets bit by bit: a side project I started to debug timestamps](https://dev.to/small-teton/inspecting-mpeg-ts-packets-bit-by-bit-a-side-project-i-started-to-debug-timestamps-3a21)
+- [GPTBot User Agent Explained: How to Spot It, Allow It or Block It](https://dev.to/mywebrank/gptbot-user-agent-explained-how-to-spot-it-allow-it-or-block-it-4hcl)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
