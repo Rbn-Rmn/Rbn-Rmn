@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Arabic RTL in Flutter: seven problems and how a real project handles them](https://dev.to/mohamedsalman_dev/arabic-rtl-in-flutter-seven-problems-and-how-a-real-project-handles-them-4kg2)
-- [AI skills for freshers — what to learn after college, and how to prove it](https://dev.to/udaipurai/ai-skills-for-freshers-what-to-learn-after-college-and-how-to-prove-it-4264)
-- [10 tasks a working professional can hand to AI this week](https://dev.to/udaipurai/10-tasks-a-working-professional-can-hand-to-ai-this-week-4o0c)
-- [ChatGPT, Claude or Gemini — which should a small business actually use?](https://dev.to/udaipurai/chatgpt-claude-or-gemini-which-should-a-small-business-actually-use-3npd)
-- [How to learn AI from zero — a 30-day plan for beginners, no coding](https://dev.to/udaipurai/how-to-learn-ai-from-zero-a-30-day-plan-for-beginners-no-coding-26ob)
+- [Hugging Face Official Benchmarks: Daily Update 2026-12-05](https://dev.to/quantid/hugging-face-official-benchmarks-daily-update-2026-12-05-4a11)
+- [My own QA audited me. Here is what it found.](https://dev.to/sirebels/my-own-qa-audited-me-here-is-what-it-found-3aph)
+- [We can break Ed25519 verification right now — but nobody wins the $250M Bitcoin challenge](https://dev.to/correctover/we-can-break-ed25519-verification-right-now-but-nobody-wins-the-250m-bitcoin-challenge-4411)
+- [Building Offline-First POS Systems &amp; High-SEO Travel Platforms from Scratch — Fares Hany Rezk](https://dev.to/elfaresdev/building-offline-first-pos-systems-high-seo-travel-platforms-from-scratch-fares-hany-rezk-him)
+- [How to run a goal bingo game with friends in 2027](https://dev.to/venn/how-to-run-a-goal-bingo-game-with-friends-in-2027-4eg3)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
