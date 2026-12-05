@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Fair Contest Photo Processing — Judging Quality Against Transfer and Retention Budgets](https://dev.to/lunarbreeze4173085/fair-contest-photo-processing-judging-quality-against-transfer-and-retention-budgets-427h)
-- [Moving a Leased IPv4 /24 Between Data Centers Without Renumbering](https://dev.to/ipye_com/moving-a-leased-ipv4-24-between-data-centers-without-renumbering-1351)
-- [Make Prompt Injection a Type Error: Untrusted Text Your Prompt Builder Refuses](https://dev.to/gabrielanhaia/make-prompt-injection-a-type-error-untrusted-text-your-prompt-builder-refuses-3lf6)
-- [Is P-256 really broken, or did one source and one blog start a panic?](https://dev.to/galascribe/is-p-256-really-broken-or-did-one-source-and-one-blog-start-a-panic-2pp1)
-- [i got bored and so i made a provider for roleplayers](https://dev.to/sdinfi/i-got-bored-and-so-i-made-a-provider-for-roleplayers-3g0)
+- [OpenClaw production readiness: 12 checks that can actually fail](https://dev.to/miprojt/openclaw-production-readiness-12-checks-that-can-actually-fail-3bo9)
+- [추론 시점에 지식을 꽂는다: Darwin-35B ColdWeight로 한국어 사실 질의 20.0에서 56.0점, 파인튜닝 없이](https://dev.to/vidraft_lab/curon-sijeome-jisigeul-ggojneunda-darwin-35b-coldweightro-hangugeo-sasil-jilyi-200eseo-560jeom-paintyuning-eobsi-43mp)
+- [Still running your coding agents on your laptop? give every coding agent its own cloud computer that fully own and control](https://dev.to/arnav_gupta_7575/stop-paying-for-idle-machines-giving-every-coding-agent-its-own-cloud-computer-j44)
+- [How Do CCTP Fast Transfers Work?](https://dev.to/jake-eth/how-do-cctp-fast-transfers-work-411d)
+- [The API Key Made It Worse: 9 of 10 Builds Throttled at 1 Request per Second, and the 30-Day Cache That Makes It Not Matter](https://dev.to/makaminski1337/the-api-key-made-it-worse-9-of-10-builds-throttled-at-1-request-per-second-and-the-30-day-cache-45i0)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
