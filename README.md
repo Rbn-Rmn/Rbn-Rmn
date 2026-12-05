@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Designing a Knowledge-Base Architecture for a Music App Powered by LLMs](https://dev.to/jackmeng/designing-a-knowledge-base-architecture-for-a-music-app-powered-by-llms-499d)
-- [From Spreadsheets to a Real System: A Developer&#39;s Checklist Before the First Line of Code](https://dev.to/nurulalamjewel/from-spreadsheets-to-a-real-system-a-developers-checklist-before-the-first-line-of-code-3ppj)
-- [Why Ranking #1 on Google Still Leaves Your SaaS Invisible in ChatGPT &amp; Perplexity &lpar;2026 Data&rpar;](https://dev.to/8_alpha_f5cb853ed02c928ce/why-ranking-1-on-google-still-leaves-your-saas-invisible-in-chatgpt-perplexity-2026-data-56ho)
-- [ItsHelloAudio Labs: Product Index, Specifications, and Desktop Manager &lpar;VST3 / AU&rpar;](https://dev.to/belvaba/itshelloaudio-labs-product-index-specifications-and-desktop-manager-vst3-au-4nn3)
-- [SGLang 1.0 Upgrade Audit: Removed Flags, Admin Routes That Return 403, and a Router Swap to Test Before You Roll Out](https://dev.to/wolfsea2357/sglang-10-upgrade-audit-removed-flags-admin-routes-that-return-403-and-a-router-swap-to-test-21ek)
+- [Fair Contest Photo Processing — Judging Quality Against Transfer and Retention Budgets](https://dev.to/lunarbreeze4173085/fair-contest-photo-processing-judging-quality-against-transfer-and-retention-budgets-427h)
+- [Moving a Leased IPv4 /24 Between Data Centers Without Renumbering](https://dev.to/ipye_com/moving-a-leased-ipv4-24-between-data-centers-without-renumbering-1351)
+- [Make Prompt Injection a Type Error: Untrusted Text Your Prompt Builder Refuses](https://dev.to/gabrielanhaia/make-prompt-injection-a-type-error-untrusted-text-your-prompt-builder-refuses-3lf6)
+- [Is P-256 really broken, or did one source and one blog start a panic?](https://dev.to/galascribe/is-p-256-really-broken-or-did-one-source-and-one-blog-start-a-panic-2pp1)
+- [i got bored and so i made a provider for roleplayers](https://dev.to/sdinfi/i-got-bored-and-so-i-made-a-provider-for-roleplayers-3g0)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
