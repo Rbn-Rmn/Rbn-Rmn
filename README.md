@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Hugging Face Official Benchmarks: Daily Update 2026-12-05](https://dev.to/quantid/hugging-face-official-benchmarks-daily-update-2026-12-05-4a11)
-- [My own QA audited me. Here is what it found.](https://dev.to/sirebels/my-own-qa-audited-me-here-is-what-it-found-3aph)
-- [We can break Ed25519 verification right now — but nobody wins the $250M Bitcoin challenge](https://dev.to/correctover/we-can-break-ed25519-verification-right-now-but-nobody-wins-the-250m-bitcoin-challenge-4411)
-- [Building Offline-First POS Systems &amp; High-SEO Travel Platforms from Scratch — Fares Hany Rezk](https://dev.to/elfaresdev/building-offline-first-pos-systems-high-seo-travel-platforms-from-scratch-fares-hany-rezk-him)
-- [How to run a goal bingo game with friends in 2027](https://dev.to/venn/how-to-run-a-goal-bingo-game-with-friends-in-2027-4eg3)
+- [Designing a Knowledge-Base Architecture for a Music App Powered by LLMs](https://dev.to/jackmeng/designing-a-knowledge-base-architecture-for-a-music-app-powered-by-llms-499d)
+- [From Spreadsheets to a Real System: A Developer&#39;s Checklist Before the First Line of Code](https://dev.to/nurulalamjewel/from-spreadsheets-to-a-real-system-a-developers-checklist-before-the-first-line-of-code-3ppj)
+- [Why Ranking #1 on Google Still Leaves Your SaaS Invisible in ChatGPT &amp; Perplexity &lpar;2026 Data&rpar;](https://dev.to/8_alpha_f5cb853ed02c928ce/why-ranking-1-on-google-still-leaves-your-saas-invisible-in-chatgpt-perplexity-2026-data-56ho)
+- [ItsHelloAudio Labs: Product Index, Specifications, and Desktop Manager &lpar;VST3 / AU&rpar;](https://dev.to/belvaba/itshelloaudio-labs-product-index-specifications-and-desktop-manager-vst3-au-4nn3)
+- [SGLang 1.0 Upgrade Audit: Removed Flags, Admin Routes That Return 403, and a Router Swap to Test Before You Roll Out](https://dev.to/wolfsea2357/sglang-10-upgrade-audit-removed-flags-admin-routes-that-return-403-and-a-router-swap-to-test-21ek)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
