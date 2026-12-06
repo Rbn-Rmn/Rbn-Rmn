@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Intl API for Beginners: Dates, Numbers and Currencies in Any Language](https://dev.to/arhan_khan/intl-api-for-beginners-dates-numbers-and-currencies-in-any-language-17j3)
-- [Bainana: calls and messages without the internet](https://dev.to/gamal215/bainana-calls-and-messages-without-the-internet-gf4)
-- [Does Stop Reach the Model? Test Cancellation Through a Real Next.js Route](https://dev.to/gde/does-stop-reach-the-model-test-cancellation-through-a-real-nextjs-route-30bg)
-- [FormData for Beginners: Send Forms with JavaScript](https://dev.to/arhan_khan/formdata-for-beginners-send-forms-with-javascript-42mg)
-- [Faster charts from the community](https://dev.to/uixmat/faster-charts-from-the-community-1838)
+- [I got tired of wondering if I could trust the AI tools I use.](https://dev.to/peepsick/i-got-tired-of-wondering-if-i-could-trust-the-ai-tools-i-use-1g1m)
+- [A free, open-source Shopify currency converter app, and how it&#39;s built](https://dev.to/john_william_london/a-free-open-source-shopify-currency-converter-app-and-how-its-built-26n)
+- [Architecting Low-Latency Geofencing for Automated Sound Profiles](https://dev.to/haseebthedev0/architecting-low-latency-geofencing-for-automated-sound-profiles-bp)
+- [Free test data for Italian e-invoices &lpar;FatturaPA&rpar;, with 13 broken ones on purpose](https://dev.to/fmdatalab/free-test-data-for-italian-e-invoices-fatturapa-with-13-broken-ones-on-purpose-224f)
+- [Python PDF and ZIP Packets Retain 3 Separate Signed Files &lpar;For OCR&rpar;](https://dev.to/maximiliannilsson7568/python-pdf-and-zip-packets-retain-3-separate-signed-files-for-ocr-3l2c)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
