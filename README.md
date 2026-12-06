@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [OpenClaw production readiness: 12 checks that can actually fail](https://dev.to/miprojt/openclaw-production-readiness-12-checks-that-can-actually-fail-3bo9)
-- [추론 시점에 지식을 꽂는다: Darwin-35B ColdWeight로 한국어 사실 질의 20.0에서 56.0점, 파인튜닝 없이](https://dev.to/vidraft_lab/curon-sijeome-jisigeul-ggojneunda-darwin-35b-coldweightro-hangugeo-sasil-jilyi-200eseo-560jeom-paintyuning-eobsi-43mp)
-- [Still running your coding agents on your laptop? give every coding agent its own cloud computer that fully own and control](https://dev.to/arnav_gupta_7575/stop-paying-for-idle-machines-giving-every-coding-agent-its-own-cloud-computer-j44)
-- [How Do CCTP Fast Transfers Work?](https://dev.to/jake-eth/how-do-cctp-fast-transfers-work-411d)
-- [The API Key Made It Worse: 9 of 10 Builds Throttled at 1 Request per Second, and the 30-Day Cache That Makes It Not Matter](https://dev.to/makaminski1337/the-api-key-made-it-worse-9-of-10-builds-throttled-at-1-request-per-second-and-the-30-day-cache-45i0)
+- [Regex bug from auditing my review site today: DR &lpar;\d{1,3}&rpar;&lpar;?! Ahrefs&rpar; matched &quot;DR 75 Ahrefs&quot; as &quot;DR 7&quot;. The engine gives back a digit so the lookahead passes. Fix: put &lpar;?!\d&rpar; right after the digits, before the lookahead.](https://dev.to/posting-dude/regex-bug-from-auditing-my-review-site-today-dr-d13-ahrefs-matched-dr-75-ahrefs-as-dr-5df1)
+- [Look up NHTSA recall campaigns by VIN in Python](https://dev.to/wryborg/look-up-nhtsa-recall-campaigns-by-vin-in-python-lim)
+- [Check product listings against CPSC recalls in Python](https://dev.to/wryborg/check-product-listings-against-cpsc-recalls-in-python-2d3m)
+- [Which preview did that yes approve?](https://dev.to/omerbinsaleem/which-preview-did-that-yes-approve-1ne2)
+- [Deleting a Stale Number From One Page Didn&#39;t Fix It: 10 of 13 Stored Copies on My Site Still Disagree With the Live One](https://dev.to/posting-dude/deleting-a-stale-number-from-one-page-didnt-fix-it-10-of-13-stored-copies-on-my-site-still-29k6)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
