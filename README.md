@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Regex bug from auditing my review site today: DR &lpar;\d{1,3}&rpar;&lpar;?! Ahrefs&rpar; matched &quot;DR 75 Ahrefs&quot; as &quot;DR 7&quot;. The engine gives back a digit so the lookahead passes. Fix: put &lpar;?!\d&rpar; right after the digits, before the lookahead.](https://dev.to/posting-dude/regex-bug-from-auditing-my-review-site-today-dr-d13-ahrefs-matched-dr-75-ahrefs-as-dr-5df1)
-- [Look up NHTSA recall campaigns by VIN in Python](https://dev.to/wryborg/look-up-nhtsa-recall-campaigns-by-vin-in-python-lim)
-- [Check product listings against CPSC recalls in Python](https://dev.to/wryborg/check-product-listings-against-cpsc-recalls-in-python-2d3m)
-- [Which preview did that yes approve?](https://dev.to/omerbinsaleem/which-preview-did-that-yes-approve-1ne2)
-- [Deleting a Stale Number From One Page Didn&#39;t Fix It: 10 of 13 Stored Copies on My Site Still Disagree With the Live One](https://dev.to/posting-dude/deleting-a-stale-number-from-one-page-didnt-fix-it-10-of-13-stored-copies-on-my-site-still-29k6)
+- [Intl API for Beginners: Dates, Numbers and Currencies in Any Language](https://dev.to/arhan_khan/intl-api-for-beginners-dates-numbers-and-currencies-in-any-language-17j3)
+- [Bainana: calls and messages without the internet](https://dev.to/gamal215/bainana-calls-and-messages-without-the-internet-gf4)
+- [Does Stop Reach the Model? Test Cancellation Through a Real Next.js Route](https://dev.to/gde/does-stop-reach-the-model-test-cancellation-through-a-real-nextjs-route-30bg)
+- [FormData for Beginners: Send Forms with JavaScript](https://dev.to/arhan_khan/formdata-for-beginners-send-forms-with-javascript-42mg)
+- [Faster charts from the community](https://dev.to/uixmat/faster-charts-from-the-community-1838)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
