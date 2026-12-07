@@ -133,11 +133,13 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [I got tired of wondering if I could trust the AI tools I use.](https://dev.to/peepsick/i-got-tired-of-wondering-if-i-could-trust-the-ai-tools-i-use-1g1m)
-- [A free, open-source Shopify currency converter app, and how it&#39;s built](https://dev.to/john_william_london/a-free-open-source-shopify-currency-converter-app-and-how-its-built-26n)
-- [Architecting Low-Latency Geofencing for Automated Sound Profiles](https://dev.to/haseebthedev0/architecting-low-latency-geofencing-for-automated-sound-profiles-bp)
-- [Free test data for Italian e-invoices &lpar;FatturaPA&rpar;, with 13 broken ones on purpose](https://dev.to/fmdatalab/free-test-data-for-italian-e-invoices-fatturapa-with-13-broken-ones-on-purpose-224f)
-- [Python PDF and ZIP Packets Retain 3 Separate Signed Files &lpar;For OCR&rpar;](https://dev.to/maximiliannilsson7568/python-pdf-and-zip-packets-retain-3-separate-signed-files-for-ocr-3l2c)
+- [Auditing Malformed Email and SMS Notification Payload Evidence &lpar;Signup Schema Checks&rpar;](https://dev.to/siegfriedfletcher5869/auditing-malformed-email-and-sms-notification-payload-evidence-signup-schema-checks-2o75)
+- [Day 25 of a Pregnancy: The Date Math Behind &quot;25 Days Pregnant&quot;](https://dev.to/duedatecalc/day-25-of-a-pregnancy-the-date-math-behind-25-days-pregnant-28ig)
+- [UBL, CII and 43 EN 16931 rules: building an EU e-invoice validator that doesn&#39;t trust floats](https://dev.to/change03/ubl-cii-and-43-en-16931-rules-building-an-eu-e-invoice-validator-that-doesnt-trust-floats-27cp)
+- [Tired of passing USB drives around just to share files across PCs on the same network? 🪟📂
+Episode 10 — Shared Folders: Share via Properties &gt; Sharing, combine Share + NTFS permissions, and access using \\ComputerName\ShareName!
+#Windows #TechTips #Shared](https://dev.to/yash-infra/tired-of-passing-usb-drives-around-just-to-share-files-across-pcs-on-the-same-network-episode-49hc)
+- [Transaction Pooling Will Break Your Session State: PgBouncer Pitfalls After the Easy Setup](https://dev.to/seshikanthguduri/transaction-pooling-will-break-your-session-state-pgbouncer-pitfalls-after-the-easy-setup-3kim)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
