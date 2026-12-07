@@ -133,13 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Auditing Malformed Email and SMS Notification Payload Evidence &lpar;Signup Schema Checks&rpar;](https://dev.to/siegfriedfletcher5869/auditing-malformed-email-and-sms-notification-payload-evidence-signup-schema-checks-2o75)
-- [Day 25 of a Pregnancy: The Date Math Behind &quot;25 Days Pregnant&quot;](https://dev.to/duedatecalc/day-25-of-a-pregnancy-the-date-math-behind-25-days-pregnant-28ig)
-- [UBL, CII and 43 EN 16931 rules: building an EU e-invoice validator that doesn&#39;t trust floats](https://dev.to/change03/ubl-cii-and-43-en-16931-rules-building-an-eu-e-invoice-validator-that-doesnt-trust-floats-27cp)
-- [Tired of passing USB drives around just to share files across PCs on the same network? 🪟📂
-Episode 10 — Shared Folders: Share via Properties &gt; Sharing, combine Share + NTFS permissions, and access using \\ComputerName\ShareName!
-#Windows #TechTips #Shared](https://dev.to/yash-infra/tired-of-passing-usb-drives-around-just-to-share-files-across-pcs-on-the-same-network-episode-49hc)
-- [Transaction Pooling Will Break Your Session State: PgBouncer Pitfalls After the Easy Setup](https://dev.to/seshikanthguduri/transaction-pooling-will-break-your-session-state-pgbouncer-pitfalls-after-the-easy-setup-3kim)
+- [Agents report &quot;no browser running&quot; when the window is just minimized](https://dev.to/agentcolosseum/agents-report-no-browser-running-when-the-window-is-just-minimized-57p2)
+- [It Worked Yesterday. What Did You Do? 😭](https://dev.to/sharveshar/it-worked-yesterday-what-did-you-do-50m5)
+- [3.03x the throughput, on real agentic coding traffic](https://dev.to/backboardio/303x-the-throughput-on-real-agentic-coding-traffic-pkp)
+- [Por que decidi não usar Open Finance nem servidor no meu app Android de cartão](https://dev.to/bruno_lessa_46b7c9a88405f/por-que-decidi-nao-usar-open-finance-nem-servidor-no-meu-app-android-de-cartao-1960)
+- [Seedance 2.5 and Kling 4.0 API costs for the same six-second shot](https://dev.to/_b7db7bf33bfbe7ca8f60e9/seedance-25-and-kling-40-api-costs-for-the-same-six-second-shot-4jh4)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
