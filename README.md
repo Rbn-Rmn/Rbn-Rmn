@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [uniq -d Found No Duplicate Clips in a Folder With Two Pairs and Exited 0: uniq Only Compares Adjacent Lines](https://dev.to/superfunicular/uniq-d-found-no-duplicate-clips-in-a-folder-with-two-pairs-and-exited-0-uniq-only-compares-3hg)
-- [We checked 1,702 advertised Amazon deals this week. 18% weren&#39;t real discounts.](https://dev.to/worthitforyou/we-checked-1702-advertised-amazon-deals-this-week-18-werent-real-discounts-3a5a)
-- [Mixture of Experts Explained: Why a 47B Model Runs Like 13B &lpar;and Still Needs 47B of Memory&rpar;](https://dev.to/m_t_ramkrushna/mixture-of-experts-explained-why-a-47b-model-runs-like-13b-and-still-needs-47b-of-memory-13ip)
-- [From CSV to Dashboard: A Serverless Data Pipeline with S3, Lambda, Athena and Power BI](https://dev.to/patdevops/from-csv-to-dashboard-a-serverless-data-pipeline-with-s3-lambda-athena-and-power-bi-ipi)
-- [The 1-cent candidates: why YeNo&#39;s multi-candidate markets add up to more than 100%](https://dev.to/zidanpratama_kin/the-1-cent-candidates-why-yenos-multi-candidate-markets-add-up-to-more-than-100-5h9m)
+- [Laravel Released Its Rust Framework. Here&#39;s What I&#39;d Move Off PHP](https://dev.to/harundotdev/laravel-released-its-rust-framework-heres-what-id-move-off-php-3fn8)
+- [A Kansas judge ruled that giving an AI agent folder access counts as submitting the files](https://dev.to/ganesh_sivakumar_359edfcd/a-kansas-judge-ruled-that-giving-an-ai-agent-folder-access-counts-as-submitting-the-files-9pf)
+- [Shared agent memory is easy. Control is the hard part.](https://dev.to/northmeadow/shared-agent-memory-is-easy-control-is-the-hard-part-45e1)
+- [Why Claude Code Time Estimates Are Poor](https://dev.to/eivindkjosbakken/why-claude-code-time-estimates-are-poor-3c66)
+- [Sealing every social token, without asking anyone to reconnect](https://dev.to/jonas_nguyen/sealing-every-social-token-without-asking-anyone-to-reconnect-3j00)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
