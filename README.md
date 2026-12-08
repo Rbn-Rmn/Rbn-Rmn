@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Agents report &quot;no browser running&quot; when the window is just minimized](https://dev.to/agentcolosseum/agents-report-no-browser-running-when-the-window-is-just-minimized-57p2)
-- [It Worked Yesterday. What Did You Do? 😭](https://dev.to/sharveshar/it-worked-yesterday-what-did-you-do-50m5)
-- [3.03x the throughput, on real agentic coding traffic](https://dev.to/backboardio/303x-the-throughput-on-real-agentic-coding-traffic-pkp)
-- [Por que decidi não usar Open Finance nem servidor no meu app Android de cartão](https://dev.to/bruno_lessa_46b7c9a88405f/por-que-decidi-nao-usar-open-finance-nem-servidor-no-meu-app-android-de-cartao-1960)
-- [Seedance 2.5 and Kling 4.0 API costs for the same six-second shot](https://dev.to/_b7db7bf33bfbe7ca8f60e9/seedance-25-and-kling-40-api-costs-for-the-same-six-second-shot-4jh4)
+- [uniq -d Found No Duplicate Clips in a Folder With Two Pairs and Exited 0: uniq Only Compares Adjacent Lines](https://dev.to/superfunicular/uniq-d-found-no-duplicate-clips-in-a-folder-with-two-pairs-and-exited-0-uniq-only-compares-3hg)
+- [We checked 1,702 advertised Amazon deals this week. 18% weren&#39;t real discounts.](https://dev.to/worthitforyou/we-checked-1702-advertised-amazon-deals-this-week-18-werent-real-discounts-3a5a)
+- [Mixture of Experts Explained: Why a 47B Model Runs Like 13B &lpar;and Still Needs 47B of Memory&rpar;](https://dev.to/m_t_ramkrushna/mixture-of-experts-explained-why-a-47b-model-runs-like-13b-and-still-needs-47b-of-memory-13ip)
+- [From CSV to Dashboard: A Serverless Data Pipeline with S3, Lambda, Athena and Power BI](https://dev.to/patdevops/from-csv-to-dashboard-a-serverless-data-pipeline-with-s3-lambda-athena-and-power-bi-ipi)
+- [The 1-cent candidates: why YeNo&#39;s multi-candidate markets add up to more than 100%](https://dev.to/zidanpratama_kin/the-1-cent-candidates-why-yenos-multi-candidate-markets-add-up-to-more-than-100-5h9m)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
