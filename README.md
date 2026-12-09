@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [How to Recap Decisions Across Multiple Meetings Without Guessing](https://dev.to/tomaszkrystman/how-to-recap-decisions-across-multiple-meetings-without-guessing-48fh)
-- [Why a typing sound app needs more than a WAV file per key](https://dev.to/tommybuilds/why-a-typing-sound-app-needs-more-than-a-wav-file-per-key-oin)
-- [Six Checks Before You Trust a MOSFET in a BLDC Bridge](https://dev.to/olukeycomponents/six-checks-before-you-trust-a-mosfet-in-a-bldc-bridge-5a8l)
-- [Architecting reliable geofencing in Android without battery drain](https://dev.to/haseebthedev0/architecting-reliable-geofencing-in-android-without-battery-drain-2jo2)
-- [The QA Team Was Never the Quality Owner](https://dev.to/ricardo_vano_25ad2fa57d1f/the-qa-team-was-never-the-quality-owner-17h6)
+- [WooCommerce payment gateways for the Checkout block: a working integration](https://dev.to/hamzaahmadaslam/woocommerce-payment-gateways-for-the-checkout-block-a-working-integration-56o3)
+- [Flatten nested JSON to CSV in Python: dotted columns, arrays, key collisions and spreadsheet formulas](https://dev.to/fecklesspleb/flatten-nested-json-to-csv-in-python-dotted-columns-arrays-key-collisions-and-spreadsheet-4ha0)
+- [Picking Your CI/CD Backbone: GitHub Actions or GitLab CI/CD](https://dev.to/neticslabs/picking-your-cicd-backbone-github-actions-or-gitlab-cicd-1j7m)
+- [Internationalization vs Localization &lpar;i18n vs l10n&rpar;: The Difference Explained](https://dev.to/babelize/internationalization-vs-localization-i18n-vs-l10n-the-difference-explained-5e51)
+- [How to Fix a Sitemap 403 Caused by a Cloudflare AI Training Policy](https://dev.to/neticslabs/how-to-fix-a-sitemap-403-caused-by-a-cloudflare-ai-training-policy-2cmk)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
