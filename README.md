@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Laravel Released Its Rust Framework. Here&#39;s What I&#39;d Move Off PHP](https://dev.to/harundotdev/laravel-released-its-rust-framework-heres-what-id-move-off-php-3fn8)
-- [A Kansas judge ruled that giving an AI agent folder access counts as submitting the files](https://dev.to/ganesh_sivakumar_359edfcd/a-kansas-judge-ruled-that-giving-an-ai-agent-folder-access-counts-as-submitting-the-files-9pf)
-- [Shared agent memory is easy. Control is the hard part.](https://dev.to/northmeadow/shared-agent-memory-is-easy-control-is-the-hard-part-45e1)
-- [Why Claude Code Time Estimates Are Poor](https://dev.to/eivindkjosbakken/why-claude-code-time-estimates-are-poor-3c66)
-- [Sealing every social token, without asking anyone to reconnect](https://dev.to/jonas_nguyen/sealing-every-social-token-without-asking-anyone-to-reconnect-3j00)
+- [How to Recap Decisions Across Multiple Meetings Without Guessing](https://dev.to/tomaszkrystman/how-to-recap-decisions-across-multiple-meetings-without-guessing-48fh)
+- [Why a typing sound app needs more than a WAV file per key](https://dev.to/tommybuilds/why-a-typing-sound-app-needs-more-than-a-wav-file-per-key-oin)
+- [Six Checks Before You Trust a MOSFET in a BLDC Bridge](https://dev.to/olukeycomponents/six-checks-before-you-trust-a-mosfet-in-a-bldc-bridge-5a8l)
+- [Architecting reliable geofencing in Android without battery drain](https://dev.to/haseebthedev0/architecting-reliable-geofencing-in-android-without-battery-drain-2jo2)
+- [The QA Team Was Never the Quality Owner](https://dev.to/ricardo_vano_25ad2fa57d1f/the-qa-team-was-never-the-quality-owner-17h6)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
