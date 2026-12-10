@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [WooCommerce payment gateways for the Checkout block: a working integration](https://dev.to/hamzaahmadaslam/woocommerce-payment-gateways-for-the-checkout-block-a-working-integration-56o3)
-- [Flatten nested JSON to CSV in Python: dotted columns, arrays, key collisions and spreadsheet formulas](https://dev.to/fecklesspleb/flatten-nested-json-to-csv-in-python-dotted-columns-arrays-key-collisions-and-spreadsheet-4ha0)
-- [Picking Your CI/CD Backbone: GitHub Actions or GitLab CI/CD](https://dev.to/neticslabs/picking-your-cicd-backbone-github-actions-or-gitlab-cicd-1j7m)
-- [Internationalization vs Localization &lpar;i18n vs l10n&rpar;: The Difference Explained](https://dev.to/babelize/internationalization-vs-localization-i18n-vs-l10n-the-difference-explained-5e51)
-- [How to Fix a Sitemap 403 Caused by a Cloudflare AI Training Policy](https://dev.to/neticslabs/how-to-fix-a-sitemap-403-caused-by-a-cloudflare-ai-training-policy-2cmk)
+- [Designing Privacy-Safe Throwaway Email Tests](https://dev.to/bitheirstake/designing-privacy-safe-throwaway-email-tests-4l1j)
+- [Heroku sustaining mode, nine months on: what leaving costs](https://dev.to/thegdsks/heroku-sustaining-mode-nine-months-on-what-leaving-costs-303l)
+- [From Glama Grade B to 13/13 Grade A &lpar;4.4/5.0&rpar;: Engineering MCP 2025-03-26 Tool Annotations and Explicit _routes.json on Cloudflare Pages](https://dev.to/mike_ng_b84356eec927e0786/from-glama-grade-b-to-1313-grade-a-4450-engineering-mcp-2025-03-26-tool-annotations-and-6g4)
+- [Automating Multi‑Channel Content Publishing with a Single GitHub Action](https://dev.to/zaerohell/automating-multi-channel-content-publishing-with-a-single-github-action-oaj)
+- [Google Artemis: What It Is, Where It Stands, and How to Run It Yourself](https://dev.to/bgtpltdcyber/google-artemis-what-it-is-where-it-stands-and-how-to-run-it-yourself-4c86)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
