@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Designing Privacy-Safe Throwaway Email Tests](https://dev.to/bitheirstake/designing-privacy-safe-throwaway-email-tests-4l1j)
-- [Heroku sustaining mode, nine months on: what leaving costs](https://dev.to/thegdsks/heroku-sustaining-mode-nine-months-on-what-leaving-costs-303l)
-- [From Glama Grade B to 13/13 Grade A &lpar;4.4/5.0&rpar;: Engineering MCP 2025-03-26 Tool Annotations and Explicit _routes.json on Cloudflare Pages](https://dev.to/mike_ng_b84356eec927e0786/from-glama-grade-b-to-1313-grade-a-4450-engineering-mcp-2025-03-26-tool-annotations-and-6g4)
-- [Automating Multi‑Channel Content Publishing with a Single GitHub Action](https://dev.to/zaerohell/automating-multi-channel-content-publishing-with-a-single-github-action-oaj)
-- [Google Artemis: What It Is, Where It Stands, and How to Run It Yourself](https://dev.to/bgtpltdcyber/google-artemis-what-it-is-where-it-stands-and-how-to-run-it-yourself-4c86)
+- [Alert Decisions: Metrics API Polling for Tenant Experiment Rollback Safety](https://dev.to/aidensterling3417/alert-decisions-metrics-api-polling-for-tenant-experiment-rollback-safety-117j)
+- [Using Change Signals to Monitor Rockwell PLC Exposure](https://dev.to/onaeiuspkz/using-change-signals-to-monitor-rockwell-plc-exposure-49od)
+- [SaaS Downtime Monitoring: Evidence Contracts Before Reversing Developer Tool Releases](https://dev.to/starspiregavren48/saas-downtime-monitoring-evidence-contracts-before-reversing-developer-tool-releases-3pop)
+- [My SaaS Stores a Client&#39;s Language Three Ways. Its Report Emails Speak Two at Once.](https://dev.to/nabeelbaghoor/my-saas-stores-a-clients-language-three-ways-its-report-emails-speak-two-at-once-3oh4)
+- [How to view and search messages in a Kafka topic](https://dev.to/queuehunter/how-to-view-and-search-messages-in-a-kafka-topic-310g)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
