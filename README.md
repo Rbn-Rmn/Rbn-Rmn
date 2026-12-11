@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Alert Decisions: Metrics API Polling for Tenant Experiment Rollback Safety](https://dev.to/aidensterling3417/alert-decisions-metrics-api-polling-for-tenant-experiment-rollback-safety-117j)
-- [Using Change Signals to Monitor Rockwell PLC Exposure](https://dev.to/onaeiuspkz/using-change-signals-to-monitor-rockwell-plc-exposure-49od)
-- [SaaS Downtime Monitoring: Evidence Contracts Before Reversing Developer Tool Releases](https://dev.to/starspiregavren48/saas-downtime-monitoring-evidence-contracts-before-reversing-developer-tool-releases-3pop)
-- [My SaaS Stores a Client&#39;s Language Three Ways. Its Report Emails Speak Two at Once.](https://dev.to/nabeelbaghoor/my-saas-stores-a-clients-language-three-ways-its-report-emails-speak-two-at-once-3oh4)
-- [How to view and search messages in a Kafka topic](https://dev.to/queuehunter/how-to-view-and-search-messages-in-a-kafka-topic-310g)
+- [Our free-week end date is printed in the server&#39;s time zone, so for a customer in Los Angeles it can name the day after the charge](https://dev.to/daniel_pertu/our-free-week-end-date-is-printed-in-the-servers-time-zone-so-for-a-customer-in-los-angeles-it-2868)
+- [Building a Smart Factory from Scratch: Understanding ERP, PLM, MES, WMS, and QMS](https://dev.to/frankzhang/building-a-smart-factory-from-scratch-understanding-erp-plm-mes-wms-and-qms-3fo0)
+- [The Boring Plumbing Under an Unattended Agent](https://dev.to/grimicorn/the-boring-plumbing-under-an-unattended-agent-2cko)
+- [Quando um gerenciador de downloads é mais rápido que um navegador &lpar;e quando não é&rpar;](https://dev.to/larry_deng_e2884b68273e7e/quando-um-gerenciador-de-downloads-e-mais-rapido-que-um-navegador-e-quando-nao-e-4a4e)
+- [I asked our EU tax switch about all 676 two-letter country codes, and it said yes to exactly 27, and to one error message it should not](https://dev.to/daniel_pertu/i-asked-our-eu-tax-switch-about-all-676-two-letter-country-codes-and-it-said-yes-to-exactly-27-and-48ie)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
