@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Our free-week end date is printed in the server&#39;s time zone, so for a customer in Los Angeles it can name the day after the charge](https://dev.to/daniel_pertu/our-free-week-end-date-is-printed-in-the-servers-time-zone-so-for-a-customer-in-los-angeles-it-2868)
-- [Building a Smart Factory from Scratch: Understanding ERP, PLM, MES, WMS, and QMS](https://dev.to/frankzhang/building-a-smart-factory-from-scratch-understanding-erp-plm-mes-wms-and-qms-3fo0)
-- [The Boring Plumbing Under an Unattended Agent](https://dev.to/grimicorn/the-boring-plumbing-under-an-unattended-agent-2cko)
-- [Quando um gerenciador de downloads é mais rápido que um navegador &lpar;e quando não é&rpar;](https://dev.to/larry_deng_e2884b68273e7e/quando-um-gerenciador-de-downloads-e-mais-rapido-que-um-navegador-e-quando-nao-e-4a4e)
-- [I asked our EU tax switch about all 676 two-letter country codes, and it said yes to exactly 27, and to one error message it should not](https://dev.to/daniel_pertu/i-asked-our-eu-tax-switch-about-all-676-two-letter-country-codes-and-it-said-yes-to-exactly-27-and-48ie)
+- [AI Agents and Tool Use for Frontend Engineers: ReAct Loops, Trace Trees, and MCP](https://dev.to/rishsri/ai-agents-and-tool-use-for-frontend-engineers-react-loops-trace-trees-and-mcp-3k43)
+- [Building a Hardware Watchdog PCI Driver, Resource Manager and Pulse-Based Fault Supervisor on QNX SDP 8.0](https://dev.to/dishabhargav/building-a-hardware-watchdog-pci-driver-resource-manager-and-pulse-based-fault-supervisor-on-qnx-30k4)
+- [Recoverable Device Status Fanout Through One Dashboard Batch Publish Pipeline](https://dev.to/seraphinalyn7139/recoverable-device-status-fanout-through-one-dashboard-batch-publish-pipeline-242m)
+- [Four agents are waiting. Why does my dashboard say eight?](https://dev.to/2fik/four-agents-are-waiting-why-does-my-dashboard-say-eight-45b8)
+- [The file didn&#39;t change, but we parsed it 190 times a second](https://dev.to/ilya_mozerov_867dbdd91feb/the-file-didnt-change-but-we-parsed-it-190-times-a-second-288a)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
