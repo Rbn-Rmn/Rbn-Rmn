@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [AI Agents and Tool Use for Frontend Engineers: ReAct Loops, Trace Trees, and MCP](https://dev.to/rishsri/ai-agents-and-tool-use-for-frontend-engineers-react-loops-trace-trees-and-mcp-3k43)
-- [Building a Hardware Watchdog PCI Driver, Resource Manager and Pulse-Based Fault Supervisor on QNX SDP 8.0](https://dev.to/dishabhargav/building-a-hardware-watchdog-pci-driver-resource-manager-and-pulse-based-fault-supervisor-on-qnx-30k4)
-- [Recoverable Device Status Fanout Through One Dashboard Batch Publish Pipeline](https://dev.to/seraphinalyn7139/recoverable-device-status-fanout-through-one-dashboard-batch-publish-pipeline-242m)
-- [Four agents are waiting. Why does my dashboard say eight?](https://dev.to/2fik/four-agents-are-waiting-why-does-my-dashboard-say-eight-45b8)
-- [The file didn&#39;t change, but we parsed it 190 times a second](https://dev.to/ilya_mozerov_867dbdd91feb/the-file-didnt-change-but-we-parsed-it-190-times-a-second-288a)
+- [Design a Rate Limiter &lpar;Token Bucket&rpar;: Low-Level Design &lpar;LLD&rpar; Interview Guide](https://dev.to/growasengineers/design-a-rate-limiter-token-bucket-low-level-design-lld-interview-guide-1hl0)
+- [Tenda A9 Range Extender Setup: Open Network, Cleartext Credentials, Upgrade Path](https://dev.to/johnettwawers/tenda-a9-range-extender-setup-open-network-cleartext-credentials-upgrade-path-38a7)
+- [Design a Parking Lot System: Low-Level Design &lpar;LLD&rpar; Interview Guide](https://dev.to/growasengineers/design-a-parking-lot-system-low-level-design-lld-interview-guide-pk2)
+- [Design a URL Shortener: High-Level Design &lpar;HLD&rpar; Interview Guide](https://dev.to/growasengineers/design-a-url-shortener-high-level-design-hld-interview-guide-33p9)
+- [Google Sheets Nightly Backup: Promised 30 Copies, Kept 72 in 62 Folders](https://dev.to/hayrullahkar/google-sheets-nightly-backup-promised-30-copies-kept-72-in-62-folders-17h4)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
