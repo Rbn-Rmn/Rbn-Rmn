@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Design a Rate Limiter &lpar;Token Bucket&rpar;: Low-Level Design &lpar;LLD&rpar; Interview Guide](https://dev.to/growasengineers/design-a-rate-limiter-token-bucket-low-level-design-lld-interview-guide-1hl0)
-- [Tenda A9 Range Extender Setup: Open Network, Cleartext Credentials, Upgrade Path](https://dev.to/johnettwawers/tenda-a9-range-extender-setup-open-network-cleartext-credentials-upgrade-path-38a7)
-- [Design a Parking Lot System: Low-Level Design &lpar;LLD&rpar; Interview Guide](https://dev.to/growasengineers/design-a-parking-lot-system-low-level-design-lld-interview-guide-pk2)
-- [Design a URL Shortener: High-Level Design &lpar;HLD&rpar; Interview Guide](https://dev.to/growasengineers/design-a-url-shortener-high-level-design-hld-interview-guide-33p9)
-- [Google Sheets Nightly Backup: Promised 30 Copies, Kept 72 in 62 Folders](https://dev.to/hayrullahkar/google-sheets-nightly-backup-promised-30-copies-kept-72-in-62-folders-17h4)
+- [CVE-2026-128881: worker crashes in Apache mod_authn_socache](https://dev.to/johnettagaweraks/cve-2026-128881-worker-crashes-in-apache-modauthnsocache-h7l)
+- [How to get job postings straight from company career pages &lpar;Greenhouse, Lever, Ashby&rpar;](https://dev.to/ispanovarsennops/how-to-get-job-postings-straight-from-company-career-pages-greenhouse-lever-ashby-43ho)
+- [ProjEngine: A Shared Task Board for Humans and AI Agents](https://dev.to/ilhannegis/projengine-a-shared-task-board-for-humans-and-ai-agents-ifb)
+- [How AI Search Engines Decide Who You Are, and Why Open Databases Matter](https://dev.to/kottongrammer/how-ai-search-engines-decide-who-you-are-and-why-open-databases-matter-3gil)
+- [A black box on a PDF is not redaction, and one command proves it](https://dev.to/mhmodzori/a-black-box-on-a-pdf-is-not-redaction-and-one-command-proves-it-19k0)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
