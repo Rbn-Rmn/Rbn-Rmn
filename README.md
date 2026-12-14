@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [CVE-2026-128881: worker crashes in Apache mod_authn_socache](https://dev.to/johnettagaweraks/cve-2026-128881-worker-crashes-in-apache-modauthnsocache-h7l)
-- [How to get job postings straight from company career pages &lpar;Greenhouse, Lever, Ashby&rpar;](https://dev.to/ispanovarsennops/how-to-get-job-postings-straight-from-company-career-pages-greenhouse-lever-ashby-43ho)
-- [ProjEngine: A Shared Task Board for Humans and AI Agents](https://dev.to/ilhannegis/projengine-a-shared-task-board-for-humans-and-ai-agents-ifb)
-- [How AI Search Engines Decide Who You Are, and Why Open Databases Matter](https://dev.to/kottongrammer/how-ai-search-engines-decide-who-you-are-and-why-open-databases-matter-3gil)
-- [A black box on a PDF is not redaction, and one command proves it](https://dev.to/mhmodzori/a-black-box-on-a-pdf-is-not-redaction-and-one-command-proves-it-19k0)
+- [FastAPI CRUD with SQLAlchemy 2 and Alembic](https://dev.to/duong_vu_849ad2e23c665cff/fastapi-crud-with-sqlalchemy-2-and-alembic-2je5)
+- [Group Google review timestamps by the branch’s local day in JavaScript](https://dev.to/ratingfixed/group-google-review-timestamps-by-the-branchs-local-day-in-javascript-9pj)
+- [Your Minimum Month: The One Number Every Freelance Quote Has to Clear](https://dev.to/stratumpraxis/your-minimum-month-the-one-number-every-freelance-quote-has-to-clear-1984)
+- [Pump.fun creator sales across 318,236 launches &lpar;2026-12-07 to 2026-12-13&rpar;](https://dev.to/guoqing_feng_491fac14ed8f/pumpfun-creator-sales-across-318236-launches-2026-12-07-to-2026-12-13-1dbi)
+- [Build an MCP server in Python with the official SDK v2](https://dev.to/duong_vu_849ad2e23c665cff/build-an-mcp-server-in-python-with-the-official-sdk-v2-1gpb)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
