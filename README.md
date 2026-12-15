@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [How to Copy Messy HTML Tables With Merged Headers Into Clean CSV &amp; Excel Locally &lpar;Zero Uploads&rpar;](https://dev.to/alderkiln/how-to-copy-messy-html-tables-with-merged-headers-into-clean-csv-excel-locally-zero-uploads-30db)
-- [AI Assistant for Writing Python Scripts: 5 AI Tools Compared for 2026](https://dev.to/caomogude/ai-assistant-for-writing-python-scripts-5-ai-tools-compared-for-2026-ghl)
-- [AI Coding Assistant: 5 AI Tools Compared for 2026](https://dev.to/ntmd/ai-coding-assistant-5-ai-tools-compared-for-2026-2pha)
-- [Writing a Work Summary: 5 AI Tools Compared for 2026](https://dev.to/daibi/writing-a-work-summary-5-ai-tools-compared-for-2026-p5f)
-- [Egocentric_10K_subset: 416 Factory Head-Camera Videos in FiftyOne](https://dev.to/harpreetsahota/egocentric10ksubset-416-factory-head-camera-videos-in-fiftyone-36da)
+- [Git worktrees for parallel AI agents with Claude Code and Codex](https://dev.to/nuclr/git-worktrees-for-parallel-ai-agents-with-claude-code-and-codex-3fen)
+- [How to Query 6,400+ Y Combinator Startups &amp; Real-Time Google News RSS in Node.js &lpar;Zero API Keys, Zero Proxies&rpar;](https://dev.to/egg9372000/how-to-query-6400-y-combinator-startups-real-time-google-news-rss-in-nodejs-zero-api-keys-k5p)
+- [Deleting Metadata the Code Already Knows: Root-Field Inference in GitLab&#39;s MCP Pipeline Tools](https://dev.to/aryan_rajput_81602becc3f6/deleting-metadata-the-code-already-knows-root-field-inference-in-gitlabs-mcp-pipeline-tools-17g6)
+- [Monitoring for Possible ECDSA Timing Activity Against Dropbear](https://dev.to/bianliang/monitoring-for-possible-ecdsa-timing-activity-against-dropbear-51f3)
+- [Why a Node.js Listener for One Parcel Can Wake Up on the Next](https://dev.to/tom_8d160ea57bf5c0395981d/why-a-nodejs-listener-for-one-parcel-can-wake-up-on-the-next-in6)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
