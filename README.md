@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [How to Integrate Microsoft Foundry Agents into Your Applications](https://dev.to/msnmongare/how-to-integrate-microsoft-foundry-agents-into-your-applications-595f)
-- [TypeScript `PrependArgument` and `AppendArgument`: Building Function Transformers From First Principles](https://dev.to/jsmanifest/typescript-prependargument-and-appendargument-building-function-transformers-from-first-4a7)
-- [Awesome Discoveries #1: TryHackMe &amp; Hacksplaining](https://dev.to/necoz/awesome-discoveries-1-tryhackme-hacksplaining-2keh)
-- [Four-times cheaper drift-free image edits](https://dev.to/olaughter/four-times-cheaper-drift-free-image-edits-3ofc)
-- [Google Play Policy Deadlines 2027: What App Owners Need to Change](https://dev.to/orientaltechsolutions/google-play-policy-deadlines-2027-what-app-owners-need-to-change-5f6h)
+- [I make your team&#39;s AI agents follow your rules](https://dev.to/nacernoubir/i-make-your-teams-ai-agents-follow-your-rules-239i)
+- [Calling a webhook on a schedule: how to notice when it fails](https://dev.to/cronjobde/calling-a-webhook-on-a-schedule-how-to-notice-when-it-fails-295h)
+- [Protocol Generation and Export](https://dev.to/elanatframework/protocol-generation-and-export-4b78)
+- [Editor State Is Not Access Evidence: A Pre-Deploy Check](https://dev.to/ingridlaurent752/editor-state-is-not-access-evidence-a-pre-deploy-check-1m02)
+- [$4,800/kW: Fervo&#39;s DOE commitment is for Google](https://dev.to/frankchu/800kw-fervos-doe-commitment-is-for-google-4g6j)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
