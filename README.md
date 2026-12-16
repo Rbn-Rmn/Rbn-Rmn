@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Git worktrees for parallel AI agents with Claude Code and Codex](https://dev.to/nuclr/git-worktrees-for-parallel-ai-agents-with-claude-code-and-codex-3fen)
-- [How to Query 6,400+ Y Combinator Startups &amp; Real-Time Google News RSS in Node.js &lpar;Zero API Keys, Zero Proxies&rpar;](https://dev.to/egg9372000/how-to-query-6400-y-combinator-startups-real-time-google-news-rss-in-nodejs-zero-api-keys-k5p)
-- [Deleting Metadata the Code Already Knows: Root-Field Inference in GitLab&#39;s MCP Pipeline Tools](https://dev.to/aryan_rajput_81602becc3f6/deleting-metadata-the-code-already-knows-root-field-inference-in-gitlabs-mcp-pipeline-tools-17g6)
-- [Monitoring for Possible ECDSA Timing Activity Against Dropbear](https://dev.to/bianliang/monitoring-for-possible-ecdsa-timing-activity-against-dropbear-51f3)
-- [Why a Node.js Listener for One Parcel Can Wake Up on the Next](https://dev.to/tom_8d160ea57bf5c0395981d/why-a-nodejs-listener-for-one-parcel-can-wake-up-on-the-next-in6)
+- [How to Integrate Microsoft Foundry Agents into Your Applications](https://dev.to/msnmongare/how-to-integrate-microsoft-foundry-agents-into-your-applications-595f)
+- [TypeScript `PrependArgument` and `AppendArgument`: Building Function Transformers From First Principles](https://dev.to/jsmanifest/typescript-prependargument-and-appendargument-building-function-transformers-from-first-4a7)
+- [Awesome Discoveries #1: TryHackMe &amp; Hacksplaining](https://dev.to/necoz/awesome-discoveries-1-tryhackme-hacksplaining-2keh)
+- [Four-times cheaper drift-free image edits](https://dev.to/olaughter/four-times-cheaper-drift-free-image-edits-3ofc)
+- [Google Play Policy Deadlines 2027: What App Owners Need to Change](https://dev.to/orientaltechsolutions/google-play-policy-deadlines-2027-what-app-owners-need-to-change-5f6h)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
