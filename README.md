@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [I make your team&#39;s AI agents follow your rules](https://dev.to/nacernoubir/i-make-your-teams-ai-agents-follow-your-rules-239i)
-- [Calling a webhook on a schedule: how to notice when it fails](https://dev.to/cronjobde/calling-a-webhook-on-a-schedule-how-to-notice-when-it-fails-295h)
-- [Protocol Generation and Export](https://dev.to/elanatframework/protocol-generation-and-export-4b78)
-- [Editor State Is Not Access Evidence: A Pre-Deploy Check](https://dev.to/ingridlaurent752/editor-state-is-not-access-evidence-a-pre-deploy-check-1m02)
-- [$4,800/kW: Fervo&#39;s DOE commitment is for Google](https://dev.to/frankchu/800kw-fervos-doe-commitment-is-for-google-4g6j)
+- [Estimating Sample Size Before an A/B Test on a Law Firm Site](https://dev.to/sbdmarketing/estimating-sample-size-before-an-ab-test-on-a-law-firm-site-4efm)
+- [My warm film LUT pushed skin 12 degrees toward orange. Measuring it and fixing it in Python](https://dev.to/yeogreenji/my-warm-film-lut-pushed-skin-12deg-toward-orange-measuring-it-and-fixing-it-in-python-5lj)
+- [A forged PS256 token cost seconds of pure-PHP RSA work when GMP was missing](https://dev.to/sloanewinterbourne/a-forged-ps256-token-cost-seconds-of-pure-php-rsa-work-when-gmp-was-missing-4116)
+- [An SSRF guard that has to be safe on the internet and still reach localhost](https://dev.to/magixatech/an-ssrf-guard-that-has-to-be-safe-on-the-internet-and-still-reach-localhost-1bje)
+- [Why Kalshi&#39;s Parabolic Fee Formula Breaks Naive JS Math.ceil &lpar;and Eats Your Edge at 10¢–50¢&rpar;](https://dev.to/wwang/why-kalshis-parabolic-fee-formula-breaks-naive-js-mathceil-and-eats-your-edge-at-10c-50c-56h4)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
