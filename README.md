@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Our sitemap, llms.txt, llms-full.txt and robots.txt all come from one registry, so I checked that they agree with each other](https://dev.to/daniel_pertu/our-sitemap-llmstxt-llms-fulltxt-and-robotstxt-all-come-from-one-registry-so-i-checked-that-38hb)
-- [How CVE-2026-120017 Turns a Forged SAML Response Into an ABAP Session](https://dev.to/sloanewinterbourne/how-cve-2026-120017-turns-a-forged-saml-response-into-an-abap-session-554k)
-- [Three banners in four put reject behind a settings button](https://dev.to/yassinemohamedali/three-banners-in-four-put-reject-behind-a-settings-button-21g8)
-- [Google Gemini Introduces Immersive Audio Overviews: A New Way to Learn with AI](https://dev.to/mounika_madem_68e8a991b0e/google-gemini-introduces-immersive-audio-overviews-a-new-way-to-learn-with-ai-22al)
-- [LM Studio vs Ollama: Which Local LLM Tool?](https://dev.to/antarstack/lm-studio-vs-ollama-which-local-llm-tool-5ck4)
+- [Case Study #02: Rescuing &amp; Deduplicating Multilingual Text from Crashed Chromium Memory Dumps](https://dev.to/therichmodernmagician/case-study-02-rescuing-deduplicating-multilingual-text-from-crashed-chromium-memory-dumps-i3o)
+- [I built a benchmark for agent memory, and my first version proved nothing](https://dev.to/allenki_harshini_af698651/i-built-a-benchmark-for-agent-memory-and-my-first-version-proved-nothing-37df)
+- [How I Built a Zero-Dependency Node.js MCP Server for Overdue B2B Invoices &lpar;and Passed Glama Verification&rpar;](https://dev.to/omerfarukduran/how-i-built-a-zero-dependency-nodejs-mcp-server-for-overdue-b2b-invoices-and-passed-glama-38m6)
+- [Building ResolveAI: AI Agents That Remember, Follow Up, and Verify Before Closing a Case](https://dev.to/rohit_muddhapuram/building-resolveai-ai-agents-that-remember-follow-up-and-verify-before-closing-a-case-3of4)
+- [Converting PNG/JPG Logos to ZPL II ^GFA with RLE Compression in Pure JavaScript](https://dev.to/fastzpl/converting-pngjpg-logos-to-zpl-ii-gfa-with-rle-compression-in-pure-javascript-m3p)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
