@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Case Study #02: Rescuing &amp; Deduplicating Multilingual Text from Crashed Chromium Memory Dumps](https://dev.to/therichmodernmagician/case-study-02-rescuing-deduplicating-multilingual-text-from-crashed-chromium-memory-dumps-i3o)
-- [I built a benchmark for agent memory, and my first version proved nothing](https://dev.to/allenki_harshini_af698651/i-built-a-benchmark-for-agent-memory-and-my-first-version-proved-nothing-37df)
-- [How I Built a Zero-Dependency Node.js MCP Server for Overdue B2B Invoices &lpar;and Passed Glama Verification&rpar;](https://dev.to/omerfarukduran/how-i-built-a-zero-dependency-nodejs-mcp-server-for-overdue-b2b-invoices-and-passed-glama-38m6)
-- [Building ResolveAI: AI Agents That Remember, Follow Up, and Verify Before Closing a Case](https://dev.to/rohit_muddhapuram/building-resolveai-ai-agents-that-remember-follow-up-and-verify-before-closing-a-case-3of4)
-- [Converting PNG/JPG Logos to ZPL II ^GFA with RLE Compression in Pure JavaScript](https://dev.to/fastzpl/converting-pngjpg-logos-to-zpl-ii-gfa-with-rle-compression-in-pure-javascript-m3p)
+- [My AI Reports Fall Back Across Two OpenAI Keys. &#39;Out of Credits&#39; and &#39;Slow Down&#39; Are Both a 429.](https://dev.to/nabeelbaghoor/my-ai-reports-fall-back-across-two-openai-keys-out-of-credits-and-slow-down-are-both-a-429-58ob)
+- [llama.cpp --moe-cache-fit on 8 GB: Qwen4-35B-A3B Flags Tested](https://dev.to/lowvramlab_official/llamacpp-moe-cache-fit-on-8-gb-qwen4-35b-a3b-flags-tested-216h)
+- [Seventy-two retries armed for one second tripped the host guard; a 180-second recovery window that kept resetting pinned the spare slot](https://dev.to/ilya_mozerov_867dbdd91feb/seventy-two-retries-armed-for-one-second-tripped-the-host-guard-a-180-second-recovery-window-that-57e)
+- [Group Membership Removal Is Not a Model Grant Revocation](https://dev.to/sorarahman526/group-membership-removal-is-not-a-model-grant-revocation-hm2)
+- [Added to a Group but No Model? Check the Grant Recipient](https://dev.to/angelataylor999/added-to-a-group-but-no-model-check-the-grant-recipient-8h2)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
