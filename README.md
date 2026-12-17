@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Why We Built 4 Personal Finance Calculators in Plain HTML/JS on Cloudflare Workers](https://dev.to/canadareferralcodes/why-we-built-4-personal-finance-calculators-in-plain-htmljs-on-cloudflare-workers-1i1)
-- [Reckon we should try this with someone resurrecting an old decision in a newer document. That&#39;s caught me out as a human before 😂](https://dev.to/haz_hup/-57f4)
-- [Your Prompt Is a Product Spec Now. Write It Like One or Ship Garbage](https://dev.to/faraz_farhan_83ed23a154a2/your-prompt-is-a-product-spec-now-write-it-like-one-or-ship-garbage-947)
-- [I Open-Sourced a Dependency-Free Chrome MV3 Extension for 1-Click SEO, JSON-LD &amp; GA4/GTM Inspection](https://dev.to/searchbastion/i-open-sourced-a-dependency-free-chrome-mv3-extension-for-1-click-seo-json-ld-ga4gtm-inspection-22ab)
-- [The Tool Gate: an Allow-List for AI Agent Actions in 40 Lines](https://dev.to/mike_8cac42e2421ce4849e51/the-tool-gate-an-allow-list-for-ai-agent-actions-in-40-lines-55n4)
+- [Our sitemap, llms.txt, llms-full.txt and robots.txt all come from one registry, so I checked that they agree with each other](https://dev.to/daniel_pertu/our-sitemap-llmstxt-llms-fulltxt-and-robotstxt-all-come-from-one-registry-so-i-checked-that-38hb)
+- [How CVE-2026-120017 Turns a Forged SAML Response Into an ABAP Session](https://dev.to/sloanewinterbourne/how-cve-2026-120017-turns-a-forged-saml-response-into-an-abap-session-554k)
+- [Three banners in four put reject behind a settings button](https://dev.to/yassinemohamedali/three-banners-in-four-put-reject-behind-a-settings-button-21g8)
+- [Google Gemini Introduces Immersive Audio Overviews: A New Way to Learn with AI](https://dev.to/mounika_madem_68e8a991b0e/google-gemini-introduces-immersive-audio-overviews-a-new-way-to-learn-with-ai-22al)
+- [LM Studio vs Ollama: Which Local LLM Tool?](https://dev.to/antarstack/lm-studio-vs-ollama-which-local-llm-tool-5ck4)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
