@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Estimating Sample Size Before an A/B Test on a Law Firm Site](https://dev.to/sbdmarketing/estimating-sample-size-before-an-ab-test-on-a-law-firm-site-4efm)
-- [My warm film LUT pushed skin 12 degrees toward orange. Measuring it and fixing it in Python](https://dev.to/yeogreenji/my-warm-film-lut-pushed-skin-12deg-toward-orange-measuring-it-and-fixing-it-in-python-5lj)
-- [A forged PS256 token cost seconds of pure-PHP RSA work when GMP was missing](https://dev.to/sloanewinterbourne/a-forged-ps256-token-cost-seconds-of-pure-php-rsa-work-when-gmp-was-missing-4116)
-- [An SSRF guard that has to be safe on the internet and still reach localhost](https://dev.to/magixatech/an-ssrf-guard-that-has-to-be-safe-on-the-internet-and-still-reach-localhost-1bje)
-- [Why Kalshi&#39;s Parabolic Fee Formula Breaks Naive JS Math.ceil &lpar;and Eats Your Edge at 10¢–50¢&rpar;](https://dev.to/wwang/why-kalshis-parabolic-fee-formula-breaks-naive-js-mathceil-and-eats-your-edge-at-10c-50c-56h4)
+- [Why We Built 4 Personal Finance Calculators in Plain HTML/JS on Cloudflare Workers](https://dev.to/canadareferralcodes/why-we-built-4-personal-finance-calculators-in-plain-htmljs-on-cloudflare-workers-1i1)
+- [Reckon we should try this with someone resurrecting an old decision in a newer document. That&#39;s caught me out as a human before 😂](https://dev.to/haz_hup/-57f4)
+- [Your Prompt Is a Product Spec Now. Write It Like One or Ship Garbage](https://dev.to/faraz_farhan_83ed23a154a2/your-prompt-is-a-product-spec-now-write-it-like-one-or-ship-garbage-947)
+- [I Open-Sourced a Dependency-Free Chrome MV3 Extension for 1-Click SEO, JSON-LD &amp; GA4/GTM Inspection](https://dev.to/searchbastion/i-open-sourced-a-dependency-free-chrome-mv3-extension-for-1-click-seo-json-ld-ga4gtm-inspection-22ab)
+- [The Tool Gate: an Allow-List for AI Agent Actions in 40 Lines](https://dev.to/mike_8cac42e2421ce4849e51/the-tool-gate-an-allow-list-for-ai-agent-actions-in-40-lines-55n4)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
