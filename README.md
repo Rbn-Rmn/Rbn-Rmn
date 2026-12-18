@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Listas e objetos nativos](https://dev.to/jlscripter/listas-e-objetos-nativos-cdg)
-- [How do you profile a PyTorch training job on a GPU?](https://dev.to/viswaretas_kotra/how-do-you-profile-a-pytorch-training-job-on-a-gpu-k70)
-- [Indexing Interview Questions by Company, Role, and Round: Schema Design, Deduplication, and Virtual Interviewer State](https://dev.to/jay_offerday/indexing-interview-questions-by-company-role-and-round-schema-design-deduplication-and-virtual-2f22)
-- [Fixing the Content‑Automation Pipeline: JSON Schema, Clock Race &amp; Multi‑Platform Publishing](https://dev.to/zaerohell/fixing-the-content-automation-pipeline-json-schema-clock-race-multi-platform-publishing-36n3)
-- [Someone Copied Your Content Online. What Can You Actually Do About It?](https://dev.to/mrtakedownsh/someone-copied-your-content-online-what-can-you-actually-do-about-it-4epc)
+- [Why I Let Filenames Become Product Titles In My Adobe And Vecteezy CSVs Instead Of Blocking Uploads](https://dev.to/revanzart/why-i-let-filenames-become-product-titles-in-my-adobe-and-vecteezy-csvs-instead-of-blocking-uploads-1gfj)
+- [Disposable Database Project Delete Explained: Explicit Confirmation for Marketplace Exit](https://dev.to/wilfredknight8447/disposable-database-project-delete-explained-explicit-confirmation-for-marketplace-exit-3629)
+- [Building a Tauri 2 Desktop App with Claude Code on a Mac in 2026: My 9-Step Workflow from create-tauri-app to a Notarized DMG](https://dev.to/jeff_feldman_7ab3898/building-a-tauri-2-desktop-app-with-claude-code-on-a-mac-in-2026-my-9-step-workflow-from-8ji)
+- [How to Create Document Embeddings for Tenant Search Features with Dimension Rejection](https://dev.to/zorvyngale1729/how-to-create-document-embeddings-for-tenant-search-features-with-dimension-rejection-2k3c)
+- [Why Stock Breaks in Week 3 After an ERP Go-Live &lpar;And the 15-Minute Movement Check That Catches It&rpar;](https://dev.to/jsphhemanth/why-stock-breaks-in-week-3-after-an-erp-go-live-and-the-15-minute-movement-check-that-catches-it-3chk)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
