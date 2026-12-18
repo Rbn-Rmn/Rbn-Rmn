@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [My AI Reports Fall Back Across Two OpenAI Keys. &#39;Out of Credits&#39; and &#39;Slow Down&#39; Are Both a 429.](https://dev.to/nabeelbaghoor/my-ai-reports-fall-back-across-two-openai-keys-out-of-credits-and-slow-down-are-both-a-429-58ob)
-- [llama.cpp --moe-cache-fit on 8 GB: Qwen4-35B-A3B Flags Tested](https://dev.to/lowvramlab_official/llamacpp-moe-cache-fit-on-8-gb-qwen4-35b-a3b-flags-tested-216h)
-- [Seventy-two retries armed for one second tripped the host guard; a 180-second recovery window that kept resetting pinned the spare slot](https://dev.to/ilya_mozerov_867dbdd91feb/seventy-two-retries-armed-for-one-second-tripped-the-host-guard-a-180-second-recovery-window-that-57e)
-- [Group Membership Removal Is Not a Model Grant Revocation](https://dev.to/sorarahman526/group-membership-removal-is-not-a-model-grant-revocation-hm2)
-- [Added to a Group but No Model? Check the Grant Recipient](https://dev.to/angelataylor999/added-to-a-group-but-no-model-check-the-grant-recipient-8h2)
+- [Why Tool-Calling Agents Loop Forever on Empty Errors &lpar;And a 25-Line Circuit Breaker&rpar;](https://dev.to/pfwudev/why-tool-calling-agents-loop-forever-on-empty-errors-and-a-25-line-circuit-breaker-3nb)
+- [[Boost]](https://dev.to/tristan942/-5a58)
+- [How I got a 4B model to drive macOS apps in 78 ms, fully local](https://dev.to/garv_seth/how-i-got-a-4b-model-to-drive-macos-apps-in-78-ms-fully-local-ii3)
+- [Telegram bot: inline mode and answerInlineQuery](https://dev.to/mamalubitlal/telegram-bot-inline-mode-and-answerinlinequery-2n61)
+- [The Data Behind My AI Agent: Building LongTail Scout for Solana&#39;s Long Tail](https://dev.to/buivanhieputehystack/the-data-behind-my-ai-agent-building-longtail-scout-for-solanas-long-tail-1185)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
