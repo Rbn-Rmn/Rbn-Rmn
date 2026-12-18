@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [RecoverIQ: How Should an AI Agent Handle Conflicting Invoice Instructions?](https://dev.to/paridhi_p/recoveriq-how-should-an-ai-agent-handle-conflicting-invoice-instructions-553b)
-- [Invoice PDFs without Chromium in your app image: three ways to wire the renderer](https://dev.to/dudko-dev/invoice-pdfs-without-chromium-in-your-app-image-three-ways-to-wire-the-renderer-dd8)
-- [Browser Arduino Simulators vs. Physical ATmega328P Hardware: Cycle Emulation, Electrical Limits, and Chrome WebSerial Continuity](https://dev.to/gokino/browser-arduino-simulators-vs-physical-atmega328p-hardware-cycle-emulation-electrical-limits-29l9)
-- [I Built a DevOps Agent That Remembers Failures With Hindsight](https://dev.to/lonesynapse/i-built-a-devops-agent-that-remembers-failures-with-hindsight-5ml)
-- [The invoice changed. Who would answer your verification call?](https://dev.to/ybnfvshumjdc/the-invoice-changed-who-would-answer-your-verification-call-4d87)
+- [Listas e objetos nativos](https://dev.to/jlscripter/listas-e-objetos-nativos-cdg)
+- [How do you profile a PyTorch training job on a GPU?](https://dev.to/viswaretas_kotra/how-do-you-profile-a-pytorch-training-job-on-a-gpu-k70)
+- [Indexing Interview Questions by Company, Role, and Round: Schema Design, Deduplication, and Virtual Interviewer State](https://dev.to/jay_offerday/indexing-interview-questions-by-company-role-and-round-schema-design-deduplication-and-virtual-2f22)
+- [Fixing the Content‑Automation Pipeline: JSON Schema, Clock Race &amp; Multi‑Platform Publishing](https://dev.to/zaerohell/fixing-the-content-automation-pipeline-json-schema-clock-race-multi-platform-publishing-36n3)
+- [Someone Copied Your Content Online. What Can You Actually Do About It?](https://dev.to/mrtakedownsh/someone-copied-your-content-online-what-can-you-actually-do-about-it-4epc)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
