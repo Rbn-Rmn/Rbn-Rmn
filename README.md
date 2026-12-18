@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Why Tool-Calling Agents Loop Forever on Empty Errors &lpar;And a 25-Line Circuit Breaker&rpar;](https://dev.to/pfwudev/why-tool-calling-agents-loop-forever-on-empty-errors-and-a-25-line-circuit-breaker-3nb)
-- [[Boost]](https://dev.to/tristan942/-5a58)
-- [How I got a 4B model to drive macOS apps in 78 ms, fully local](https://dev.to/garv_seth/how-i-got-a-4b-model-to-drive-macos-apps-in-78-ms-fully-local-ii3)
-- [Telegram bot: inline mode and answerInlineQuery](https://dev.to/mamalubitlal/telegram-bot-inline-mode-and-answerinlinequery-2n61)
-- [The Data Behind My AI Agent: Building LongTail Scout for Solana&#39;s Long Tail](https://dev.to/buivanhieputehystack/the-data-behind-my-ai-agent-building-longtail-scout-for-solanas-long-tail-1185)
+- [Can AI Video Upscaling Recover a Lost Performance?](https://dev.to/owen_dong_829b6c873ca5/can-ai-video-upscaling-recover-a-lost-performance-fcf)
+- [Handling WhatsApp and Instagram message webhooks without losing or double-counting events](https://dev.to/team_php/handling-whatsapp-and-instagram-message-webhooks-without-losing-or-double-counting-events-4mab)
+- [CVE-2026-150630: Temporary Mitigations and Where They Stop Working](https://dev.to/ioneyrezende/cve-2026-150630-temporary-mitigations-and-where-they-stop-working-5a8o)
+- [Show DEV: AI-Spinach Lab — Train and Backtest Sequence Models on Your Own Data](https://dev.to/ai-spinachlab/show-dev-ai-spinach-lab-train-and-backtest-sequence-models-on-your-own-data-3c2k)
+- [Weather Intelligence v3.3: 168-City Serverless Pipeline, Fourier ML, Twin Climates &amp; Offline PWA](https://dev.to/datalaria/weather-intelligence-v33-168-city-serverless-pipeline-fourier-ml-twin-climates-offline-pwa-i6a)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
