@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Push notifications on iOS and Android: my setup checklist](https://dev.to/manthanbhatt/push-notifications-on-ios-and-android-my-setup-checklist-cab)
-- [Building a Product Strategist That Never Forgets: Agent Memory with Hindsight](https://dev.to/yeddu_hemanth/building-a-product-strategist-that-never-forgets-agent-memory-with-hindsight-5fk5)
-- [A notification service is not an SDK](https://dev.to/karimkhaled/a-notification-service-is-not-an-sdk-ic1)
-- [Building PDF Tools That Run Entirely in the Browser](https://dev.to/amir_ali/building-pdf-tools-that-run-entirely-in-the-browser-27m8)
-- [Fixing OAuth Login Redirects in a Remote MCP Auth Flow](https://dev.to/bharathkumarsaravanan/fixing-oauth-login-redirects-in-a-remote-mcp-auth-flow-1bin)
+- [The Storage Factory: Swap Local Storage for PostgreSQL Without Rewriting Your App](https://dev.to/appexuk/the-storage-factory-swap-local-storage-for-postgresql-without-rewriting-your-app-3p04)
+- [Secure LXD configuration baseline for restricted projects after CVE-2026-153034](https://dev.to/sorrelthorncroft/secure-lxd-configuration-baseline-for-restricted-projects-after-cve-2026-153034-2k50)
+- [How to Get a Startup Grant in 2027: 10 Funding Opportunities, Where to Apply, and How to Write a Winning Application](https://dev.to/avinash201199/how-to-get-a-startup-grant-in-2027-10-funding-opportunities-where-to-apply-and-how-to-write-a-ogd)
+- [App feito com IA é vulnerável? 5 pontos para testar](https://dev.to/shieldscan/app-feito-com-ia-e-vulneravel-5-pontos-para-testar-2coa)
+- [How to find and fix broken links, 404s and dead anchors](https://dev.to/maksym_kozlov/how-to-find-and-fix-broken-links-404s-and-dead-anchors-519n)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
