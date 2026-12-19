@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Two teams, one week: how to stop being the bottleneck as a manager](https://dev.to/sascha-ms/two-teams-one-week-how-to-stop-being-the-bottleneck-as-a-manager-1cfo)
-- [Claude Code Remote Control on a server that never sleeps](https://dev.to/pcplace/claude-code-remote-control-on-a-server-that-never-sleeps-1768)
-- [Can a Small Startup Beat a $10M Giant in AI Search? We Tested Canny vs 5 Challengers Across 24 Live Queries](https://dev.to/afterlaunch/can-a-small-startup-beat-a-10m-giant-in-ai-search-we-tested-canny-vs-5-challengers-across-24-live-2fib)
-- [From Printing My Name to the AUR](https://dev.to/thedarkartist/from-printing-my-name-to-the-aur-2im3)
-- [Naquib Hatami on Superseded Technical Requests](https://dev.to/naquibhatami/naquib-hatami-on-superseded-technical-requests-3k78)
+- [Push notifications on iOS and Android: my setup checklist](https://dev.to/manthanbhatt/push-notifications-on-ios-and-android-my-setup-checklist-cab)
+- [Building a Product Strategist That Never Forgets: Agent Memory with Hindsight](https://dev.to/yeddu_hemanth/building-a-product-strategist-that-never-forgets-agent-memory-with-hindsight-5fk5)
+- [A notification service is not an SDK](https://dev.to/karimkhaled/a-notification-service-is-not-an-sdk-ic1)
+- [Building PDF Tools That Run Entirely in the Browser](https://dev.to/amir_ali/building-pdf-tools-that-run-entirely-in-the-browser-27m8)
+- [Fixing OAuth Login Redirects in a Remote MCP Auth Flow](https://dev.to/bharathkumarsaravanan/fixing-oauth-login-redirects-in-a-remote-mcp-auth-flow-1bin)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
