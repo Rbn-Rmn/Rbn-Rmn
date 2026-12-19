@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Why I Let Filenames Become Product Titles In My Adobe And Vecteezy CSVs Instead Of Blocking Uploads](https://dev.to/revanzart/why-i-let-filenames-become-product-titles-in-my-adobe-and-vecteezy-csvs-instead-of-blocking-uploads-1gfj)
-- [Disposable Database Project Delete Explained: Explicit Confirmation for Marketplace Exit](https://dev.to/wilfredknight8447/disposable-database-project-delete-explained-explicit-confirmation-for-marketplace-exit-3629)
-- [Building a Tauri 2 Desktop App with Claude Code on a Mac in 2026: My 9-Step Workflow from create-tauri-app to a Notarized DMG](https://dev.to/jeff_feldman_7ab3898/building-a-tauri-2-desktop-app-with-claude-code-on-a-mac-in-2026-my-9-step-workflow-from-8ji)
-- [How to Create Document Embeddings for Tenant Search Features with Dimension Rejection](https://dev.to/zorvyngale1729/how-to-create-document-embeddings-for-tenant-search-features-with-dimension-rejection-2k3c)
-- [Why Stock Breaks in Week 3 After an ERP Go-Live &lpar;And the 15-Minute Movement Check That Catches It&rpar;](https://dev.to/jsphhemanth/why-stock-breaks-in-week-3-after-an-erp-go-live-and-the-15-minute-movement-check-that-catches-it-3chk)
+- [Working with Framer Website Templates: Architecture, Overrides, and Workflows](https://dev.to/promptedsite/working-with-framer-website-templates-architecture-overrides-and-workflows-554b)
+- [Only 0.31% of Pump.fun Pools Still Trade After a Week — What I Learned Building Launchpad Survival](https://dev.to/fmaulana9/only-031-of-pumpfun-pools-still-trade-after-a-week-what-i-learned-building-launchpad-survival-3noa)
+- [Securing Claude Code and MCP in 10 minutes with Axivow](https://dev.to/axivow/securing-claude-code-and-mcp-in-10-minutes-with-axivow-e55)
+- [Why Your AI Agent Needs an Approval Gate Before Touching Real Money or Accounts &lpar;and a 10-Point Checklist&rpar;](https://dev.to/sangsang_lab/why-your-ai-agent-needs-an-approval-gate-before-touching-real-money-or-accounts-and-a-10-point-1ao4)
+- [Your team is not short-staffed, it is misallocated](https://dev.to/osamaqotb/your-team-is-not-short-staffed-it-is-misallocated-2485)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
