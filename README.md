@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [The Storage Factory: Swap Local Storage for PostgreSQL Without Rewriting Your App](https://dev.to/appexuk/the-storage-factory-swap-local-storage-for-postgresql-without-rewriting-your-app-3p04)
-- [Secure LXD configuration baseline for restricted projects after CVE-2026-153034](https://dev.to/sorrelthorncroft/secure-lxd-configuration-baseline-for-restricted-projects-after-cve-2026-153034-2k50)
-- [How to Get a Startup Grant in 2027: 10 Funding Opportunities, Where to Apply, and How to Write a Winning Application](https://dev.to/avinash201199/how-to-get-a-startup-grant-in-2027-10-funding-opportunities-where-to-apply-and-how-to-write-a-ogd)
-- [App feito com IA é vulnerável? 5 pontos para testar](https://dev.to/shieldscan/app-feito-com-ia-e-vulneravel-5-pontos-para-testar-2coa)
-- [How to find and fix broken links, 404s and dead anchors](https://dev.to/maksym_kozlov/how-to-find-and-fix-broken-links-404s-and-dead-anchors-519n)
+- [Investigate review and deny decisions with your AI assistant: the Signet Sentry read-only MCP server and @signetsentry/cli](https://dev.to/signetsentry/investigate-review-and-deny-decisions-with-your-ai-assistant-the-signet-sentry-read-only-mcp-1ogg)
+- [Modeling 75 US City Zoning Setback Rules and 20 Parametric SVG Site-Plan Diagrams in Pure TypeScript](https://dev.to/clara_sutton/modeling-75-us-city-zoning-setback-rules-and-20-parametric-svg-site-plan-diagrams-in-pure-typescript-5ad)
+- [Adding a fraud check without blocking good users: review, step up, continue](https://dev.to/signetsentry/adding-a-fraud-check-without-blocking-good-users-review-step-up-continue-4cpn)
+- [Rocket TE Web 10.x: An Unauthenticated WebSocket Path Into Reachable Networks](https://dev.to/jeffreyciend/rocket-te-web-10x-an-unauthenticated-websocket-path-into-reachable-networks-3k9e)
+- [[GUIA AWS CLOUD PRACTITIONER] #12 - MIGRAÇÃO PARA A NUVEM AWS](https://dev.to/lima1301lucas/guia-aws-cloud-practitioner-12-migracao-para-a-nuvem-aws-17a9)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
