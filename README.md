@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Working with Framer Website Templates: Architecture, Overrides, and Workflows](https://dev.to/promptedsite/working-with-framer-website-templates-architecture-overrides-and-workflows-554b)
-- [Only 0.31% of Pump.fun Pools Still Trade After a Week — What I Learned Building Launchpad Survival](https://dev.to/fmaulana9/only-031-of-pumpfun-pools-still-trade-after-a-week-what-i-learned-building-launchpad-survival-3noa)
-- [Securing Claude Code and MCP in 10 minutes with Axivow](https://dev.to/axivow/securing-claude-code-and-mcp-in-10-minutes-with-axivow-e55)
-- [Why Your AI Agent Needs an Approval Gate Before Touching Real Money or Accounts &lpar;and a 10-Point Checklist&rpar;](https://dev.to/sangsang_lab/why-your-ai-agent-needs-an-approval-gate-before-touching-real-money-or-accounts-and-a-10-point-1ao4)
-- [Your team is not short-staffed, it is misallocated](https://dev.to/osamaqotb/your-team-is-not-short-staffed-it-is-misallocated-2485)
+- [Two teams, one week: how to stop being the bottleneck as a manager](https://dev.to/sascha-ms/two-teams-one-week-how-to-stop-being-the-bottleneck-as-a-manager-1cfo)
+- [Claude Code Remote Control on a server that never sleeps](https://dev.to/pcplace/claude-code-remote-control-on-a-server-that-never-sleeps-1768)
+- [Can a Small Startup Beat a $10M Giant in AI Search? We Tested Canny vs 5 Challengers Across 24 Live Queries](https://dev.to/afterlaunch/can-a-small-startup-beat-a-10m-giant-in-ai-search-we-tested-canny-vs-5-challengers-across-24-live-2fib)
+- [From Printing My Name to the AUR](https://dev.to/thedarkartist/from-printing-my-name-to-the-aur-2im3)
+- [Naquib Hatami on Superseded Technical Requests](https://dev.to/naquibhatami/naquib-hatami-on-superseded-technical-requests-3k78)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
