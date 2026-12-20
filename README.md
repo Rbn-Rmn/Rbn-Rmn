@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Amadeus API alternative: port your search code](https://dev.to/ktemia/amadeus-api-alternative-port-your-search-code-3dh5)
-- [A detection you have never attacked is a guess](https://dev.to/kukrejaagirish/a-detection-you-have-never-attacked-is-a-guess-25lo)
-- [SAML Metadata and ACS Discovery: Mapping the Reachable Surface Behind CVE-2026-120017](https://dev.to/stark_zhuang_df5076f35c68/saml-metadata-and-acs-discovery-mapping-the-reachable-surface-behind-cve-2026-120017-11ai)
-- [Combust Planets in Vedic Astrology: How Close to the Sun Is Too Close?](https://dev.to/aroha_astrology_ac34c983b/combust-planets-in-vedic-astrology-how-close-to-the-sun-is-too-close-d74)
-- [Beyond Prompts: Part 3 – Understanding Organisational Work](https://dev.to/sandeep_sharma_2c6860616f/beyond-prompts-part-3-understanding-organisational-work-3o4n)
+- [Why My Deployment Agent Needed Hindsight to Stop Repeat Outages](https://dev.to/mahalakshmi_gudae/why-my-deployment-agent-needed-hindsight-to-stop-repeat-outages-p83)
+- [API Idempotency Keys: Making Retries Safe Without Creating Duplicates](https://dev.to/netpear/api-idempotency-keys-making-retries-safe-without-creating-duplicates-6ko)
+- [How I Reduced 2.7 Million Database Queries to 1,386 Without Changing a Single Decision](https://dev.to/sneha_kumari/how-i-reduced-27-million-database-queries-to-1386-without-changing-a-single-decision-1eg4)
+- [How do I connect multiple client accounts &lpar;Xero/QBO files&rpar; to Claude or ChatGPT?](https://dev.to/howsuman/how-do-i-connect-multiple-client-accounts-xeroqbo-files-to-claude-or-chatgpt-1am4)
+- [Can I automate a weekly digest email to my accounting clients?](https://dev.to/howsuman/can-i-automate-a-weekly-digest-email-to-my-accounting-clients-39jo)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
