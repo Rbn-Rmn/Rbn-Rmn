@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Investigate review and deny decisions with your AI assistant: the Signet Sentry read-only MCP server and @signetsentry/cli](https://dev.to/signetsentry/investigate-review-and-deny-decisions-with-your-ai-assistant-the-signet-sentry-read-only-mcp-1ogg)
-- [Modeling 75 US City Zoning Setback Rules and 20 Parametric SVG Site-Plan Diagrams in Pure TypeScript](https://dev.to/clara_sutton/modeling-75-us-city-zoning-setback-rules-and-20-parametric-svg-site-plan-diagrams-in-pure-typescript-5ad)
-- [Adding a fraud check without blocking good users: review, step up, continue](https://dev.to/signetsentry/adding-a-fraud-check-without-blocking-good-users-review-step-up-continue-4cpn)
-- [Rocket TE Web 10.x: An Unauthenticated WebSocket Path Into Reachable Networks](https://dev.to/jeffreyciend/rocket-te-web-10x-an-unauthenticated-websocket-path-into-reachable-networks-3k9e)
-- [[GUIA AWS CLOUD PRACTITIONER] #12 - MIGRAÇÃO PARA A NUVEM AWS](https://dev.to/lima1301lucas/guia-aws-cloud-practitioner-12-migracao-para-a-nuvem-aws-17a9)
+- [Why 90% of 3D Print Electricity Estimates Are Wrong &lpar;Measured Bambu Lab A1, P1S, X1C &amp; H2D Wattage&rpar;](https://dev.to/slicercost/why-90-of-3d-print-electricity-estimates-are-wrong-measured-bambu-lab-a1-p1s-x1c-h2d-wattage-58o8)
+- [BOM &amp; Mechatronic Tolerance Check: Single-Arm Drop vs Full Three-Arm Collapse in Tripod Cores](https://dev.to/alder_caldmarsh_06117f7e7/bom-mechatronic-tolerance-check-single-arm-drop-vs-full-three-arm-collapse-in-tripod-cores-2lh5)
+- [Engineering an Audit-Ready Workflow for Cross-Border M&amp;A Trademark Due Diligence in Mainland China](https://dev.to/rebekka_mirek_6cc35016b76/engineering-an-audit-ready-workflow-for-cross-border-ma-trademark-due-diligence-in-mainland-china-4lci)
+- [Compute Contracts, Not Chip Orders, Now Decide Gulf AI Capacity](https://dev.to/gcceconomictimes/compute-contracts-not-chip-orders-now-decide-gulf-ai-capacity-4p1n)
+- [AI Coding Accuracy Patterns](https://dev.to/kevinlearynet/ai-coding-accuracy-patterns-ikm)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
