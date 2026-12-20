@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Why 90% of 3D Print Electricity Estimates Are Wrong &lpar;Measured Bambu Lab A1, P1S, X1C &amp; H2D Wattage&rpar;](https://dev.to/slicercost/why-90-of-3d-print-electricity-estimates-are-wrong-measured-bambu-lab-a1-p1s-x1c-h2d-wattage-58o8)
-- [BOM &amp; Mechatronic Tolerance Check: Single-Arm Drop vs Full Three-Arm Collapse in Tripod Cores](https://dev.to/alder_caldmarsh_06117f7e7/bom-mechatronic-tolerance-check-single-arm-drop-vs-full-three-arm-collapse-in-tripod-cores-2lh5)
-- [Engineering an Audit-Ready Workflow for Cross-Border M&amp;A Trademark Due Diligence in Mainland China](https://dev.to/rebekka_mirek_6cc35016b76/engineering-an-audit-ready-workflow-for-cross-border-ma-trademark-due-diligence-in-mainland-china-4lci)
-- [Compute Contracts, Not Chip Orders, Now Decide Gulf AI Capacity](https://dev.to/gcceconomictimes/compute-contracts-not-chip-orders-now-decide-gulf-ai-capacity-4p1n)
-- [AI Coding Accuracy Patterns](https://dev.to/kevinlearynet/ai-coding-accuracy-patterns-ikm)
+- [GhostShift passed all 10 tests. Then I tried 499.99.](https://dev.to/imkarthikeyan/ghostshift-passed-all-10-tests-then-i-tried-49999-2416)
+- [I priced five TTS APIs on the same paragraph. The spread is 13x](https://dev.to/ashenvex/i-priced-five-tts-apis-on-the-same-paragraph-the-spread-is-13x-33j)
+- [A Disabled Model Still Carries Its Grant Lists in the Editor](https://dev.to/gitlab_3188/a-disabled-model-still-carries-its-grant-lists-in-the-editor-4gjh)
+- [Enabled Is Not a Grant: Reconstructing a MonkeyAI Model Form](https://dev.to/datacpp_8185/enabled-is-not-a-grant-reconstructing-a-monkeyai-model-form-3449)
+- [Build Notes: An HVAC AI Receptionist Is a Sorting System First](https://dev.to/sohel_ahmed_43118ea146970/build-notes-an-hvac-ai-receptionist-is-a-sorting-system-first-2fk0)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
