@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Why My Deployment Agent Needed Hindsight to Stop Repeat Outages](https://dev.to/mahalakshmi_gudae/why-my-deployment-agent-needed-hindsight-to-stop-repeat-outages-p83)
-- [API Idempotency Keys: Making Retries Safe Without Creating Duplicates](https://dev.to/netpear/api-idempotency-keys-making-retries-safe-without-creating-duplicates-6ko)
-- [How I Reduced 2.7 Million Database Queries to 1,386 Without Changing a Single Decision](https://dev.to/sneha_kumari/how-i-reduced-27-million-database-queries-to-1386-without-changing-a-single-decision-1eg4)
-- [How do I connect multiple client accounts &lpar;Xero/QBO files&rpar; to Claude or ChatGPT?](https://dev.to/howsuman/how-do-i-connect-multiple-client-accounts-xeroqbo-files-to-claude-or-chatgpt-1am4)
-- [Can I automate a weekly digest email to my accounting clients?](https://dev.to/howsuman/can-i-automate-a-weekly-digest-email-to-my-accounting-clients-39jo)
+- [ORA-01017 only from cron: the password variable is empty](https://dev.to/mer_go_2e02357bc2e0ccdaf3/ora-01017-only-from-cron-the-password-variable-is-empty-1hdj)
+- [Do clients need an account to upload through a file request link?](https://dev.to/chenzhang/do-clients-need-an-account-to-upload-through-a-file-request-link-o58)
+- [I recorded 10 seconds of audio. The file was 554 seconds long. &lpar;the bug that broke my voice assistant&rpar;](https://dev.to/alexrivers_builds/i-recorded-10-seconds-of-audio-the-file-was-554-seconds-long-the-bug-that-broke-my-voice-5epa)
+- [How I Rewrite User Queries So My RAG App Retrieves Better Results - By Gopi Gugan](https://dev.to/gopigugan/how-i-rewrite-user-queries-so-my-rag-app-retrieves-better-results-by-gopi-gugan-9jm)
+- [Retopologizing AI 3D Models in 3ds Max Without Losing the Textures](https://dev.to/alex_br/retopologizing-ai-3d-models-in-3ds-max-without-losing-the-textures-5bbk)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
