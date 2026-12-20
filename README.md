@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [GhostShift passed all 10 tests. Then I tried 499.99.](https://dev.to/imkarthikeyan/ghostshift-passed-all-10-tests-then-i-tried-49999-2416)
-- [I priced five TTS APIs on the same paragraph. The spread is 13x](https://dev.to/ashenvex/i-priced-five-tts-apis-on-the-same-paragraph-the-spread-is-13x-33j)
-- [A Disabled Model Still Carries Its Grant Lists in the Editor](https://dev.to/gitlab_3188/a-disabled-model-still-carries-its-grant-lists-in-the-editor-4gjh)
-- [Enabled Is Not a Grant: Reconstructing a MonkeyAI Model Form](https://dev.to/datacpp_8185/enabled-is-not-a-grant-reconstructing-a-monkeyai-model-form-3449)
-- [Build Notes: An HVAC AI Receptionist Is a Sorting System First](https://dev.to/sohel_ahmed_43118ea146970/build-notes-an-hvac-ai-receptionist-is-a-sorting-system-first-2fk0)
+- [Amadeus API alternative: port your search code](https://dev.to/ktemia/amadeus-api-alternative-port-your-search-code-3dh5)
+- [A detection you have never attacked is a guess](https://dev.to/kukrejaagirish/a-detection-you-have-never-attacked-is-a-guess-25lo)
+- [SAML Metadata and ACS Discovery: Mapping the Reachable Surface Behind CVE-2026-120017](https://dev.to/stark_zhuang_df5076f35c68/saml-metadata-and-acs-discovery-mapping-the-reachable-surface-behind-cve-2026-120017-11ai)
+- [Combust Planets in Vedic Astrology: How Close to the Sun Is Too Close?](https://dev.to/aroha_astrology_ac34c983b/combust-planets-in-vedic-astrology-how-close-to-the-sun-is-too-close-d74)
+- [Beyond Prompts: Part 3 – Understanding Organisational Work](https://dev.to/sandeep_sharma_2c6860616f/beyond-prompts-part-3-understanding-organisational-work-3o4n)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
