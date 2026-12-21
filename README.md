@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Small SaaS Admin Dashboard Project API Key Listing: Audit Without Credential Exposure](https://dev.to/griffinhayes3461/small-saas-admin-dashboard-project-api-key-listing-audit-without-credential-exposure-5c3k)
-- [My two-agent meal planner lost the allergy in the handoff. Sentry traces showed me exactly where.](https://dev.to/fredyfox/my-two-agent-meal-planner-lost-the-allergy-in-the-handoff-sentry-traces-showed-me-exactly-where-3ki8)
-- [What number is this? Tagging claimed identities and requested actions in call notes with plain Python](https://dev.to/whocallmeuknotes/what-number-is-this-tagging-claimed-identities-and-requested-actions-in-call-notes-with-plain-2f5n)
-- [The deadline that never existed: every Sentry trace was green, 8 of 9 DST traps silently wrong](https://dev.to/davidjbuilds/the-deadline-that-never-existed-every-sentry-trace-was-green-8-of-9-dst-traps-silently-wrong-3g8h)
-- [NervesSSH password checks leaked one byte at a time](https://dev.to/andreagomez/nervesssh-password-checks-leaked-one-byte-at-a-time-3dmn)
+- [Seven free money calculators, zero backend: why I ship single-file offline HTML tools](https://dev.to/plainwork_studio/seven-free-money-calculators-zero-backend-why-i-ship-single-file-offline-html-tools-3321)
+- [From Campus Coders to Real Builders: What Convergence 2K27 Could Spark](https://dev.to/sujoyyy/from-campus-coders-to-real-builders-what-convergence-2k27-could-spark-6ei)
+- [Why a MOV converted to MP4 can still fail to play on Windows](https://dev.to/convertube/why-a-mov-converted-to-mp4-can-still-fail-to-play-on-windows-2ckn)
+- [We tested 100+ B2B manufacturing sites in AI search. Half the &quot;AI-ready&quot; ones were silently blocking crawlers.](https://dev.to/asperay/we-tested-100-b2b-manufacturing-sites-in-ai-search-half-the-ai-ready-ones-were-silently-207e)
+- [Has My Sourdough Starter Peaked? Watch the Jar From Another Room With an Old Android Phone &lpar;No Cloud, Works Without Internet&rpar;](https://dev.to/superfunicular/has-my-sourdough-starter-peaked-watch-the-jar-from-another-room-with-an-old-android-phone-no-269i)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
