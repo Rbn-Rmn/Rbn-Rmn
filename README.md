@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [ORA-01017 only from cron: the password variable is empty](https://dev.to/mer_go_2e02357bc2e0ccdaf3/ora-01017-only-from-cron-the-password-variable-is-empty-1hdj)
-- [Do clients need an account to upload through a file request link?](https://dev.to/chenzhang/do-clients-need-an-account-to-upload-through-a-file-request-link-o58)
-- [I recorded 10 seconds of audio. The file was 554 seconds long. &lpar;the bug that broke my voice assistant&rpar;](https://dev.to/alexrivers_builds/i-recorded-10-seconds-of-audio-the-file-was-554-seconds-long-the-bug-that-broke-my-voice-5epa)
-- [How I Rewrite User Queries So My RAG App Retrieves Better Results - By Gopi Gugan](https://dev.to/gopigugan/how-i-rewrite-user-queries-so-my-rag-app-retrieves-better-results-by-gopi-gugan-9jm)
-- [Retopologizing AI 3D Models in 3ds Max Without Losing the Textures](https://dev.to/alex_br/retopologizing-ai-3d-models-in-3ds-max-without-losing-the-textures-5bbk)
+- [Small SaaS Admin Dashboard Project API Key Listing: Audit Without Credential Exposure](https://dev.to/griffinhayes3461/small-saas-admin-dashboard-project-api-key-listing-audit-without-credential-exposure-5c3k)
+- [My two-agent meal planner lost the allergy in the handoff. Sentry traces showed me exactly where.](https://dev.to/fredyfox/my-two-agent-meal-planner-lost-the-allergy-in-the-handoff-sentry-traces-showed-me-exactly-where-3ki8)
+- [What number is this? Tagging claimed identities and requested actions in call notes with plain Python](https://dev.to/whocallmeuknotes/what-number-is-this-tagging-claimed-identities-and-requested-actions-in-call-notes-with-plain-2f5n)
+- [The deadline that never existed: every Sentry trace was green, 8 of 9 DST traps silently wrong](https://dev.to/davidjbuilds/the-deadline-that-never-existed-every-sentry-trace-was-green-8-of-9-dst-traps-silently-wrong-3g8h)
+- [NervesSSH password checks leaked one byte at a time](https://dev.to/andreagomez/nervesssh-password-checks-leaked-one-byte-at-a-time-3dmn)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
