@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [What&#39;s Your Chinese Zodiac Animal? Join The Third Cup&#39;s New Year Postcard Event](https://dev.to/thethirdcup/whats-your-chinese-zodiac-animal-join-the-third-cups-new-year-postcard-event-1o94)
-- [Four spots to compare with the original before shipping OCR text from annotated forms](https://dev.to/shu_jing_915fa287b22539ad/four-spots-to-compare-with-the-original-before-shipping-ocr-text-from-annotated-forms-28fp)
-- [The 15-minute fee wall: 4,273 trades, -54.8% after fees — and the 4H 1:3 setup that survived](https://dev.to/ideallab_hq/the-15-minute-fee-wall-4273-trades-548-after-fees-and-the-4h-13-setup-that-survived-4h8b)
-- [A Practical Workflow for Turning Docs Into an AI Podcast](https://dev.to/muddasir_aziz/a-practical-workflow-for-turning-docs-into-an-ai-podcast-20in)
-- [Stop Paying Your Coding Agent to Grep: Shared Code Graphs on Spanner with SpannerCG](https://dev.to/prabhakaranjm/stop-paying-your-coding-agent-to-grep-shared-code-graphs-on-spanner-with-spannercg-48ab)
+- [Decode tok/s is one division: 480 GB/s over resident gigabytes](https://dev.to/jaxsinclair/decode-toks-is-one-division-480-gbs-over-resident-gigabytes-3hjj)
+- [A 3x ROAS can lose money: model one order before buying traffic](https://dev.to/woojinlim530/a-3x-roas-can-lose-money-model-one-order-before-buying-traffic-55gg)
+- [How Does Your Smartphone Understand Your Voice Without the Internet?](https://dev.to/embeddskills_50e419edd868/how-does-your-smartphone-understand-your-voice-without-the-internet-4ipe)
+- [Your Next.js page looks fine. Why does the LinkedIn preview look wrong?](https://dev.to/iamnsilva/your-nextjs-page-looks-fine-why-does-the-linkedin-preview-look-wrong-2kei)
+- [Make GitHub Actions wait only for the jobs that depend on each other](https://dev.to/woojinlim530/make-github-actions-wait-only-for-the-jobs-that-depend-on-each-other-312e)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
