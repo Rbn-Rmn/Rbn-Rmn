@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Decode tok/s is one division: 480 GB/s over resident gigabytes](https://dev.to/jaxsinclair/decode-toks-is-one-division-480-gbs-over-resident-gigabytes-3hjj)
-- [A 3x ROAS can lose money: model one order before buying traffic](https://dev.to/woojinlim530/a-3x-roas-can-lose-money-model-one-order-before-buying-traffic-55gg)
-- [How Does Your Smartphone Understand Your Voice Without the Internet?](https://dev.to/embeddskills_50e419edd868/how-does-your-smartphone-understand-your-voice-without-the-internet-4ipe)
-- [Your Next.js page looks fine. Why does the LinkedIn preview look wrong?](https://dev.to/iamnsilva/your-nextjs-page-looks-fine-why-does-the-linkedin-preview-look-wrong-2kei)
-- [Make GitHub Actions wait only for the jobs that depend on each other](https://dev.to/woojinlim530/make-github-actions-wait-only-for-the-jobs-that-depend-on-each-other-312e)
+- [MI300X vs H100: which is better for LLM training and inference?](https://dev.to/viswaretas_kotra/mi300x-vs-h100-which-is-better-for-llm-training-and-inference-22f1)
+- [Drop webflow.js After a Webflow to Astro Migration: Audit It, Then Replace It Piece by Piece](https://dev.to/bohdantsiupka/drop-webflowjs-after-a-webflow-to-astro-migration-audit-it-then-replace-it-piece-by-piece-599)
+- [4 Math &amp; Geometry Traps in Client-Side FPS Mouse Sensitivity Calculators &lpar;TypeScript&rpar;](https://dev.to/lucas_jr_87480f1c9840280c/4-math-geometry-traps-in-client-side-fps-mouse-sensitivity-calculators-typescript-2in8)
+- [Linux for Beginners: Read Any File with cat, head, tail, less, grep and wc](https://dev.to/biglandnetwork/linux-for-beginners-read-any-file-with-cat-head-tail-less-grep-and-wc-5f77)
+- [Why Many Asia &amp; China Travel eSIMs Block ChatGPT, Claude &amp; TikTok &lpar;S8HR Exit-IP Benchmark + Live MCP Server&rpar;](https://dev.to/uyosim/why-many-asia-china-travel-esims-block-chatgpt-claude-tiktok-s8hr-exit-ip-benchmark-live-13k8)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
