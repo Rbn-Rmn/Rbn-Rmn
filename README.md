@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Bluetooth Headphones Connected but Sound Still Came From the Laptop Speakers](https://dev.to/mukuvi/bluetooth-headphones-connected-but-sound-still-came-from-the-laptop-speakers-4m1n)
-- [How one machine times every push in a coding performance challenge](https://dev.to/hackathon_raptors/how-one-machine-times-every-push-in-a-coding-performance-challenge-426c)
-- [Parsing a Credit Card Form, Then Password-Protecting the Excel Export It Produces](https://dev.to/pdf4me/parsing-a-credit-card-form-then-password-protecting-the-excel-export-it-produces-1oje)
-- [Designing a Balance-Check Page That Never Asks for a PIN](https://dev.to/arabiato/designing-a-balance-check-page-that-never-asks-for-a-pin-2dka)
-- [Engineering Pattern: Cross-Border Landed Cost &amp; Marketplace Margin Engine in Production](https://dev.to/trovevault/engineering-pattern-cross-border-landed-cost-marketplace-margin-engine-in-production-fj1)
+- [The prompt-cache write bill nobody budgets for: 5-minute vs 1-hour TTL on 15 models](https://dev.to/llmpricing_hub/the-prompt-cache-write-bill-nobody-budgets-for-5-minute-vs-1-hour-ttl-on-15-models-4p1n)
+- [GloriaFood is shutting down: a removal checklist for restaurant websites](https://dev.to/jetzt_meal/gloriafood-is-shutting-down-a-removal-checklist-for-restaurant-websites-3m1h)
+- [GBase Database: Reading Chunk States from syschktab with SQL](https://dev.to/mmllllzcn/gbase-database-reading-chunk-states-from-syschktab-with-sql-alo)
+- [Typing Nepali on a Laptop: Unicode Input Methods, the Preeti Trap, and Setup for Windows, Mac and ChromeOS](https://dev.to/wilxondosm/typing-nepali-on-a-laptop-unicode-input-methods-the-preeti-trap-and-setup-for-windows-mac-and-3gik)
+- [GBase Database Logical Log Troubleshooting: Understanding onstat -l Flags Without the Panic](https://dev.to/mmllllzcn/gbase-database-logical-log-troubleshooting-understanding-onstat-l-flags-without-the-panic-1598)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
