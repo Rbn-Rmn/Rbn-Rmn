@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [The prompt-cache write bill nobody budgets for: 5-minute vs 1-hour TTL on 15 models](https://dev.to/llmpricing_hub/the-prompt-cache-write-bill-nobody-budgets-for-5-minute-vs-1-hour-ttl-on-15-models-4p1n)
-- [GloriaFood is shutting down: a removal checklist for restaurant websites](https://dev.to/jetzt_meal/gloriafood-is-shutting-down-a-removal-checklist-for-restaurant-websites-3m1h)
-- [GBase Database: Reading Chunk States from syschktab with SQL](https://dev.to/mmllllzcn/gbase-database-reading-chunk-states-from-syschktab-with-sql-alo)
-- [Typing Nepali on a Laptop: Unicode Input Methods, the Preeti Trap, and Setup for Windows, Mac and ChromeOS](https://dev.to/wilxondosm/typing-nepali-on-a-laptop-unicode-input-methods-the-preeti-trap-and-setup-for-windows-mac-and-3gik)
-- [GBase Database Logical Log Troubleshooting: Understanding onstat -l Flags Without the Panic](https://dev.to/mmllllzcn/gbase-database-logical-log-troubleshooting-understanding-onstat-l-flags-without-the-panic-1598)
+- [What&#39;s Your Chinese Zodiac Animal? Join The Third Cup&#39;s New Year Postcard Event](https://dev.to/thethirdcup/whats-your-chinese-zodiac-animal-join-the-third-cups-new-year-postcard-event-1o94)
+- [Four spots to compare with the original before shipping OCR text from annotated forms](https://dev.to/shu_jing_915fa287b22539ad/four-spots-to-compare-with-the-original-before-shipping-ocr-text-from-annotated-forms-28fp)
+- [The 15-minute fee wall: 4,273 trades, -54.8% after fees — and the 4H 1:3 setup that survived](https://dev.to/ideallab_hq/the-15-minute-fee-wall-4273-trades-548-after-fees-and-the-4h-13-setup-that-survived-4h8b)
+- [A Practical Workflow for Turning Docs Into an AI Podcast](https://dev.to/muddasir_aziz/a-practical-workflow-for-turning-docs-into-an-ai-podcast-20in)
+- [Stop Paying Your Coding Agent to Grep: Shared Code Graphs on Spanner with SpannerCG](https://dev.to/prabhakaranjm/stop-paying-your-coding-agent-to-grep-shared-code-graphs-on-spanner-with-spannercg-48ab)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
