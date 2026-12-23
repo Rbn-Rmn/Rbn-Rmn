@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [MI300X vs H100: which is better for LLM training and inference?](https://dev.to/viswaretas_kotra/mi300x-vs-h100-which-is-better-for-llm-training-and-inference-22f1)
-- [Drop webflow.js After a Webflow to Astro Migration: Audit It, Then Replace It Piece by Piece](https://dev.to/bohdantsiupka/drop-webflowjs-after-a-webflow-to-astro-migration-audit-it-then-replace-it-piece-by-piece-599)
-- [4 Math &amp; Geometry Traps in Client-Side FPS Mouse Sensitivity Calculators &lpar;TypeScript&rpar;](https://dev.to/lucas_jr_87480f1c9840280c/4-math-geometry-traps-in-client-side-fps-mouse-sensitivity-calculators-typescript-2in8)
-- [Linux for Beginners: Read Any File with cat, head, tail, less, grep and wc](https://dev.to/biglandnetwork/linux-for-beginners-read-any-file-with-cat-head-tail-less-grep-and-wc-5f77)
-- [Why Many Asia &amp; China Travel eSIMs Block ChatGPT, Claude &amp; TikTok &lpar;S8HR Exit-IP Benchmark + Live MCP Server&rpar;](https://dev.to/uyosim/why-many-asia-china-travel-esims-block-chatgpt-claude-tiktok-s8hr-exit-ip-benchmark-live-13k8)
+- [A $&amp; in a booking name leaves {{name}} in the confirmation email](https://dev.to/onepassapps_42c45928e2170/a-in-a-booking-name-leaves-name-in-the-confirmation-email-4e7d)
+- [RattleHub apt install — an unofficial package registry for the Rattle language](https://dev.to/its2pawan/rattlehub-apt-install-an-unofficial-package-registry-for-the-rattle-language-1591)
+- [Copying Stack Traces, Compiler Errors, and Terminal Output From Remote Sessions and Screen Shares](https://dev.to/copyscreentext/copying-stack-traces-compiler-errors-and-terminal-output-from-remote-sessions-and-screen-shares-1410)
+- [What does a resource finder cost a small EMS agency?](https://dev.to/rj_archerion/what-does-a-resource-finder-cost-a-small-ems-agency-379m)
+- [I published retryforge and env-schema-kit on PyPI — smart retry and typed .env validation](https://dev.to/its2pawan/i-published-retryforge-and-env-schema-kit-on-pypi-smart-retry-and-typed-env-validation-4l55)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
