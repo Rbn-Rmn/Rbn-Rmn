@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [A $&amp; in a booking name leaves {{name}} in the confirmation email](https://dev.to/onepassapps_42c45928e2170/a-in-a-booking-name-leaves-name-in-the-confirmation-email-4e7d)
-- [RattleHub apt install — an unofficial package registry for the Rattle language](https://dev.to/its2pawan/rattlehub-apt-install-an-unofficial-package-registry-for-the-rattle-language-1591)
-- [Copying Stack Traces, Compiler Errors, and Terminal Output From Remote Sessions and Screen Shares](https://dev.to/copyscreentext/copying-stack-traces-compiler-errors-and-terminal-output-from-remote-sessions-and-screen-shares-1410)
-- [What does a resource finder cost a small EMS agency?](https://dev.to/rj_archerion/what-does-a-resource-finder-cost-a-small-ems-agency-379m)
-- [I published retryforge and env-schema-kit on PyPI — smart retry and typed .env validation](https://dev.to/its2pawan/i-published-retryforge-and-env-schema-kit-on-pypi-smart-retry-and-typed-env-validation-4l55)
+- [How We Fixed MusicXML Forward-Repeat Parsing and Verovio Thread-Safety for Serverless GPU Sheet Music OMR](https://dev.to/poirot1226/how-we-fixed-musicxml-forward-repeat-parsing-and-verovio-thread-safety-for-serverless-gpu-sheet-ib1)
+- [Fresnel zones explained with one formula](https://dev.to/seraphinaa0/fresnel-zones-explained-with-one-formula-3jkf)
+- [Preserving CAREL boss evidence during CVE-2026-149358 recovery](https://dev.to/katherinewestbrook/preserving-carel-boss-evidence-during-cve-2026-149358-recovery-3gp9)
+- [R2 Presigned Uploads From CI: Setup, CORS and Lifecycle](https://dev.to/oleksandr_kuryzhev_42873f/r2-presigned-uploads-from-ci-setup-cors-and-lifecycle-54h1)
+- [Grafana Interview Questions: Dashboards, Alerts and PromQL That Get You Hired](https://dev.to/naveedkumbhar/grafana-interview-questions-dashboards-alerts-and-promql-that-get-you-hired-12i1)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
