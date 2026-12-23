@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [How We Fixed MusicXML Forward-Repeat Parsing and Verovio Thread-Safety for Serverless GPU Sheet Music OMR](https://dev.to/poirot1226/how-we-fixed-musicxml-forward-repeat-parsing-and-verovio-thread-safety-for-serverless-gpu-sheet-ib1)
-- [Fresnel zones explained with one formula](https://dev.to/seraphinaa0/fresnel-zones-explained-with-one-formula-3jkf)
-- [Preserving CAREL boss evidence during CVE-2026-149358 recovery](https://dev.to/katherinewestbrook/preserving-carel-boss-evidence-during-cve-2026-149358-recovery-3gp9)
-- [R2 Presigned Uploads From CI: Setup, CORS and Lifecycle](https://dev.to/oleksandr_kuryzhev_42873f/r2-presigned-uploads-from-ci-setup-cors-and-lifecycle-54h1)
-- [Grafana Interview Questions: Dashboards, Alerts and PromQL That Get You Hired](https://dev.to/naveedkumbhar/grafana-interview-questions-dashboards-alerts-and-promql-that-get-you-hired-12i1)
+- [Cursor &quot;Invalid API key&quot; and 401 errors with a custom OpenAI Base URL](https://dev.to/orchidfiles/cursor-invalid-api-key-and-401-errors-with-a-custom-openai-base-url-1p9h)
+- [We measured it ourselves: Phala&#39;s uncensored Qwen4-35B-A3B vs its own base, served by RedPill](https://dev.to/yvally/we-measured-it-ourselves-phalas-uncensored-qwen4-35b-a3b-vs-its-own-base-served-by-redpill-2dhk)
+- [How to write a quiz result that neither flatters nor insults you](https://dev.to/copero_games/how-to-write-a-quiz-result-that-neither-flatters-nor-insults-you-b6k)
+- [A hostile Claw fixes my repos](https://dev.to/chris-rhiza-fr/a-hostile-claw-fixes-my-repos-496n)
+- [Introducing ResolveX: A Full-Stack Helpdesk &amp; Ticket Management Platform](https://dev.to/firoz_mahmud_4aaa5d72b7b7/introducing-resolvex-a-full-stack-helpdesk-ticket-management-platform-4ijc)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
