@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Cursor &quot;Invalid API key&quot; and 401 errors with a custom OpenAI Base URL](https://dev.to/orchidfiles/cursor-invalid-api-key-and-401-errors-with-a-custom-openai-base-url-1p9h)
-- [We measured it ourselves: Phala&#39;s uncensored Qwen4-35B-A3B vs its own base, served by RedPill](https://dev.to/yvally/we-measured-it-ourselves-phalas-uncensored-qwen4-35b-a3b-vs-its-own-base-served-by-redpill-2dhk)
-- [How to write a quiz result that neither flatters nor insults you](https://dev.to/copero_games/how-to-write-a-quiz-result-that-neither-flatters-nor-insults-you-b6k)
-- [A hostile Claw fixes my repos](https://dev.to/chris-rhiza-fr/a-hostile-claw-fixes-my-repos-496n)
-- [Introducing ResolveX: A Full-Stack Helpdesk &amp; Ticket Management Platform](https://dev.to/firoz_mahmud_4aaa5d72b7b7/introducing-resolvex-a-full-stack-helpdesk-ticket-management-platform-4ijc)
+- [CVE-2026-158251: Privilege Requirements and Cluster-Wide Root Impact](https://dev.to/jeffreyciend/cve-2026-158251-privilege-requirements-and-cluster-wide-root-impact-cbk)
+- [Small SaaS Admin Dashboards: Select a Default Payment Method Without Exposing Credentials](https://dev.to/uriahhawkins5489/small-saas-admin-dashboards-select-a-default-payment-method-without-exposing-credentials-3hol)
+- [Migrar gp2 para gp3 sem desligar a instância: o comando, o que muda no IOPS e quanto economiza](https://dev.to/controlcloud/migrar-gp2-para-gp3-sem-desligar-a-instancia-o-comando-o-que-muda-no-iops-e-quanto-economiza-24h9)
+- [Stop Letting Coding Agents Grade Their Own Homework: Browser QA via MCP](https://dev.to/niranjan_kurambhatti/stop-letting-coding-agents-grade-their-own-homework-browser-qa-via-mcp-l9)
+- [Migrate gp2 to gp3 without stopping the instance: the command, what changes in IOPS and how much it saves](https://dev.to/controlcloud/migrate-gp2-to-gp3-without-stopping-the-instance-the-command-what-changes-in-iops-and-how-much-it-5aj3)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
