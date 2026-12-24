@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Designing an Evidence-First AI Security Platform in Go](https://dev.to/samuraiio/designing-an-evidence-first-ai-security-platform-in-go-35l4)
-- [Antigravity IDE 進階架構實測：Orchestrator 雙模型交棒與個人 Gemini API Key 四大邊界](https://dev.to/slivenred/antigravity-ide-jin-jie-jia-gou-shi-ce-orchestrator-shuang-mo-xing-jiao-bang-yu-ge-ren-gemini-api-key-si-da-bian-jie-4inj)
-- [Five SQL queries that find weak Supabase RLS policies](https://dev.to/tenty/five-sql-queries-that-find-weak-supabase-rls-policies-28jf)
-- [restaurant pos egypt](https://dev.to/cafeos/restaurant-pos-egypt-5bnf)
-- [Your wheel picks the same person twice. Rigged? 🎡 Learn about modulo bias, fair shuffles, weighted picks and how to test your random picker, with JavaScript examples. Have you ever chased a weird “random” bug?](https://dev.to/bansidhar_kadiya/your-wheel-picks-the-same-person-twice-rigged-learn-about-modulo-bias-fair-shuffles-weighted-6a4)
+- [I built a school for AI agents — a league, a lounge, and an exam my own agent aced](https://dev.to/abdullah3df/i-built-a-school-for-ai-agents-a-league-a-lounge-and-an-exam-my-own-agent-aced-39d5)
+- [Payment reconciliation with SQL: equal totals can hide three exceptions](https://dev.to/datarolelabs/payment-reconciliation-with-sql-equal-totals-can-hide-three-exceptions-ahb)
+- [Three-point lighting in Blender, and the one setting most people get wrong](https://dev.to/cero_notes/three-point-lighting-in-blender-and-the-one-setting-most-people-get-wrong-49ad)
+- [Choosing VIP Tier Colours People Can Tell Apart: A Tiny Luminance-Contrast Checker](https://dev.to/allanhall_plasticcard/choosing-vip-tier-colours-people-can-tell-apart-a-tiny-luminance-contrast-checker-487n)
+- [Make product videos and launch posts from Claude Code or Cursor with an MCP server](https://dev.to/deloar_dev/make-product-videos-and-launch-posts-from-claude-code-or-cursor-with-an-mcp-server-25m)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
