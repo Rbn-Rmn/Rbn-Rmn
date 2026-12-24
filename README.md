@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Production Blueprint: Self-Hosted n8n + Docker + FastAPI SSRF-Hardened Playwright Audit Microservice &lpar;8GB VPS&rpar;](https://dev.to/chenzhiwei951/production-blueprint-self-hosted-n8n-docker-fastapi-ssrf-hardened-playwright-audit-1bcl)
-- [Triathlon : Hacksmarter](https://dev.to/exploitnotes/triathlon-hacksmarter-2dnb)
-- [Chinese Patterns as Code: Frieze Groups, Seamless Tiles and Testing Symmetry Without Pictures](https://dev.to/jay_yinseal/chinese-patterns-as-code-frieze-groups-seamless-tiles-and-testing-symmetry-without-pictures-p2g)
-- [WordPress Email Not Arriving? Fix the Sending, Not Just the Form](https://dev.to/learnwordpressonline/wordpress-email-not-arriving-fix-the-sending-not-just-the-form-a80)
-- [How to Make a Scanned PDF Searchable Without Acrobat](https://dev.to/ashwin_singh_304bc222ecbe/how-to-make-a-scanned-pdf-searchable-without-acrobat-nhp)
+- [Designing an Evidence-First AI Security Platform in Go](https://dev.to/samuraiio/designing-an-evidence-first-ai-security-platform-in-go-35l4)
+- [Antigravity IDE 進階架構實測：Orchestrator 雙模型交棒與個人 Gemini API Key 四大邊界](https://dev.to/slivenred/antigravity-ide-jin-jie-jia-gou-shi-ce-orchestrator-shuang-mo-xing-jiao-bang-yu-ge-ren-gemini-api-key-si-da-bian-jie-4inj)
+- [Five SQL queries that find weak Supabase RLS policies](https://dev.to/tenty/five-sql-queries-that-find-weak-supabase-rls-policies-28jf)
+- [restaurant pos egypt](https://dev.to/cafeos/restaurant-pos-egypt-5bnf)
+- [Your wheel picks the same person twice. Rigged? 🎡 Learn about modulo bias, fair shuffles, weighted picks and how to test your random picker, with JavaScript examples. Have you ever chased a weird “random” bug?](https://dev.to/bansidhar_kadiya/your-wheel-picks-the-same-person-twice-rigged-learn-about-modulo-bias-fair-shuffles-weighted-6a4)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
