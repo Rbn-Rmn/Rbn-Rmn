@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [CVE-2026-158251: Privilege Requirements and Cluster-Wide Root Impact](https://dev.to/jeffreyciend/cve-2026-158251-privilege-requirements-and-cluster-wide-root-impact-cbk)
-- [Small SaaS Admin Dashboards: Select a Default Payment Method Without Exposing Credentials](https://dev.to/uriahhawkins5489/small-saas-admin-dashboards-select-a-default-payment-method-without-exposing-credentials-3hol)
-- [Migrar gp2 para gp3 sem desligar a instância: o comando, o que muda no IOPS e quanto economiza](https://dev.to/controlcloud/migrar-gp2-para-gp3-sem-desligar-a-instancia-o-comando-o-que-muda-no-iops-e-quanto-economiza-24h9)
-- [Stop Letting Coding Agents Grade Their Own Homework: Browser QA via MCP](https://dev.to/niranjan_kurambhatti/stop-letting-coding-agents-grade-their-own-homework-browser-qa-via-mcp-l9)
-- [Migrate gp2 to gp3 without stopping the instance: the command, what changes in IOPS and how much it saves](https://dev.to/controlcloud/migrate-gp2-to-gp3-without-stopping-the-instance-the-command-what-changes-in-iops-and-how-much-it-5aj3)
+- [Find the shared spec across repositories](https://dev.to/someone_somewhere_05cad9e/find-the-shared-spec-across-repositories-5b9d)
+- [Verify a Team Model in the Client Before Inviting a Member](https://dev.to/ingridrossi799/verify-a-team-model-in-the-client-before-inviting-a-member-407j)
+- [Group Grants and Direct Grants: Count the Unique Audience](https://dev.to/dawnharris220/group-grants-and-direct-grants-count-the-unique-audience-1k0h)
+- [Evernode Hack: What EVR Holders and Hosts Should Check](https://dev.to/botlab/evernode-hack-what-evr-holders-and-hosts-should-check-fdn)
+- [Your GPA calculator breaks on Korean transcripts: six cases to handle](https://dev.to/guidedesknotes/your-gpa-calculator-breaks-on-korean-transcripts-six-cases-to-handle-54l)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
