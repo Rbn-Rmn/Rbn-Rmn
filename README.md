@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Find the shared spec across repositories](https://dev.to/someone_somewhere_05cad9e/find-the-shared-spec-across-repositories-5b9d)
-- [Verify a Team Model in the Client Before Inviting a Member](https://dev.to/ingridrossi799/verify-a-team-model-in-the-client-before-inviting-a-member-407j)
-- [Group Grants and Direct Grants: Count the Unique Audience](https://dev.to/dawnharris220/group-grants-and-direct-grants-count-the-unique-audience-1k0h)
-- [Evernode Hack: What EVR Holders and Hosts Should Check](https://dev.to/botlab/evernode-hack-what-evr-holders-and-hosts-should-check-fdn)
-- [Your GPA calculator breaks on Korean transcripts: six cases to handle](https://dev.to/guidedesknotes/your-gpa-calculator-breaks-on-korean-transcripts-six-cases-to-handle-54l)
+- [Production Blueprint: Self-Hosted n8n + Docker + FastAPI SSRF-Hardened Playwright Audit Microservice &lpar;8GB VPS&rpar;](https://dev.to/chenzhiwei951/production-blueprint-self-hosted-n8n-docker-fastapi-ssrf-hardened-playwright-audit-1bcl)
+- [Triathlon : Hacksmarter](https://dev.to/exploitnotes/triathlon-hacksmarter-2dnb)
+- [Chinese Patterns as Code: Frieze Groups, Seamless Tiles and Testing Symmetry Without Pictures](https://dev.to/jay_yinseal/chinese-patterns-as-code-frieze-groups-seamless-tiles-and-testing-symmetry-without-pictures-p2g)
+- [WordPress Email Not Arriving? Fix the Sending, Not Just the Form](https://dev.to/learnwordpressonline/wordpress-email-not-arriving-fix-the-sending-not-just-the-form-a80)
+- [How to Make a Scanned PDF Searchable Without Acrobat](https://dev.to/ashwin_singh_304bc222ecbe/how-to-make-a-scanned-pdf-searchable-without-acrobat-nhp)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
