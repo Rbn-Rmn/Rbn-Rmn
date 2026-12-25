@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Auton on IntelStack - Vault-Protected Credentials and Password-Confirmed Data Changes](https://dev.to/georgiakali/auton-on-intelstack-vault-protected-credentials-and-password-confirmed-data-changes-4ekg)
-- [How I handled comment edits in Axion](https://dev.to/startupcafe/how-i-handled-comment-edits-in-axion-2io9)
-- [Open WebUI 0.13.0-0.13.4: how previewed pages reach the terminal server API](https://dev.to/bianliang/open-webui-0130-0134-how-previewed-pages-reach-the-terminal-server-api-55f6)
-- [Warum bekommt bei llama-server jede Anfrage nur ein Drittel des Kontextfensters?](https://dev.to/bestaitools-de/warum-bekommt-bei-llama-server-jede-anfrage-nur-ein-drittel-des-kontextfensters-148a)
-- [My chart library has two dependencies. Why do I call it zero-dependency?](https://dev.to/bonv/my-chart-library-has-two-dependencies-why-do-i-call-it-zero-dependency-4753)
+- [Apple SpeechAnalyzer vs Cloud STT: 2026 Benchmarks and Costs](https://dev.to/tahazemmouri/apple-speechanalyzer-vs-cloud-stt-2026-benchmarks-and-costs-3l5k)
+- [A Calm System for Inbox Zero Without the Obsession](https://dev.to/ryantconnelly/a-calm-system-for-inbox-zero-without-the-obsession-ffm)
+- [How to Stop Silent LLM Token Leaks &amp; Forecast Agent API Costs Before Billing Day](https://dev.to/kentsmallt/how-to-stop-silent-llm-token-leaks-forecast-agent-api-costs-before-billing-day-bg1)
+- [Using AI to Draft, Then Editing Like a Human](https://dev.to/ryantconnelly/using-ai-to-draft-then-editing-like-a-human-40kc)
+- [From Chalk to Steps: Turning Handwritten Board Input into Step-by-Step Solutions](https://dev.to/kashifayoub/from-chalk-to-steps-turning-handwritten-board-input-into-step-by-step-solutions-35c0)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
