@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Apple SpeechAnalyzer vs Cloud STT: 2026 Benchmarks and Costs](https://dev.to/tahazemmouri/apple-speechanalyzer-vs-cloud-stt-2026-benchmarks-and-costs-3l5k)
-- [A Calm System for Inbox Zero Without the Obsession](https://dev.to/ryantconnelly/a-calm-system-for-inbox-zero-without-the-obsession-ffm)
-- [How to Stop Silent LLM Token Leaks &amp; Forecast Agent API Costs Before Billing Day](https://dev.to/kentsmallt/how-to-stop-silent-llm-token-leaks-forecast-agent-api-costs-before-billing-day-bg1)
-- [Using AI to Draft, Then Editing Like a Human](https://dev.to/ryantconnelly/using-ai-to-draft-then-editing-like-a-human-40kc)
-- [From Chalk to Steps: Turning Handwritten Board Input into Step-by-Step Solutions](https://dev.to/kashifayoub/from-chalk-to-steps-turning-handwritten-board-input-into-step-by-step-solutions-35c0)
+- [How Crypto Scams Exploit Trust: 5 Red Flags Every Investor Should Recognize](https://dev.to/crypto_negar/how-crypto-scams-exploit-trust-5-red-flags-every-investor-should-recognize-14cc)
+- [Unsloth vs Axolotl: which should you use to fine-tune an LLM?](https://dev.to/viswaretas_kotra/unsloth-vs-axolotl-which-should-you-use-to-fine-tune-an-llm-2am8)
+- [Compressing ID &amp; Passport Photos Under an Exact KB Limit — Entirely in the Browser &lpar;Zero Uploads&rpar;](https://dev.to/toepeople/compressing-id-passport-photos-under-an-exact-kb-limit-entirely-in-the-browser-zero-uploads-1l0p)
+- [A Malicious systemd User Unit Hid Outside the Nix Store](https://dev.to/robust_true_try/a-malicious-systemd-user-unit-hid-outside-the-nix-store-23gk)
+- [Inspect Platform Event Webhook Delivery Attempts: A Replaceable Small SaaS Dashboard](https://dev.to/uriahhawkins5489/inspect-platform-event-webhook-delivery-attempts-a-replaceable-small-saas-dashboard-38nd)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
