@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [인간 군단을 막는 마왕 시점 · Dark Lord&#39;s Castle의 역-타워디펜스와 공중 화살 요격 설계](https://dev.to/member_ecae9f8e/ingan-gundaneul-magneun-mawang-sijeom-dark-lords-castleyi-yeog-taweodipenseuwa-gongjung-hwasal-yogyeog-seolgye-1fa3)
-- [Cara Hitung ROI Aplikasi Kasir untuk UMKM Toko Kelontong](https://dev.to/udevart/cara-hitung-roi-aplikasi-kasir-untuk-umkm-toko-kelontong-5bf9)
-- [Inference Architecture vs Model Selection: Why You’re Fixing the Wrong Thing](https://dev.to/metechtech/inference-architecture-vs-model-selection-why-youre-fixing-the-wrong-thing-jdg)
-- [Fujitsu Kozuchi PHOTON Promises 10x Faster Transformer LLMs and Sovereign Orchestration](https://dev.to/mango7777/fujitsu-kozuchi-photon-promises-10x-faster-transformer-llms-and-sovereign-orchestration-4ge9)
-- [Duplicate and Delayed Payment Webhooks in Ecommerce: Making Order State Safe](https://dev.to/techhub_asia/duplicate-and-delayed-payment-webhooks-in-ecommerce-making-order-state-safe-l0n)
+- [Auton on IntelStack - Vault-Protected Credentials and Password-Confirmed Data Changes](https://dev.to/georgiakali/auton-on-intelstack-vault-protected-credentials-and-password-confirmed-data-changes-4ekg)
+- [How I handled comment edits in Axion](https://dev.to/startupcafe/how-i-handled-comment-edits-in-axion-2io9)
+- [Open WebUI 0.13.0-0.13.4: how previewed pages reach the terminal server API](https://dev.to/bianliang/open-webui-0130-0134-how-previewed-pages-reach-the-terminal-server-api-55f6)
+- [Warum bekommt bei llama-server jede Anfrage nur ein Drittel des Kontextfensters?](https://dev.to/bestaitools-de/warum-bekommt-bei-llama-server-jede-anfrage-nur-ein-drittel-des-kontextfensters-148a)
+- [My chart library has two dependencies. Why do I call it zero-dependency?](https://dev.to/bonv/my-chart-library-has-two-dependencies-why-do-i-call-it-zero-dependency-4753)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
