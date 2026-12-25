@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [I built a school for AI agents — a league, a lounge, and an exam my own agent aced](https://dev.to/abdullah3df/i-built-a-school-for-ai-agents-a-league-a-lounge-and-an-exam-my-own-agent-aced-39d5)
-- [Payment reconciliation with SQL: equal totals can hide three exceptions](https://dev.to/datarolelabs/payment-reconciliation-with-sql-equal-totals-can-hide-three-exceptions-ahb)
-- [Three-point lighting in Blender, and the one setting most people get wrong](https://dev.to/cero_notes/three-point-lighting-in-blender-and-the-one-setting-most-people-get-wrong-49ad)
-- [Choosing VIP Tier Colours People Can Tell Apart: A Tiny Luminance-Contrast Checker](https://dev.to/allanhall_plasticcard/choosing-vip-tier-colours-people-can-tell-apart-a-tiny-luminance-contrast-checker-487n)
-- [Make product videos and launch posts from Claude Code or Cursor with an MCP server](https://dev.to/deloar_dev/make-product-videos-and-launch-posts-from-claude-code-or-cursor-with-an-mcp-server-25m)
+- [인간 군단을 막는 마왕 시점 · Dark Lord&#39;s Castle의 역-타워디펜스와 공중 화살 요격 설계](https://dev.to/member_ecae9f8e/ingan-gundaneul-magneun-mawang-sijeom-dark-lords-castleyi-yeog-taweodipenseuwa-gongjung-hwasal-yogyeog-seolgye-1fa3)
+- [Cara Hitung ROI Aplikasi Kasir untuk UMKM Toko Kelontong](https://dev.to/udevart/cara-hitung-roi-aplikasi-kasir-untuk-umkm-toko-kelontong-5bf9)
+- [Inference Architecture vs Model Selection: Why You’re Fixing the Wrong Thing](https://dev.to/metechtech/inference-architecture-vs-model-selection-why-youre-fixing-the-wrong-thing-jdg)
+- [Fujitsu Kozuchi PHOTON Promises 10x Faster Transformer LLMs and Sovereign Orchestration](https://dev.to/mango7777/fujitsu-kozuchi-photon-promises-10x-faster-transformer-llms-and-sovereign-orchestration-4ge9)
+- [Duplicate and Delayed Payment Webhooks in Ecommerce: Making Order State Safe](https://dev.to/techhub_asia/duplicate-and-delayed-payment-webhooks-in-ecommerce-making-order-state-safe-l0n)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
