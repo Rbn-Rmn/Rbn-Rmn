@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [How Crypto Scams Exploit Trust: 5 Red Flags Every Investor Should Recognize](https://dev.to/crypto_negar/how-crypto-scams-exploit-trust-5-red-flags-every-investor-should-recognize-14cc)
-- [Unsloth vs Axolotl: which should you use to fine-tune an LLM?](https://dev.to/viswaretas_kotra/unsloth-vs-axolotl-which-should-you-use-to-fine-tune-an-llm-2am8)
-- [Compressing ID &amp; Passport Photos Under an Exact KB Limit — Entirely in the Browser &lpar;Zero Uploads&rpar;](https://dev.to/toepeople/compressing-id-passport-photos-under-an-exact-kb-limit-entirely-in-the-browser-zero-uploads-1l0p)
-- [A Malicious systemd User Unit Hid Outside the Nix Store](https://dev.to/robust_true_try/a-malicious-systemd-user-unit-hid-outside-the-nix-store-23gk)
-- [Inspect Platform Event Webhook Delivery Attempts: A Replaceable Small SaaS Dashboard](https://dev.to/uriahhawkins5489/inspect-platform-event-webhook-delivery-attempts-a-replaceable-small-saas-dashboard-38nd)
+- [Prompt Token Count for Customer-Facing Features with Validated Inputs — Go](https://dev.to/liamfoster1844/prompt-token-count-for-customer-facing-features-with-validated-inputs-go-27km)
+- [Go 4-Step Create DNS Record During Tenant Domain Onboarding with Ownership Checks](https://dev.to/calderhayes9638/go-4-step-create-dns-record-during-tenant-domain-onboarding-with-ownership-checks-1l4a)
+- [MCP vs CLI for AI Agent Database Access &lpar;Tested, 2026&rpar; | Leandro Calado](https://dev.to/leandrocaladoapiglitch/mcp-vs-cli-for-ai-agent-database-access-tested-2026-leandro-calado-7dd)
+- [Claude Code 和 Codex 共用同一份 osFoundry 記憶 Note 時，更新多常互相衝突？](https://dev.to/bbt-zh/claude-code-he-codex-gong-yong-tong-fen-osfoundry-ji-yi-note-shi-geng-xin-duo-chang-hu-xiang-chong-tu--36b5)
+- [AI Dubbing v2 on Google AI Studio Free Tier: Studio TTS vs Realtime S2S Benchmarks](https://dev.to/ameobius/ai-dubbing-v2-on-google-ai-studio-free-tier-studio-tts-vs-realtime-s2s-benchmarks-39be)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
