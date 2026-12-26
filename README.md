@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Price the Missed Call Before You Judge a Backup AI](https://dev.to/ganesh_sivakumar_359edfcd/price-the-missed-call-before-you-judge-a-backup-ai-27lf)
-- [The Brief Is the Handoff](https://dev.to/readcompositor/the-brief-is-the-handoff-2cp3)
-- [Comment ajouter des numéros de page à un PDF existant en Python sans qu&#39;ils se retrouvent au mauvais endroit](https://dev.to/bestaitools-fr/comment-ajouter-des-numeros-de-page-a-un-pdf-existant-en-python-sans-quils-se-retrouvent-au-38ei)
-- [The 90-Second Card: How I Hand Off a Blocked Step](https://dev.to/kaizhou_sec/the-90-second-card-how-i-hand-off-a-blocked-step-3kb5)
-- [What I Learned Building 42 Free Browser-Based Tools](https://dev.to/pkboss/what-i-learned-building-42-free-browser-based-tools-27a4)
+- [Building a Talking Parrot with One div and FSCSS](https://dev.to/fscss/building-a-talking-parrot-with-one-div-and-fscss-2od1)
+- [Compensating for an Unpatched TOTOLINK N350RT in an Aging Router Fleet](https://dev.to/nathanieldunderwood/compensating-for-an-unpatched-totolink-n350rt-in-an-aging-router-fleet-35io)
+- [Heavy Snow Angle: Winter Quartz Glow Snow Café Build Guide in Flux Rec](https://dev.to/ripoteamdev/heavy-snow-angle-winter-quartz-glow-snow-cafe-build-guide-in-flux-rec-3jj2)
+- [How to Run Tencent Hy4.1 Flash Locally on a 128 GB Mac or DGX Spark](https://dev.to/alanwest/how-to-run-tencent-hy41-flash-locally-on-a-128-gb-mac-or-dgx-spark-750)
+- [UUIDv4 vs UUIDv7 vs ULID vs Snowflake: Real PostgreSQL 18 &amp; Parquet Benchmarks](https://dev.to/rahulbsw/uuidv4-vs-uuidv7-vs-ulid-vs-snowflake-real-postgresql-18-parquet-benchmarks-202f)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
