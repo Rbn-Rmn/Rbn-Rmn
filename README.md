@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Building a Talking Parrot with One div and FSCSS](https://dev.to/fscss/building-a-talking-parrot-with-one-div-and-fscss-2od1)
-- [Compensating for an Unpatched TOTOLINK N350RT in an Aging Router Fleet](https://dev.to/nathanieldunderwood/compensating-for-an-unpatched-totolink-n350rt-in-an-aging-router-fleet-35io)
-- [Heavy Snow Angle: Winter Quartz Glow Snow Café Build Guide in Flux Rec](https://dev.to/ripoteamdev/heavy-snow-angle-winter-quartz-glow-snow-cafe-build-guide-in-flux-rec-3jj2)
-- [How to Run Tencent Hy4.1 Flash Locally on a 128 GB Mac or DGX Spark](https://dev.to/alanwest/how-to-run-tencent-hy41-flash-locally-on-a-128-gb-mac-or-dgx-spark-750)
-- [UUIDv4 vs UUIDv7 vs ULID vs Snowflake: Real PostgreSQL 18 &amp; Parquet Benchmarks](https://dev.to/rahulbsw/uuidv4-vs-uuidv7-vs-ulid-vs-snowflake-real-postgresql-18-parquet-benchmarks-202f)
+- [OpenAI&#39;s EIM-1 Incident Wasn&#39;t a Sci-Fi Breakout — It Was an Observability Failure](https://dev.to/germey/openais-eim-1-incident-wasnt-a-sci-fi-breakout-it-was-an-observability-failure-5hm6)
+- [76% of Enterprise AI Tokens Are Now Agents—Why Multi-Model Coding Workflows Need One Plan](https://dev.to/jian_zhu/76-of-enterprise-ai-tokens-are-now-agents-why-multi-model-coding-workflows-need-one-plan-122f)
+- [Why I Built 100% Offline Tax &amp; GST Desktop Software in Rust &lpar;And Passed 1,100 Schema Checks&rpar;](https://dev.to/mihir_soni/why-i-built-100-offline-tax-gst-desktop-software-in-rust-and-passed-1100-schema-checks-3m00)
+- [Your RAG fails at chunking, not at the model — five fixes from 2,838 real documents](https://dev.to/weiguang_ds/your-rag-fails-at-chunking-not-at-the-model-five-fixes-from-2838-real-documents-5hm1)
+- [Drawing and Form: a practical CGI guide](https://dev.to/semenklenov/drawing-and-form-a-practical-cgi-guide-11k8)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
