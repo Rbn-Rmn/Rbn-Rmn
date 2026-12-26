@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Prompt Token Count for Customer-Facing Features with Validated Inputs — Go](https://dev.to/liamfoster1844/prompt-token-count-for-customer-facing-features-with-validated-inputs-go-27km)
-- [Go 4-Step Create DNS Record During Tenant Domain Onboarding with Ownership Checks](https://dev.to/calderhayes9638/go-4-step-create-dns-record-during-tenant-domain-onboarding-with-ownership-checks-1l4a)
-- [MCP vs CLI for AI Agent Database Access &lpar;Tested, 2026&rpar; | Leandro Calado](https://dev.to/leandrocaladoapiglitch/mcp-vs-cli-for-ai-agent-database-access-tested-2026-leandro-calado-7dd)
-- [Claude Code 和 Codex 共用同一份 osFoundry 記憶 Note 時，更新多常互相衝突？](https://dev.to/bbt-zh/claude-code-he-codex-gong-yong-tong-fen-osfoundry-ji-yi-note-shi-geng-xin-duo-chang-hu-xiang-chong-tu--36b5)
-- [AI Dubbing v2 on Google AI Studio Free Tier: Studio TTS vs Realtime S2S Benchmarks](https://dev.to/ameobius/ai-dubbing-v2-on-google-ai-studio-free-tier-studio-tts-vs-realtime-s2s-benchmarks-39be)
+- [5 Docker Networking &amp; Webhook Bugs Everyone Hits Self-Hosting n8n + Ollama &lpar;With Exact Fixes&rpar;](https://dev.to/tianguozhiwen/5-docker-networking-webhook-bugs-everyone-hits-self-hosting-n8n-ollama-with-exact-fixes-15l8)
+- [&quot;5 semesters, a CGPA under 7, and 220 merged pull requests&quot;](https://dev.to/aarti-panchal01/5-semesters-a-cgpa-under-7-and-220-merged-pull-requests-4e7e)
+- [Pickup Is a Multiple Before It Is an Amp](https://dev.to/gridcircuits/pickup-is-a-multiple-before-it-is-an-amp-3fhg)
+- [How to Calculate Electricity Cost Without Mixing Up Watts, Kilowatts and Hours](https://dev.to/laiba_art/how-to-calculate-electricity-cost-without-mixing-up-watts-kilowatts-and-hours-582l)
+- [I Built a Reverse CAPTCHA Where the Checkbox Grows Legs + a Blind Claude vs Gemini vs Codex Game Battle](https://dev.to/duomika/i-built-a-reverse-captcha-where-the-checkbox-grows-legs-a-blind-claude-vs-gemini-vs-codex-game-5h88)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
