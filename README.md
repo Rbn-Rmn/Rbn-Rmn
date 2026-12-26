@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [5 Docker Networking &amp; Webhook Bugs Everyone Hits Self-Hosting n8n + Ollama &lpar;With Exact Fixes&rpar;](https://dev.to/tianguozhiwen/5-docker-networking-webhook-bugs-everyone-hits-self-hosting-n8n-ollama-with-exact-fixes-15l8)
-- [&quot;5 semesters, a CGPA under 7, and 220 merged pull requests&quot;](https://dev.to/aarti-panchal01/5-semesters-a-cgpa-under-7-and-220-merged-pull-requests-4e7e)
-- [Pickup Is a Multiple Before It Is an Amp](https://dev.to/gridcircuits/pickup-is-a-multiple-before-it-is-an-amp-3fhg)
-- [How to Calculate Electricity Cost Without Mixing Up Watts, Kilowatts and Hours](https://dev.to/laiba_art/how-to-calculate-electricity-cost-without-mixing-up-watts-kilowatts-and-hours-582l)
-- [I Built a Reverse CAPTCHA Where the Checkbox Grows Legs + a Blind Claude vs Gemini vs Codex Game Battle](https://dev.to/duomika/i-built-a-reverse-captcha-where-the-checkbox-grows-legs-a-blind-claude-vs-gemini-vs-codex-game-5h88)
+- [Price the Missed Call Before You Judge a Backup AI](https://dev.to/ganesh_sivakumar_359edfcd/price-the-missed-call-before-you-judge-a-backup-ai-27lf)
+- [The Brief Is the Handoff](https://dev.to/readcompositor/the-brief-is-the-handoff-2cp3)
+- [Comment ajouter des numéros de page à un PDF existant en Python sans qu&#39;ils se retrouvent au mauvais endroit](https://dev.to/bestaitools-fr/comment-ajouter-des-numeros-de-page-a-un-pdf-existant-en-python-sans-quils-se-retrouvent-au-38ei)
+- [The 90-Second Card: How I Hand Off a Blocked Step](https://dev.to/kaizhou_sec/the-90-second-card-how-i-hand-off-a-blocked-step-3kb5)
+- [What I Learned Building 42 Free Browser-Based Tools](https://dev.to/pkboss/what-i-learned-building-42-free-browser-based-tools-27a4)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
