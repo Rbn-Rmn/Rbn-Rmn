@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [How to continue a ChatGPT conversation after the usage limit?](https://dev.to/izgorodin/how-to-continue-a-chatgpt-conversation-after-the-usage-limit-2n90)
-- [Coding on a Phone Sucks — So I Put a Linux Terminal and 4 AI Agents Inside One App](https://dev.to/spidertox/coding-on-a-phone-sucks-so-i-put-a-linux-terminal-and-4-ai-agents-inside-one-app-3le0)
-- [Your Website Looks Fast on Your Laptop. Your Customer Is on a Cheap Android.](https://dev.to/aujisse/your-website-looks-fast-on-your-laptop-your-customer-is-on-a-cheap-android-4o82)
-- [AI Captions in Bangla Are Broken in a Specific Way. Here Is the Fix](https://dev.to/faraz_farhan_83ed23a154a2/ai-captions-in-bangla-are-broken-in-a-specific-way-here-is-the-fix-53lh)
-- [You Logged Out. Your JWT Did Not Get the Memo 🎟️](https://dev.to/aheadkit/you-logged-out-your-jwt-did-not-get-the-memo-4jh3)
+- [How to Let AI Agents Drive Your Android &amp; iOS Apps Without Burning 50k Tokens per Flow](https://dev.to/mstieblov/how-to-let-ai-agents-drive-your-android-ios-apps-without-burning-50k-tokens-per-flow-162j)
+- [Why Ansible -K Times Out on Ubuntu 26.04 &lpar;sudo-rs Prompt Change&rpar;](https://dev.to/schiff_heimlich/why-ansible-k-times-out-on-ubuntu-2604-sudo-rs-prompt-change-4j20)
+- [Я предложил рассудить семейные споры незнакомцев в рождество. 50+ согласились — вот о чём они на самом деле спорят](https://dev.to/debatora/ia-priedlozhil-rassudit-siemieinyie-spory-nieznakomtsiev-v-rozhdiestvo-50-soghlasilis-vot-o-chiom-oni-na-45ko)
+- [Building Custom React Blocks for the Gutenberg | Shiv Parmar](https://dev.to/shiv_parmar/building-custom-react-blocks-for-the-gutenberg-shiv-parmar-596o)
+- [How to host a Node.js app and MongoDB in one place](https://dev.to/eduard_piliposyan/how-to-host-a-nodejs-app-and-mongodb-in-one-place-o0g)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
