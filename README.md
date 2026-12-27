@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [I built Sydra Themes — 50 VS Code themes with a live-preview switcher and a soft Dark Cute default](https://dev.to/researchersajid/i-built-sydra-themes-50-vs-code-themes-with-a-live-preview-switcher-and-a-soft-dark-cute-default-4cc)
-- [Collaborative Filtering vs Content-Based Ranking for Scale: Cache Cost](https://dev.to/amitesh0512/collaborative-filtering-vs-content-based-ranking-for-scale-cache-cost-4km6)
-- [How I draft a pencil skirt pattern in the browser: geometry, data and trade-offs](https://dev.to/jay_sewdraft/how-i-draft-a-pencil-skirt-pattern-in-the-browser-geometry-data-and-trade-offs-4d9d)
-- [What Did the AI Assume? Asking Claude to List the Assumptions Behind an AI-Built Page](https://dev.to/riona_he_211b12cf8ae69e74/what-did-the-ai-assume-asking-claude-to-list-the-assumptions-behind-an-ai-built-page-2eli)
-- [Building trivia questions for seniors: how PubQuizLab checks every answer against Wikipedia](https://dev.to/jay_pubquizlab/building-trivia-questions-for-seniors-how-pubquizlab-checks-every-answer-against-wikipedia-1opf)
+- [How to continue a ChatGPT conversation after the usage limit?](https://dev.to/izgorodin/how-to-continue-a-chatgpt-conversation-after-the-usage-limit-2n90)
+- [Coding on a Phone Sucks — So I Put a Linux Terminal and 4 AI Agents Inside One App](https://dev.to/spidertox/coding-on-a-phone-sucks-so-i-put-a-linux-terminal-and-4-ai-agents-inside-one-app-3le0)
+- [Your Website Looks Fast on Your Laptop. Your Customer Is on a Cheap Android.](https://dev.to/aujisse/your-website-looks-fast-on-your-laptop-your-customer-is-on-a-cheap-android-4o82)
+- [AI Captions in Bangla Are Broken in a Specific Way. Here Is the Fix](https://dev.to/faraz_farhan_83ed23a154a2/ai-captions-in-bangla-are-broken-in-a-specific-way-here-is-the-fix-53lh)
+- [You Logged Out. Your JWT Did Not Get the Memo 🎟️](https://dev.to/aheadkit/you-logged-out-your-jwt-did-not-get-the-memo-4jh3)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
