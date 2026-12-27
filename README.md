@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [OpenAI&#39;s EIM-1 Incident Wasn&#39;t a Sci-Fi Breakout — It Was an Observability Failure](https://dev.to/germey/openais-eim-1-incident-wasnt-a-sci-fi-breakout-it-was-an-observability-failure-5hm6)
-- [76% of Enterprise AI Tokens Are Now Agents—Why Multi-Model Coding Workflows Need One Plan](https://dev.to/jian_zhu/76-of-enterprise-ai-tokens-are-now-agents-why-multi-model-coding-workflows-need-one-plan-122f)
-- [Why I Built 100% Offline Tax &amp; GST Desktop Software in Rust &lpar;And Passed 1,100 Schema Checks&rpar;](https://dev.to/mihir_soni/why-i-built-100-offline-tax-gst-desktop-software-in-rust-and-passed-1100-schema-checks-3m00)
-- [Your RAG fails at chunking, not at the model — five fixes from 2,838 real documents](https://dev.to/weiguang_ds/your-rag-fails-at-chunking-not-at-the-model-five-fixes-from-2838-real-documents-5hm1)
-- [Drawing and Form: a practical CGI guide](https://dev.to/semenklenov/drawing-and-form-a-practical-cgi-guide-11k8)
+- [I built Sydra Themes — 50 VS Code themes with a live-preview switcher and a soft Dark Cute default](https://dev.to/researchersajid/i-built-sydra-themes-50-vs-code-themes-with-a-live-preview-switcher-and-a-soft-dark-cute-default-4cc)
+- [Collaborative Filtering vs Content-Based Ranking for Scale: Cache Cost](https://dev.to/amitesh0512/collaborative-filtering-vs-content-based-ranking-for-scale-cache-cost-4km6)
+- [How I draft a pencil skirt pattern in the browser: geometry, data and trade-offs](https://dev.to/jay_sewdraft/how-i-draft-a-pencil-skirt-pattern-in-the-browser-geometry-data-and-trade-offs-4d9d)
+- [What Did the AI Assume? Asking Claude to List the Assumptions Behind an AI-Built Page](https://dev.to/riona_he_211b12cf8ae69e74/what-did-the-ai-assume-asking-claude-to-list-the-assumptions-behind-an-ai-built-page-2eli)
+- [Building trivia questions for seniors: how PubQuizLab checks every answer against Wikipedia](https://dev.to/jay_pubquizlab/building-trivia-questions-for-seniors-how-pubquizlab-checks-every-answer-against-wikipedia-1opf)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
