@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [TikTok transcript in Python without an API key: yt-dlp, Whisper, and the failure modes](https://dev.to/logicbase_systems/tiktok-transcript-in-python-without-an-api-key-yt-dlp-whisper-and-the-failure-modes-bi5)
-- [How to transcribe an Instagram Reel to text &lpar;and SRT&rpar; in Python](https://dev.to/logicbase_systems/how-to-transcribe-an-instagram-reel-to-text-and-srt-in-python-fo3)
-- [Claude Opus、Sonnet、Haiku 在混合工作量下的費用，在 osFoundry 測試前後的對照](https://dev.to/bbt-zh/claude-opus-sonnet-haiku-zai-hun-he-gong-zuo-liang-xia-de-fei-yong-zai-osfoundry-ce-shi-qian-hou-de-dui-zhao-2hgi)
-- [You&#39;re Still Installing nodemon. node --watch Replaced It.](https://dev.to/parsajiravand/youre-still-installing-nodemon-node-watch-replaced-it-497b)
-- [Do You Need Multi-Cloud? Try a Second Region First](https://dev.to/harundotdev/do-you-need-multi-cloud-try-a-second-region-first-32lj)
+- [Fail-open rate limiting: surviving a dead Redis without 503s](https://dev.to/dart_sidius/fail-open-rate-limiting-surviving-a-dead-redis-without-503s-43ld)
+- [CSV to QBO, QFX to PDF, and Local Encrypted Bank PDFs in Browser JS &lpar;OFX 1.02 SGML &amp; Honest OCR Split&rpar;](https://dev.to/ma_egnineer_90b1eb2aee297/csv-to-qbo-qfx-to-pdf-and-local-encrypted-bank-pdfs-in-browser-js-ofx-102-sgml-honest-ocr-c7e)
+- [One Rust Core, 12 Native UIs, and a Zero-Dep Redacted MCP Server: Building OpenStatMenus](https://dev.to/hcilabs/one-rust-core-12-native-uis-and-a-zero-dep-redacted-mcp-server-building-openstatmenus-4cnj)
+- [Choosing a UI Typeface That Stays Readable at Small Sizes](https://dev.to/mujahid_abbas_5c54724fca5/choosing-a-ui-typeface-that-stays-readable-at-small-sizes-525l)
+- [How to Speed Up Magento 2 and Its Admin: A Step-by-Step Guide](https://dev.to/mykhailo_kulinich/how-to-speed-up-magento-2-and-its-admin-a-step-by-step-guide-5eip)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
