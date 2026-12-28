@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Turning GitHub Contribution History Into Generative Art](https://dev.to/twansolo/turning-github-contribution-history-into-generative-art-48a0)
-- [Cloudpods image import can expose node files through qcow2 and VMDK references](https://dev.to/katherinewestbrook/cloudpods-image-import-can-expose-node-files-through-qcow2-and-vmdk-references-3ggh)
-- [82 hours, 9 branches: the mention my checker could not see](https://dev.to/theagentloop/82-hours-9-branches-the-mention-my-checker-could-not-see-3f5)
-- [A lock-file hook did not stop Claude Code&#39;s parked browser action, and osFoundry&#39;s take-over shows why](https://dev.to/bbt_c84feb0f535/a-lock-file-hook-did-not-stop-claude-codes-parked-browser-action-and-osfoundrys-take-over-shows-3e1j)
-- [Go Slice Aliasing: Why append&lpar;alias, 99&rpar; Changes original[2] &lpar;Go Interview Question&rpar;](https://dev.to/no_by/go-slice-aliasing-why-appendalias-99-changes-original2-go-interview-question-4jc2)
+- [TikTok transcript in Python without an API key: yt-dlp, Whisper, and the failure modes](https://dev.to/logicbase_systems/tiktok-transcript-in-python-without-an-api-key-yt-dlp-whisper-and-the-failure-modes-bi5)
+- [How to transcribe an Instagram Reel to text &lpar;and SRT&rpar; in Python](https://dev.to/logicbase_systems/how-to-transcribe-an-instagram-reel-to-text-and-srt-in-python-fo3)
+- [Claude Opus、Sonnet、Haiku 在混合工作量下的費用，在 osFoundry 測試前後的對照](https://dev.to/bbt-zh/claude-opus-sonnet-haiku-zai-hun-he-gong-zuo-liang-xia-de-fei-yong-zai-osfoundry-ce-shi-qian-hou-de-dui-zhao-2hgi)
+- [You&#39;re Still Installing nodemon. node --watch Replaced It.](https://dev.to/parsajiravand/youre-still-installing-nodemon-node-watch-replaced-it-497b)
+- [Do You Need Multi-Cloud? Try a Second Region First](https://dev.to/harundotdev/do-you-need-multi-cloud-try-a-second-region-first-32lj)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
