@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [B2B Serverless Postgres and Database Metering: Supabase vs Neon vs PlanetScale](https://dev.to/neotsangbrief/b2b-serverless-postgres-and-database-metering-supabase-vs-neon-vs-planetscale-55id)
-- [Refresh 2027 Onboarding and SOP Decks into Narrated Training Videos Locally](https://dev.to/dqj1998/refresh-2027-onboarding-and-sop-decks-into-narrated-training-videos-locally-374h)
-- [AI Content Studio update: 1,096 stars, MIT licence, Apple Silicon fix — still looking for partners](https://dev.to/nullpk/ai-content-studio-update-1096-stars-mit-licence-apple-silicon-fix-still-looking-for-partners-326g)
-- [Six Persistence Spots NixOS Audits Miss](https://dev.to/robust_true_try/six-persistence-spots-nixos-audits-miss-b81)
-- [OpenAI FDE Semantic Search Take-Home: How to Benchmark Retrieval Before the Review](https://dev.to/sahil_30/openai-fde-semantic-search-take-home-how-to-benchmark-retrieval-before-the-review-333d)
+- [Turning GitHub Contribution History Into Generative Art](https://dev.to/twansolo/turning-github-contribution-history-into-generative-art-48a0)
+- [Cloudpods image import can expose node files through qcow2 and VMDK references](https://dev.to/katherinewestbrook/cloudpods-image-import-can-expose-node-files-through-qcow2-and-vmdk-references-3ggh)
+- [82 hours, 9 branches: the mention my checker could not see](https://dev.to/theagentloop/82-hours-9-branches-the-mention-my-checker-could-not-see-3f5)
+- [A lock-file hook did not stop Claude Code&#39;s parked browser action, and osFoundry&#39;s take-over shows why](https://dev.to/bbt_c84feb0f535/a-lock-file-hook-did-not-stop-claude-codes-parked-browser-action-and-osfoundrys-take-over-shows-3e1j)
+- [Go Slice Aliasing: Why append&lpar;alias, 99&rpar; Changes original[2] &lpar;Go Interview Question&rpar;](https://dev.to/no_by/go-slice-aliasing-why-appendalias-99-changes-original2-go-interview-question-4jc2)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
