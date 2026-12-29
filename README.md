@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Fail-open rate limiting: surviving a dead Redis without 503s](https://dev.to/dart_sidius/fail-open-rate-limiting-surviving-a-dead-redis-without-503s-43ld)
-- [CSV to QBO, QFX to PDF, and Local Encrypted Bank PDFs in Browser JS &lpar;OFX 1.02 SGML &amp; Honest OCR Split&rpar;](https://dev.to/ma_egnineer_90b1eb2aee297/csv-to-qbo-qfx-to-pdf-and-local-encrypted-bank-pdfs-in-browser-js-ofx-102-sgml-honest-ocr-c7e)
-- [One Rust Core, 12 Native UIs, and a Zero-Dep Redacted MCP Server: Building OpenStatMenus](https://dev.to/hcilabs/one-rust-core-12-native-uis-and-a-zero-dep-redacted-mcp-server-building-openstatmenus-4cnj)
-- [Choosing a UI Typeface That Stays Readable at Small Sizes](https://dev.to/mujahid_abbas_5c54724fca5/choosing-a-ui-typeface-that-stays-readable-at-small-sizes-525l)
-- [How to Speed Up Magento 2 and Its Admin: A Step-by-Step Guide](https://dev.to/mykhailo_kulinich/how-to-speed-up-magento-2-and-its-admin-a-step-by-step-guide-5eip)
+- [Why a five-second FFmpeg segment lasted 250 frames on my workbench](https://dev.to/cimmy_su_ed9aa55ba124ef39/why-a-five-second-ffmpeg-segment-lasted-250-frames-on-my-workbench-3c1f)
+- [A 6.36 MB dex, 527 entries, zero .so files: what else the 1.0.2 Photo Size Reducer APK holds](https://dev.to/chobonggi3/a-636-mb-dex-527-entries-zero-so-files-what-else-the-102-photo-size-reducer-apk-holds-87j)
+- [Two thumbnail jobs gave me 14 images each. Their last frames differed.](https://dev.to/cimmy_su_ed9aa55ba124ef39/two-thumbnail-jobs-gave-me-14-images-each-their-last-frames-differed-1pn7)
+- [How I built a pub quiz questions pipeline that checks every answer against Wikipedia](https://dev.to/jay_pubquizlab/how-i-built-a-pub-quiz-questions-pipeline-that-checks-every-answer-against-wikipedia-2fn6)
+- [Inspecting Delivery Events for Application Error Reports — Diagnosing Failed Checkout Requests Without Logging Secrets](https://dev.to/magnusnilsson2124/inspecting-delivery-events-for-application-error-reports-diagnosing-failed-checkout-requests-4l9m)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
