@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [الواجهة الشبكية ليست سلكاً: ترتيب التهيئة في ESP-NETIF ولماذا يهم](https://dev.to/mosalah_iot/lwjh-lshbky-lyst-slkan-trtyb-lthyy-fy-esp-netif-wlmdh-yhm-1m8o)
-- [Moving Lambda to Graviton without guesswork: an arm64 playbook](https://dev.to/sascha-ms/moving-lambda-to-graviton-without-guesswork-an-arm64-playbook-4811)
-- [Walk a CNAME chain hop by hop in Python](https://dev.to/whoisfreaks/walk-a-cname-chain-hop-by-hop-in-python-2n1k)
-- [Lauren Tan&#39;s software factory: bots build, you choose](https://dev.to/iamayuv/lauren-tans-software-factory-bots-build-you-choose-2aml)
-- [Laravel email templates: how to make your own design](https://dev.to/typefoundry/laravel-email-templates-how-to-make-your-own-design-2idd)
+- [Your AI Assistant Reads Emails. But What If One Email Is an Attack? 🚨](https://dev.to/codeandcurios/your-ai-assistant-reads-emails-but-what-if-one-email-is-an-attack-1b00)
+- [My 404 page was shipping 2 MB of JSON to every visitor](https://dev.to/hyperscale_54/my-404-page-was-shipping-2-mb-of-json-to-every-visitor-5goa)
+- [Build a Gold/Silver Price-Change Tracker in Node.js: A File Cache With Stale Fallback and an SVG Sparkline](https://dev.to/danidiemzy/build-a-goldsilver-price-change-tracker-in-nodejs-a-file-cache-with-stale-fallback-and-an-svg-9o4)
+- [Content Calendar CSV Imports in Python: Validate Rows Before You Schedule Posts in Bulk](https://dev.to/danidiemzy/content-calendar-csv-imports-in-python-validate-rows-before-you-schedule-posts-in-bulk-1133)
+- [Device Scanner: annotated design](https://dev.to/code_fixing/device-scanner-annotated-design-bh)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
