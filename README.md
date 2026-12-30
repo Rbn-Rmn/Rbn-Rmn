@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [ISO 5–8 Semiconductor Laboratory Cleanrooms: What Changes Between Classes and What It Costs](https://dev.to/polaris-gcc/iso-5-8-semiconductor-laboratory-cleanrooms-what-changes-between-classes-and-what-it-costs-5cn7)
-- [System Design, Part 10: Bottlenecks and Observability](https://dev.to/dharmesh-y/system-design-part-10-bottlenecks-and-observability-33gj)
-- [Transparent DSE Valuation: A Practical Guide for Bangladeshi Investors](https://dev.to/sharebikkhon/transparent-dse-valuation-a-practical-guide-for-bangladeshi-investors-5fj2)
-- [Polymarket odds are prices: how to read 0.63, what fees do, and the break-even line](https://dev.to/polynovaodds/polymarket-odds-are-prices-how-to-read-063-what-fees-do-and-the-break-even-line-5f37)
-- [Beyond IAM Roles: Why AI Agents Need Their Own Identity](https://dev.to/aws-builders/beyond-iam-roles-why-ai-agents-need-their-own-identity-2pb2)
+- [My AI passed 10,000 chats. Then a reader asked if my fake customer ever says no.](https://dev.to/diya730/my-ai-passed-10000-chats-then-a-reader-asked-if-my-fake-customer-ever-says-no-10b4)
+- [Do you need a digital thread for the Cyber Resilience Act?](https://dev.to/cvd_portal_compliance_team/do-you-need-a-digital-thread-for-the-cyber-resilience-act-4f67)
+- [Germany&#39;s 2027 e-invoice deadline: five checks before you pay an XRechnung or ZUGFeRD](https://dev.to/tommybuilds/germanys-2027-e-invoice-deadline-five-checks-before-you-pay-an-xrechnung-or-zugferd-20oa)
+- [I Rebuilt the Windows Shell in Rust: Shellite at 0.3.6](https://dev.to/davidvalades/i-rebuilt-the-windows-shell-in-rust-shellite-at-036-2jml)
+- [ERPNext for a small business: from zero to your first paid invoice, no server setup](https://dev.to/talha_ramzan_3878156fea8c/erpnext-for-a-small-business-from-zero-to-your-first-paid-invoice-no-server-setup-3em3)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
