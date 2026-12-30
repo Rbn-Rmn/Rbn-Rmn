@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Your AI Assistant Reads Emails. But What If One Email Is an Attack? 🚨](https://dev.to/codeandcurios/your-ai-assistant-reads-emails-but-what-if-one-email-is-an-attack-1b00)
-- [My 404 page was shipping 2 MB of JSON to every visitor](https://dev.to/hyperscale_54/my-404-page-was-shipping-2-mb-of-json-to-every-visitor-5goa)
-- [Build a Gold/Silver Price-Change Tracker in Node.js: A File Cache With Stale Fallback and an SVG Sparkline](https://dev.to/danidiemzy/build-a-goldsilver-price-change-tracker-in-nodejs-a-file-cache-with-stale-fallback-and-an-svg-9o4)
-- [Content Calendar CSV Imports in Python: Validate Rows Before You Schedule Posts in Bulk](https://dev.to/danidiemzy/content-calendar-csv-imports-in-python-validate-rows-before-you-schedule-posts-in-bulk-1133)
-- [Device Scanner: annotated design](https://dev.to/code_fixing/device-scanner-annotated-design-bh)
+- [Your LLM Judge Cannot Catch a Report That Invents Its Own Evidence](https://dev.to/backendautomationlab/your-llm-judge-cannot-catch-a-report-that-invents-its-own-evidence-10hd)
+- [Building a mileage-based maintenance lookup drivers can use without an account](https://dev.to/localwebnotes/building-a-mileage-based-maintenance-lookup-drivers-can-use-without-an-account-al6)
+- [A small project for C++ Newbies Today You will learn A quick and easy C++ project](https://dev.to/earthy_m/a-small-project-for-c-newbies-today-you-will-learn-a-quick-and-easy-c-project-57ha)
+- [10 Git Commands I Wish I&#39;d Learned in My First Year of CS](https://dev.to/pablo_moreno/10-git-commands-i-wish-id-learned-in-my-first-year-of-cs-h84)
+- [Make the AI Threat Model Cite the Code](https://dev.to/shubhamkumbhalkar/make-the-ai-threat-model-cite-the-code-dj6)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
