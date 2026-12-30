@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Your LLM Judge Cannot Catch a Report That Invents Its Own Evidence](https://dev.to/backendautomationlab/your-llm-judge-cannot-catch-a-report-that-invents-its-own-evidence-10hd)
-- [Building a mileage-based maintenance lookup drivers can use without an account](https://dev.to/localwebnotes/building-a-mileage-based-maintenance-lookup-drivers-can-use-without-an-account-al6)
-- [A small project for C++ Newbies Today You will learn A quick and easy C++ project](https://dev.to/earthy_m/a-small-project-for-c-newbies-today-you-will-learn-a-quick-and-easy-c-project-57ha)
-- [10 Git Commands I Wish I&#39;d Learned in My First Year of CS](https://dev.to/pablo_moreno/10-git-commands-i-wish-id-learned-in-my-first-year-of-cs-h84)
-- [Make the AI Threat Model Cite the Code](https://dev.to/shubhamkumbhalkar/make-the-ai-threat-model-cite-the-code-dj6)
+- [ISO 5–8 Semiconductor Laboratory Cleanrooms: What Changes Between Classes and What It Costs](https://dev.to/polaris-gcc/iso-5-8-semiconductor-laboratory-cleanrooms-what-changes-between-classes-and-what-it-costs-5cn7)
+- [System Design, Part 10: Bottlenecks and Observability](https://dev.to/dharmesh-y/system-design-part-10-bottlenecks-and-observability-33gj)
+- [Transparent DSE Valuation: A Practical Guide for Bangladeshi Investors](https://dev.to/sharebikkhon/transparent-dse-valuation-a-practical-guide-for-bangladeshi-investors-5fj2)
+- [Polymarket odds are prices: how to read 0.63, what fees do, and the break-even line](https://dev.to/polynovaodds/polymarket-odds-are-prices-how-to-read-063-what-fees-do-and-the-break-even-line-5f37)
+- [Beyond IAM Roles: Why AI Agents Need Their Own Identity](https://dev.to/aws-builders/beyond-iam-roles-why-ai-agents-need-their-own-identity-2pb2)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
