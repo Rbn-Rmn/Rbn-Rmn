@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [My AI passed 10,000 chats. Then a reader asked if my fake customer ever says no.](https://dev.to/diya730/my-ai-passed-10000-chats-then-a-reader-asked-if-my-fake-customer-ever-says-no-10b4)
-- [Do you need a digital thread for the Cyber Resilience Act?](https://dev.to/cvd_portal_compliance_team/do-you-need-a-digital-thread-for-the-cyber-resilience-act-4f67)
-- [Germany&#39;s 2027 e-invoice deadline: five checks before you pay an XRechnung or ZUGFeRD](https://dev.to/tommybuilds/germanys-2027-e-invoice-deadline-five-checks-before-you-pay-an-xrechnung-or-zugferd-20oa)
-- [I Rebuilt the Windows Shell in Rust: Shellite at 0.3.6](https://dev.to/davidvalades/i-rebuilt-the-windows-shell-in-rust-shellite-at-036-2jml)
-- [ERPNext for a small business: from zero to your first paid invoice, no server setup](https://dev.to/talha_ramzan_3878156fea8c/erpnext-for-a-small-business-from-zero-to-your-first-paid-invoice-no-server-setup-3em3)
+- [Why I Built a 100% Offline Browser Toolkit to Fix Messy ChatGPT, Claude &amp; Gemini Outputs](https://dev.to/mrlucky_dev/why-i-built-a-100-offline-browser-toolkit-to-fix-messy-chatgpt-claude-gemini-outputs-3ll0)
+- [How to Open and Check a DXF File Online Before You Cut, Print, or Send It Out](https://dev.to/ethancolecad/how-to-open-and-check-a-dxf-file-online-before-you-cut-print-or-send-it-out-2paf)
+- [CVE-2026-149566: assess administrator access and command execution risk](https://dev.to/katherinewestbrook/cve-2026-149566-assess-administrator-access-and-command-execution-risk-2ki9)
+- [I Directed AI Agents to Build in 2026. In 2027, I Want to Understand More of What They Build](https://dev.to/cristiandicen/i-directed-ai-agents-to-build-in-2026-in-2027-i-want-to-understand-more-of-what-they-build-27n2)
+- [Livewire 4.4.14 corrige ejecución remota de código: revisa tu app Laravel](https://dev.to/hlo21/livewire-4414-corrige-ejecucion-remota-de-codigo-revisa-tu-app-laravel-3ned)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
