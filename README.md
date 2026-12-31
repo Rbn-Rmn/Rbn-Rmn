@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Why I Built a 100% Offline Browser Toolkit to Fix Messy ChatGPT, Claude &amp; Gemini Outputs](https://dev.to/mrlucky_dev/why-i-built-a-100-offline-browser-toolkit-to-fix-messy-chatgpt-claude-gemini-outputs-3ll0)
-- [How to Open and Check a DXF File Online Before You Cut, Print, or Send It Out](https://dev.to/ethancolecad/how-to-open-and-check-a-dxf-file-online-before-you-cut-print-or-send-it-out-2paf)
-- [CVE-2026-149566: assess administrator access and command execution risk](https://dev.to/katherinewestbrook/cve-2026-149566-assess-administrator-access-and-command-execution-risk-2ki9)
-- [I Directed AI Agents to Build in 2026. In 2027, I Want to Understand More of What They Build](https://dev.to/cristiandicen/i-directed-ai-agents-to-build-in-2026-in-2027-i-want-to-understand-more-of-what-they-build-27n2)
-- [Livewire 4.4.14 corrige ejecución remota de código: revisa tu app Laravel](https://dev.to/hlo21/livewire-4414-corrige-ejecucion-remota-de-codigo-revisa-tu-app-laravel-3ned)
+- [My 2027 Goals: Building Real Authority, One Relevant Link at a Time](https://dev.to/miki_seo_021dbd6a5c785733/my-2027-goals-building-real-authority-one-relevant-link-at-a-time-513i)
+- [Days overdue in Obsidian: date math in Bases formulas, with an invoice list that sorts itself](https://dev.to/hero_brian_e87c52f044251e/days-overdue-in-obsidian-date-math-in-bases-formulas-with-an-invoice-list-that-sorts-itself-oig)
+- [AI Horde open-source project, where people share their local LLMs &lpar;+my frontend&rpar;](https://dev.to/anna_nimous/ai-horde-open-source-project-where-people-share-their-local-llms-my-frontend-39m6)
+- [Why I Built a Zero-Dependency Python CLI for B2B Fabric Costing](https://dev.to/aubin_zhou/why-i-built-a-zero-dependency-python-cli-for-b2b-fabric-costing-1ed8)
+- [I Pulled 60 Live Disclosed Salaries From OpenAI, Perplexity, Notion &amp; Ramp via Ashby’s Public API &lpar;Zero Scraping&rpar;](https://dev.to/cong_tn_sch/i-pulled-60-live-disclosed-salaries-from-openai-perplexity-notion-ramp-via-ashbys-public-api-31ac)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
