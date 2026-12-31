@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [读论文的时候，可以只翻译卡住的那段](https://dev.to/sssdy/du-lun-wen-de-shi-hou-ke-yi-zhi-fan-yi-qia-zhu-de-na-duan-3ic1)
-- [How big is a cross stitched QR code? Sizes for versions 1–10, computed](https://dev.to/teasoup90/how-big-is-a-cross-stitched-qr-code-sizes-for-versions-1-10-computed-3lf8)
-- [The US mid-cap supplier portal is a compliance checklist, not a handshake](https://dev.to/vanigamiqcoder/the-us-mid-cap-supplier-portal-is-a-compliance-checklist-not-a-handshake-1kg3)
-- [Loyal Upward, Credible Downward: Leading From the Sandwich Position](https://dev.to/sascha-ms/loyal-upward-credible-downward-leading-from-the-sandwich-position-43jn)
-- [Hello DEV Community! Excited to Learn and Explore Tech in 2027 👋](https://dev.to/duffy284/hello-dev-community-excited-to-learn-and-explore-tech-in-2027-3ip9)
+- [Go Email Sending Domain Inspection — Customer Notification Backend Delivery State](https://dev.to/nilsberg2187/go-email-sending-domain-inspection-customer-notification-backend-delivery-state-25m6)
+- [Why Chrome Web Store Rejects HTML5 Canvas PNGs &lpar;And Writing a Pure-JS 24-Bit PNG24 Packager&rpar;](https://dev.to/onyxcodelab/why-chrome-web-store-rejects-html5-canvas-pngs-and-writing-a-pure-js-24-bit-png24-packager-1gmm)
+- [18 Prompt Injection Tests Your AI Agent Must Pass Before It Touches Payments](https://dev.to/dcarterops/18-prompt-injection-tests-your-ai-agent-must-pass-before-it-touches-payments-28p3)
+- [I built a 100% local Chrome extension that exports a page&#39;s :root CSS variables to CSS, Tailwind v4 @theme, and JSON](https://dev.to/nuli5/i-built-a-100-local-chrome-extension-that-exports-a-pages-root-css-variables-to-css-tailwind-v4-3fg6)
+- [Building UI Design Templates with v0: From Prompt to Component System](https://dev.to/promptedsite/building-ui-design-templates-with-v0-from-prompt-to-component-system-305e)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
