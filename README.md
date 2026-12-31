@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [My 2027 Goals: Building Real Authority, One Relevant Link at a Time](https://dev.to/miki_seo_021dbd6a5c785733/my-2027-goals-building-real-authority-one-relevant-link-at-a-time-513i)
-- [Days overdue in Obsidian: date math in Bases formulas, with an invoice list that sorts itself](https://dev.to/hero_brian_e87c52f044251e/days-overdue-in-obsidian-date-math-in-bases-formulas-with-an-invoice-list-that-sorts-itself-oig)
-- [AI Horde open-source project, where people share their local LLMs &lpar;+my frontend&rpar;](https://dev.to/anna_nimous/ai-horde-open-source-project-where-people-share-their-local-llms-my-frontend-39m6)
-- [Why I Built a Zero-Dependency Python CLI for B2B Fabric Costing](https://dev.to/aubin_zhou/why-i-built-a-zero-dependency-python-cli-for-b2b-fabric-costing-1ed8)
-- [I Pulled 60 Live Disclosed Salaries From OpenAI, Perplexity, Notion &amp; Ramp via Ashby’s Public API &lpar;Zero Scraping&rpar;](https://dev.to/cong_tn_sch/i-pulled-60-live-disclosed-salaries-from-openai-perplexity-notion-ramp-via-ashbys-public-api-31ac)
+- [读论文的时候，可以只翻译卡住的那段](https://dev.to/sssdy/du-lun-wen-de-shi-hou-ke-yi-zhi-fan-yi-qia-zhu-de-na-duan-3ic1)
+- [How big is a cross stitched QR code? Sizes for versions 1–10, computed](https://dev.to/teasoup90/how-big-is-a-cross-stitched-qr-code-sizes-for-versions-1-10-computed-3lf8)
+- [The US mid-cap supplier portal is a compliance checklist, not a handshake](https://dev.to/vanigamiqcoder/the-us-mid-cap-supplier-portal-is-a-compliance-checklist-not-a-handshake-1kg3)
+- [Loyal Upward, Credible Downward: Leading From the Sandwich Position](https://dev.to/sascha-ms/loyal-upward-credible-downward-leading-from-the-sandwich-position-43jn)
+- [Hello DEV Community! Excited to Learn and Explore Tech in 2027 👋](https://dev.to/duffy284/hello-dev-community-excited-to-learn-and-explore-tech-in-2027-3ip9)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
