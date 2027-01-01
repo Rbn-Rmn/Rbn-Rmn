@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Agents That Don&#39;t Double-Book: Idempotent Tools, Confirmation Gates, and Audit Trails for LLM Tool Calls in Django](https://dev.to/kashifayoub/agents-that-dont-double-book-idempotent-tools-confirmation-gates-and-audit-trails-for-llm-tool-2cna)
-- [SuperAgent is live on OpenCode, Codex, Claude Code and DeepSeek Harness](https://dev.to/mycute_97b39c4e34027570f9/superagent-is-live-on-opencode-codex-claude-code-and-deepseek-harness-2k2d)
-- [KV-Cache-Aware Routing &amp; Prefill-Decode Disaggregation: Kiến trúc Inference không lãng phí GPU thời AI Agent](https://dev.to/dieupxse/kv-cache-aware-routing-prefill-decode-disaggregation-kien-truc-inference-khong-lang-phi-gpu-thoi-5d3)
-- [Defaults beat parameters: batch colours and a per-key background in Unklip](https://dev.to/sakibsnaz/defaults-beat-parameters-batch-colours-and-a-per-key-background-in-unklip-2hgj)
-- [How to Synthesize 240 Crisp Retro &amp; Modern UI Game Sound Effects in Pure Python &lpar;Zero External Audio Libraries&rpar;](https://dev.to/bro_nub/how-to-synthesize-240-crisp-retro-modern-ui-game-sound-effects-in-pure-python-zero-external-3b66)
+- [I patched a Flutter call plugin until my fork fell apart. Then I rewrote it.](https://dev.to/kennt_kim/i-patched-a-flutter-call-plugin-until-my-fork-fell-apart-then-i-rewrote-it-4034)
+- [Super Resolution in Practice: A Step-by-Step Guide to AI Image Upscaling and Enhancement](https://dev.to/superresolution/super-resolution-in-practice-a-step-by-step-guide-to-ai-image-upscaling-and-enhancement-27i0)
+- [From 1.5% to 7.4%: how I replay every leveraged crypto trade on real prices &lpar;15 lines of JavaScript&rpar;](https://dev.to/signalcheckerhq/15-74-how-i-replay-every-leveraged-crypto-trade-on-real-prices-15-lines-of-javascript-2b83)
+- [No pass, no pay: I put a work check in front of an escrow release](https://dev.to/colefarrar/no-pass-no-pay-i-put-a-work-check-in-front-of-an-escrow-release-319h)
+- [Why your LLM prompt cache keeps missing &lpar;and how I started auditing it in CI&rpar;](https://dev.to/gorbenborgenmaker/why-your-llm-prompt-cache-keeps-missing-and-how-i-started-auditing-it-in-ci-3bc4)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
