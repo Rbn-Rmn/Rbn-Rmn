@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Go Email Sending Domain Inspection — Customer Notification Backend Delivery State](https://dev.to/nilsberg2187/go-email-sending-domain-inspection-customer-notification-backend-delivery-state-25m6)
-- [Why Chrome Web Store Rejects HTML5 Canvas PNGs &lpar;And Writing a Pure-JS 24-Bit PNG24 Packager&rpar;](https://dev.to/onyxcodelab/why-chrome-web-store-rejects-html5-canvas-pngs-and-writing-a-pure-js-24-bit-png24-packager-1gmm)
-- [18 Prompt Injection Tests Your AI Agent Must Pass Before It Touches Payments](https://dev.to/dcarterops/18-prompt-injection-tests-your-ai-agent-must-pass-before-it-touches-payments-28p3)
-- [I built a 100% local Chrome extension that exports a page&#39;s :root CSS variables to CSS, Tailwind v4 @theme, and JSON](https://dev.to/nuli5/i-built-a-100-local-chrome-extension-that-exports-a-pages-root-css-variables-to-css-tailwind-v4-3fg6)
-- [Building UI Design Templates with v0: From Prompt to Component System](https://dev.to/promptedsite/building-ui-design-templates-with-v0-from-prompt-to-component-system-305e)
+- [Brain loop cycle 1: the quote-first scaffold made our tiny model worse, so we reverted it](https://dev.to/veknyreai/brain-loop-cycle-1-the-quote-first-scaffold-made-our-tiny-model-worse-so-we-reverted-it-3c7n)
+- [Video Generation Job Download Link Validation Through 3 States for Support](https://dev.to/knutberg8412/video-generation-job-download-link-validation-through-3-states-for-support-27o7)
+- [Seven Predictions for AI in 2027 That I Am Willing to Be Wrong About](https://dev.to/faraz_farhan_83ed23a154a2/seven-predictions-for-ai-in-2027-that-i-am-willing-to-be-wrong-about-1gop)
+- [7 Ways to Ingest Structured Application Logs in Python — Diagnose Customer Failures with Correlation IDs](https://dev.to/killianberg5391/7-ways-to-ingest-structured-application-logs-in-python-diagnose-customer-failures-with-363k)
+- [The 4-Star Hotel Hotwire Hides Until You Pay — We Guessed It Right 93% of the Time](https://dev.to/knagymate/the-4-star-hotel-hotwire-hides-until-you-pay-we-guessed-it-right-93-of-the-time-29p0)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
