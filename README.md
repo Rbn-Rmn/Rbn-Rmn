@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Brain loop cycle 1: the quote-first scaffold made our tiny model worse, so we reverted it](https://dev.to/veknyreai/brain-loop-cycle-1-the-quote-first-scaffold-made-our-tiny-model-worse-so-we-reverted-it-3c7n)
-- [Video Generation Job Download Link Validation Through 3 States for Support](https://dev.to/knutberg8412/video-generation-job-download-link-validation-through-3-states-for-support-27o7)
-- [Seven Predictions for AI in 2027 That I Am Willing to Be Wrong About](https://dev.to/faraz_farhan_83ed23a154a2/seven-predictions-for-ai-in-2027-that-i-am-willing-to-be-wrong-about-1gop)
-- [7 Ways to Ingest Structured Application Logs in Python — Diagnose Customer Failures with Correlation IDs](https://dev.to/killianberg5391/7-ways-to-ingest-structured-application-logs-in-python-diagnose-customer-failures-with-363k)
-- [The 4-Star Hotel Hotwire Hides Until You Pay — We Guessed It Right 93% of the Time](https://dev.to/knagymate/the-4-star-hotel-hotwire-hides-until-you-pay-we-guessed-it-right-93-of-the-time-29p0)
+- [Agents That Don&#39;t Double-Book: Idempotent Tools, Confirmation Gates, and Audit Trails for LLM Tool Calls in Django](https://dev.to/kashifayoub/agents-that-dont-double-book-idempotent-tools-confirmation-gates-and-audit-trails-for-llm-tool-2cna)
+- [SuperAgent is live on OpenCode, Codex, Claude Code and DeepSeek Harness](https://dev.to/mycute_97b39c4e34027570f9/superagent-is-live-on-opencode-codex-claude-code-and-deepseek-harness-2k2d)
+- [KV-Cache-Aware Routing &amp; Prefill-Decode Disaggregation: Kiến trúc Inference không lãng phí GPU thời AI Agent](https://dev.to/dieupxse/kv-cache-aware-routing-prefill-decode-disaggregation-kien-truc-inference-khong-lang-phi-gpu-thoi-5d3)
+- [Defaults beat parameters: batch colours and a per-key background in Unklip](https://dev.to/sakibsnaz/defaults-beat-parameters-batch-colours-and-a-per-key-background-in-unklip-2hgj)
+- [How to Synthesize 240 Crisp Retro &amp; Modern UI Game Sound Effects in Pure Python &lpar;Zero External Audio Libraries&rpar;](https://dev.to/bro_nub/how-to-synthesize-240-crisp-retro-modern-ui-game-sound-effects-in-pure-python-zero-external-3b66)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
