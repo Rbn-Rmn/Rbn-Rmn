@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [Passkeys vs Passwords: What Is the Difference?](https://dev.to/geekblender/passkeys-vs-passwords-what-is-the-difference-5da1)
-- [SuperAgent-DSH is now listed in the awesome-dsh-plugin catalog](https://dev.to/mycute_97b39c4e34027570f9/superagent-dsh-is-now-listed-in-the-awesome-dsh-plugin-catalog-2h2p)
-- [The Iodine Clock in JavaScript: Reading a Reaction Order From Three Stopwatch Times](https://dev.to/surendrasinghkamboj/the-iodine-clock-in-javascript-reading-a-reaction-order-from-three-stopwatch-times-4589)
-- [I Built a Free Peppol UBL Viewer for Belgian E-Invoices](https://dev.to/brunovt1992/i-built-a-free-peppol-ubl-viewer-for-belgian-e-invoices-243b)
-- [Splitting a 41.7 KB SKILL.md Into a Table of Contents, Phase Cards, and Keyed Rule Lookup](https://dev.to/sagasa/splitting-a-417-kb-skillmd-into-a-table-of-contents-phase-cards-and-keyed-rule-lookup-7bf)
+- [TinyASR vs Whisper: Telegram&#39;s Offline Speech-to-Text](https://dev.to/krishnacyber/tinyasr-vs-whisper-telegrams-offline-speech-to-text-162j)
+- [Enterprise Coding Context Sources &lpar;2026&rpar;: Docs, Repos &amp; Tickets Impact on AI Agents](https://dev.to/researcho/enterprise-coding-context-sources-2026-docs-repos-tickets-impact-on-ai-agents-2hk1)
+- [Managed Browser &amp; Code Sandboxes: Firecrawl, E2B &amp; Modal Cost Benchmarks](https://dev.to/researcho/managed-browser-code-sandboxes-firecrawl-e2b-modal-cost-benchmarks-3lho)
+- [Your AI Agent Needs a Fence, Not a Prompt: The Nuclei Templates Incident](https://dev.to/shakeelahmed/your-ai-agent-needs-a-fence-not-a-prompt-the-nuclei-templates-incident-3dpa)
+- [From Fedora to a Dual-PC Linux Setup: Arch + Hyprland Laptop Paired with a Repurposed Debian KVM Homelab](https://dev.to/rushdv/from-fedora-to-a-dual-pc-linux-setup-arch-hyprland-laptop-paired-with-a-repurposed-debian-kvm-4pe1)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
