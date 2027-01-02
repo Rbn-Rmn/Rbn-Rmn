@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [400G Reach Options: DR4, FR4 and LR4 for Real Sites](https://dev.to/boxintelecom/400g-reach-options-dr4-fr4-and-lr4-for-real-sites-1h24)
-- [Checksum Divergences Between boto3 1.36+ and S3-Compatible Storage: Pitfalls, Diagnostics, and Building a Verification CLI](https://dev.to/toai/checksum-divergences-between-boto3-136-and-s3-compatible-storage-pitfalls-diagnostics-and-5flk)
-- [Building a Houseplant Symptom Checker: Why &#39;Yellow Leaves&#39; Has Five Different Causes](https://dev.to/zohaibrr16/building-a-houseplant-symptom-checker-why-yellow-leaves-has-five-different-causes-1h0c)
-- [The inverted Microsoft 365 Block credential trap &lpar;and Okta CSV gotchas&rpar; in quarterly access reviews](https://dev.to/cojenapps/the-inverted-microsoft-365-block-credential-trap-and-okta-csv-gotchas-in-quarterly-access-reviews-aj0)
-- [AI](https://dev.to/jamesives/ai-3cl1)
+- [This Project Lost $400. XIRR Says It Returned 5%. It Also Says 80%](https://dev.to/ayratmurtazin/this-project-lost-400-xirr-says-it-returned-5-it-also-says-80-3hk6)
+- [WebSocket &amp; Its Gotchas](https://dev.to/xandecodes/websocket-its-gotchas-250a)
+- [Quick tip: &quot;updated today&quot; doesn&#39;t mean the data is from today](https://dev.to/hussain_a96/quick-tip-updated-today-doesnt-mean-the-data-is-from-today-41e8)
+- [My 2027 goal is simple: ship things people actually use](https://dev.to/ale_ukr/my-2027-goal-is-simple-ship-things-people-actually-use-11pn)
+- [How Shazam Finds a Song by Throwing Most of It Away](https://dev.to/archstack/how-shazam-finds-a-song-by-throwing-most-of-it-away-47h9)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
