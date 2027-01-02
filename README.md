@@ -133,11 +133,11 @@ Technologies
 
 ---
 <!-- BLOG-POST-LIST:START -->
-- [TinyASR vs Whisper: Telegram&#39;s Offline Speech-to-Text](https://dev.to/krishnacyber/tinyasr-vs-whisper-telegrams-offline-speech-to-text-162j)
-- [Enterprise Coding Context Sources &lpar;2026&rpar;: Docs, Repos &amp; Tickets Impact on AI Agents](https://dev.to/researcho/enterprise-coding-context-sources-2026-docs-repos-tickets-impact-on-ai-agents-2hk1)
-- [Managed Browser &amp; Code Sandboxes: Firecrawl, E2B &amp; Modal Cost Benchmarks](https://dev.to/researcho/managed-browser-code-sandboxes-firecrawl-e2b-modal-cost-benchmarks-3lho)
-- [Your AI Agent Needs a Fence, Not a Prompt: The Nuclei Templates Incident](https://dev.to/shakeelahmed/your-ai-agent-needs-a-fence-not-a-prompt-the-nuclei-templates-incident-3dpa)
-- [From Fedora to a Dual-PC Linux Setup: Arch + Hyprland Laptop Paired with a Repurposed Debian KVM Homelab](https://dev.to/rushdv/from-fedora-to-a-dual-pc-linux-setup-arch-hyprland-laptop-paired-with-a-repurposed-debian-kvm-4pe1)
+- [400G Reach Options: DR4, FR4 and LR4 for Real Sites](https://dev.to/boxintelecom/400g-reach-options-dr4-fr4-and-lr4-for-real-sites-1h24)
+- [Checksum Divergences Between boto3 1.36+ and S3-Compatible Storage: Pitfalls, Diagnostics, and Building a Verification CLI](https://dev.to/toai/checksum-divergences-between-boto3-136-and-s3-compatible-storage-pitfalls-diagnostics-and-5flk)
+- [Building a Houseplant Symptom Checker: Why &#39;Yellow Leaves&#39; Has Five Different Causes](https://dev.to/zohaibrr16/building-a-houseplant-symptom-checker-why-yellow-leaves-has-five-different-causes-1h0c)
+- [The inverted Microsoft 365 Block credential trap &lpar;and Okta CSV gotchas&rpar; in quarterly access reviews](https://dev.to/cojenapps/the-inverted-microsoft-365-block-credential-trap-and-okta-csv-gotchas-in-quarterly-access-reviews-aj0)
+- [AI](https://dev.to/jamesives/ai-3cl1)
 <!-- BLOG-POST-LIST:END -->
 
 # 📫 Connect With Me
